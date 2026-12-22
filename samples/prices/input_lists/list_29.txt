@@ -1,0 +1,32 @@
+KELGAL TRADE LTD
+PRICE LIST effective 2026-07-01
+All prices in USD, excluding GST
+
+SKU         Description                         Unit          Price
+WSH-6061    Angled latch 25mm                   roll          $3.11
+WSH-9476    Nylon spring M10                    bx/50         $323.13
+WSH-1460    Round bracket 25mm                  pk/25         $63.74
+WSH-7788    Flat rail Type QUAYAR               kg            $21.28
+WSH-4594    Angled clamp 25mm                   kg            $304.68
+WSH-5777    Slotted hinge M6                    pk/10         $478.87
+WSH-1041    Slotted gasket M10                  pk/25         $351.21
+WSH-4471    Compact gasket Type BARWEX          bx/100        $89.39
+WSH-2055    Flanged bushing 3/4in               roll          $59.36
+WSH-3007    Flanged gasket 2in                  bx/50         $398.91
+WSH-2859    Heavy duty clamp M8                 pk/25         $402.68
+WSH-5001    Compact bracket M8                  pk/10         $329.15
+
+-------------------- Page 2 of 2 --------------------
+
+SKU         Description                         Unit          Price
+WSH-9044    Sealed bushing 25mm                 pk/25         POA
+WSH-4813    Round valve 3/4in                   kg            $72.84
+WSH-5794    Round bushing M6                    pk/25         $392.45
+WSH-5403    Steel coupling M8                   bx/50         $166.46
+WSH-9014    Angled bracket 40mm                 ea            $343.62
+WSH-9339    Round hinge 25mm                    pk/25         $125.58
+WSH-5581    Sealed spring Type QUALUR           m             $472.25
+WSH-5137    Twin spring 2in                     ctn/12        $353.98
+WSH-1978    Round latch 25mm                    bx/100        $170.76
+
+Prices subject to change without notice.

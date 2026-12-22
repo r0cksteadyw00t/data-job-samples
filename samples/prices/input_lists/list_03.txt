@@ -1,0 +1,28 @@
+Zulpom Trade Group
+Valid from 01/07/2026
+Prices quoted in NZD
+
+Item SPR-9787  Flat rail Type LURNID
+    Unit: bx/50    Unit price: 352.60
+Item SPR-4362  Compact bracket 3/4in
+    Unit: bx/50    Unit price: 176.61
+Item SPR-9754  Brass bolt 2in
+    Unit: ctn/12    Unit price: 131.26
+Item SPR-5266  Nylon bushing M10
+    Unit: roll    Unit price: $66.48
+Item SPR-4967  Nylon coupling M6
+    Unit: ctn/12    Unit price: $353.56
+Item SPR-4517  Brass spring 40mm
+    Unit: bx/50    Unit price: NZD 142.80
+Item SPR-4198  Zinc coupling M6
+    Unit: roll    Unit price: 140.60
+Item SPR-7366  Flanged bolt 25mm
+    Unit: m    Unit price: $232.33
+Item SPR-3086  Compact hinge 40mm
+    Unit: kg    Unit price: $350.81
+Item SPR-6363  Angled valve 40mm
+    Unit: roll    Unit price: 466.29
+Item SPR-4813  Nylon clamp 25mm
+    Unit: m    Unit price: $57.62
+Item SPR-7570  Flanged bearing M8
+    Unit: ctn/12    Unit price: $474.62

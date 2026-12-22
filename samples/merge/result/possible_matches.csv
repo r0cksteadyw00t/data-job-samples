@@ -1,0 +1,47 @@
+﻿person_no_a,person_no_b,crm_id,list_row,decision,why
+1428,2405,CRM-01109,1288,NOT MERGED,"same name, different company and different email (Kelros Foods / Vinbar Works Ltd)"
+1442,2119,CRM-01138,353,NOT MERGED,shared mailbox accounts@telmarpartners.example.com used by different people
+1444,2233,CRM-01146,762,NOT MERGED,"same name, different company and different email (Silvin Studio Pty Ltd / Pesell Works Pty Ltd)"
+1458,2145,CRM-01179,439,NOT MERGED,"same name, different company and different email (Tornid Supply / Hovell Partners Group)"
+1463,2265,CRM-01197,861,NOT MERGED,shared mailbox accounts@fanpespartners.example.org used by different people
+1468,2165,CRM-01215,504,NOT MERGED,"same name, different company and different email (Torkel Systems Group / Monhal Supply Ltd)"
+1486,2361,CRM-01297,1150,NOT MERGED,"same name, different company and different email (Hovpom Supply / Mongal Studio Ltd)"
+1494,2004,CRM-01325,17,NOT MERGED,shared mailbox accounts@wexfansupply.example.net used by different people
+1497,2144,CRM-01344,435,NOT MERGED,shared mailbox accounts@doryarpartners.example.org used by different people
+1508,2478,CRM-01374,1558,NOT MERGED,shared mailbox sales@quadunstudio.example.net used by different people
+1513,2074,CRM-01395,232,NOT MERGED,"same name, but company or email missing on one side; not enough to join"
+1520,2071,CRM-01410,227,NOT MERGED,shared mailbox info@silkelfoods.example.net used by different people
+1536,2114,CRM-01469,342,NOT MERGED,shared mailbox info@pomgorpartners.example.org used by different people
+1549,2115,CRM-01518,343,NOT MERGED,"same name, different company and different email (Niddor Studio / Silfen Works Pty Ltd)"
+1619,2464,CRM-01758,1507,NOT MERGED,"same name, different company and different email (Vinnid Partners / Kelpom Foods Ltd)"
+1667,2226,CRM-01897,716,NOT MERGED,"same name, different company and different email (Margal Foods Pty Ltd / Tamhov Systems Group)"
+1668,2149,CRM-01898,461,NOT MERGED,shared mailbox info@torquasystems.example.org used by different people
+1677,2318,CRM-01945,1024,NOT MERGED,"same name, different company and different email (Marfen Foods / Wexlur Works Ltd)"
+1680,2078,CRM-01950,243,NOT MERGED,shared mailbox accounts@nidquastudio.example.net used by different people
+1681,2550,CRM-01951,1826,NOT MERGED,"same name, but company or email missing on one side; not enough to join"
+1685,2598,CRM-01964,1972,NOT MERGED,shared mailbox info@pestampartners.example.org used by different people
+1694,2040,CRM-01987,150,NOT MERGED,"same name, different company and different email (Halfen Studio Group / Yarket Works Pty Ltd)"
+1716,2331,CRM-02048,1071,NOT MERGED,"same name, different company and different email (Yarros Foods Ltd / Gorhal Works Pty Ltd)"
+1721,2436,CRM-02072,1389,NOT MERGED,shared mailbox sales@torvinworks.example.org used by different people
+1723,2452,CRM-02082,1474,NOT MERGED,shared mailbox sales@barcalworks.example.net used by different people
+1764,2286,CRM-02235,936,NOT MERGED,"same name, different company and different email (Pestel Studio / Marmar Studio Pty Ltd)"
+1767,2479,CRM-02238,1560,NOT MERGED,"same name, different company and different email (Calgal Partners / Mongor Foods Group)"
+1770,2261,CRM-02247,844,NOT MERGED,shared mailbox sales@rosbarworks.example.net used by different people
+1797,2382,CRM-02317,1206,NOT MERGED,"same name, different company and different email (Hovnid Works / Monkel Supply Ltd)"
+1805,2104,CRM-02339,326,NOT MERGED,shared mailbox info@fanfensystems.example.org used by different people
+1814,2218,CRM-02369,691,NOT MERGED,"same name, different company and different email (Vintor Supply Pty Ltd / Kelell Supply Group)"
+1816,2153,CRM-02376,468,NOT MERGED,"same name, different company and different email (Fanhov Foods / Yartam Works Group)"
+1835,2410,CRM-02450,1300,NOT MERGED,"same name, different company and different email (Wexket Studio / Rosros Works Group)"
+1845,2501,CRM-02491,1642,NOT MERGED,"same name, different company and different email (Silfan Systems Pty Ltd / Vinhov Works Ltd)"
+1852,2151,CRM-02509,465,NOT MERGED,shared mailbox sales@tamgorfoods.example.net used by different people
+1863,2273,CRM-02538,886,NOT MERGED,"same name, different company and different email (Nidgor Systems Group / Kettam Works Ltd)"
+1872,2470,CRM-02572,1538,NOT MERGED,"same name, different company and different email (Zulros Supply Pty Ltd / Vinhal Studio Ltd)"
+1880,2108,CRM-02608,334,NOT MERGED,shared mailbox accounts@dorgorsystems.example.org used by different people
+1893,2169,CRM-02649,513,NOT MERGED,"same name, different company and different email (Monhov Works / Barros Supply Pty Ltd)"
+1918,2185,CRM-02730,576,NOT MERGED,shared mailbox sales@pomtamworks.example.net used by different people
+1929,2518,CRM-02760,1710,NOT MERGED,shared mailbox sales@kelsilpartners.example.org used by different people
+1956,2574,CRM-02840,1925,NOT MERGED,"same name, different company and different email (Fentor Supply / Dordor Foods Group)"
+1970,2522,CRM-02889,1727,NOT MERGED,shared mailbox info@dorlurfoods.example.net used by different people
+1988,2166,CRM-02949,510,NOT MERGED,shared mailbox accounts@tamyarfoods.example.com used by different people
+1989,2031,CRM-02951,124,NOT MERGED,"same name, different company and different email (Monket Works / Nidtor Works Pty Ltd)"
+1997,2595,CRM-02977,1965,NOT MERGED,"same name, different company and different email (Brenfan Works Ltd / Gorcal Foods Pty Ltd)"

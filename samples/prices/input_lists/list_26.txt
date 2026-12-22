@@ -1,0 +1,16 @@
+Vingal Trade Group
+Trade price list - July 2026
+
+SKU|UOM|Item|Price (USD)
+GSK-1884|bx/100|Slotted rail Type KELLUR|POA
+GSK-6278|ea|Steel bushing 25mm|121.15
+GSK-3222|roll|Slotted bolt 2in|196.90
+GSK-8602|bx/100|Steel coupling M8|35.19
+GSK-8966|ctn/12|Flanged fitting Type ROSZUL|286.87
+GSK-4724|pk/10|Sealed bearing M10|94.51
+GSK-7920|bx/100|Compact rail M10|228.20
+GSK-9151|roll|Angled bushing M6|136.99
+GSK-1798|bx/50|Narrow bearing M6|314.53
+GSK-2670|pk/25|Flat bearing M10|267.74
+
+End of list

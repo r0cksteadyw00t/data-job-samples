@@ -1,0 +1,25 @@
+DORLUR SUPPLY CO
+PRICE LIST effective 01/07/2026
+All prices in USD, excluding GST
+
+SKU         Description                     Unit          Price
+GSK-4135    Nylon hinge M8                  roll          263.68
+GSK-9072    Narrow gasket 25mm              each          433.47
+GSK-2124    Zinc spring 2in                 metre         116.50
+GSK-7361    Sealed clamp 3/4in              carton 12     11.06
+GSK-9452    Angled spring M8                pack 10       274.64
+GSK-7431    Angled bracket Type POMNID      roll          96.65
+GSK-7324    Compact bolt 3/4in              kg            352.91
+GSK-8321    Heavy duty valve M8             kg            94.53
+GSK-6247    Slotted fitting 40mm            pack 10       401.23
+GSK-9321    Steel latch 40mm                pack 10       449.93
+GSK-5555    Sealed bolt M10                 box 100       356.93
+GSK-7054    Brass rail M6                   carton 12     85.88
+
+-------------------- Page 2 of 2 --------------------
+
+SKU         Description                     Unit          Price
+GSK-7799    Zinc bracket 2in                box 50        59.79
+GSK-1648    Zinc knob 25mm                  kg            354.34
+
+Prices subject to change without notice.

@@ -1,0 +1,21 @@
+Zultelkel Parts Pty Ltd
+Trade price list - 1 July 2026
+
+Description,Code,Price (AUD),Pack
+Zinc gasket 40mm,FTG-7981,204.65,pk/25
+Round bushing 3/4in,FTG-7222,33.91,pk/10
+Slotted bearing M10,FTG-4307,106.80,bx/100
+Flat bolt M6,FTG-3837,POA,kg
+Narrow coupling 3/4in,FTG-1830,376.20,bx/50
+Compact bolt 2in,FTG-6936,91.60,pk/10
+Angled bearing 2in,FTG-2462,51.12,ctn/12
+Flat valve M10,FTG-1976,459.25,ctn/12
+Angled spring Type WEXTEL,FTG-5976,260.03,bx/100
+Heavy duty bearing 3/4in,FTG-3434,214.08,bx/100
+Compact knob M6,FTG-2088,290.14,bx/100
+Round spring Type QUAVIN,FTG-5617,185.42,ea
+Nylon gasket 40mm,FTG-8910,118.18,ctn/12
+Angled fitting 3/4in,FTG-8179,385.36,ea
+Brass knob 3/4in,FTG-4525,305.03,m
+
+End of list

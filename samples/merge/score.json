@@ -1,0 +1,17 @@
+{
+ "crm_rows": 2000,
+ "list_rows": 2000,
+ "true_pairs": 1400,
+ "pairs_joined_correctly": 1398,
+ "pairs_joined_total": 1398,
+ "wrong_joins": 0,
+ "missed_pairs": 2,
+ "true_conflicts": 409,
+ "conflicts_listed": 409,
+ "spurious_conflicts": 0,
+ "consent_rows_that_must_be_no": 646,
+ "consent_unsafe_rows": 0,
+ "possible_matches": 46,
+ "rows_for_review": 460,
+ "people_out": 2602
+}

@@ -178,6 +178,9 @@ def parse_date(raw, country):
     s = squash(raw)
     if not s or s.lower() in ("n/a", "tbc", "-"):
         return "", None
+    s = re.sub(r"[ T]\d{1,2}:\d{2}(:\d{2})?(\.\d+)?\s*(Z|[+-]\d{2}:?\d{2})?$", "", s)      # a time of day after the date is dropped
+    if re.fullmatch(r"\d{5}\.\d+", s):                                                  # an Excel serial with a fraction (44305.0, 44305.5)
+        s = s.split(".")[0]
     try:
         if re.fullmatch(r"\d{8}", s):
             return datetime.date(int(s[:4]), int(s[4:6]), int(s[6:])).isoformat(), None
@@ -255,7 +258,7 @@ def parse_money(raw, country):
 
 # ------------------------------------------------------------------ one row
 class Row:
-    __slots__ = ("src", "first", "last", "company", "email", "phone", "country", "city", "joined", "value", "currency", "flags", "notes")
+    __slots__ = ("src", "first", "last", "company", "email", "phone", "country", "city", "joined", "value", "currency", "flags", "notes", "rawdate")
 
 
 def normalise(src, cells):
@@ -313,6 +316,7 @@ def normalise(src, cells):
             country = {"pty ltd": "Australia", "ltd": "United Kingdom", "inc": "United States", "llc": "United States"}.get(suf, "")
     r.country = country
     r.city = title_words(city_raw) if city_raw else ""
+    r.rawdate = g("joined")
     r.joined, prob = parse_date(g("joined"), country)
     if prob:
         r.flags.append(prob)
@@ -320,6 +324,48 @@ def normalise(src, cells):
     if prob:
         r.flags.append(prob)
     return r
+
+
+
+NUMERIC_DATE = re.compile(r"^(\d{1,2})[/.-](\d{1,2})[/.-](\d{2}|\d{4})$")
+
+
+def date_order(raw):
+    """-> 'dmy' (day must come first: first number above 12), 'mdy' (second number above 12), 'amb' (both 12 or less and different) or None."""
+    m = NUMERIC_DATE.match(squash(raw))
+    if not m:
+        return None
+    a, b = int(m[1]), int(m[2])
+    if a > 12 and b <= 12:
+        return "dmy"
+    if b > 12 and a <= 12:
+        return "mdy"
+    if a <= 12 and b <= 12 and a != b:
+        return "amb"
+    return None
+
+
+def resolve_mixed_dates(rows):
+    """ROUND 10. Within one country a file should use one day/month order. Count rows that PROVE day-first and rows that PROVE month-first.
+    If both kinds exist for a country, no ambiguous date of that country is guessed: it is left blank and listed for a person.
+    -> {country: {"day_first": n, "month_first": n, "mixed": bool, "sent_to_human": n}}"""
+    ev = {}
+    for r in rows:
+        k = date_order(r.rawdate) if r.country else None
+        if k in ("dmy", "mdy"):
+            ev.setdefault(r.country, {"dmy": 0, "mdy": 0})[k] += 1
+    report = {}
+    for country, e in ev.items():
+        mixed = e["dmy"] > 0 and e["mdy"] > 0
+        sent = 0
+        if mixed:
+            for r in rows:
+                if r.country == country and date_order(r.rawdate) == "amb":
+                    r.joined = ""
+                    r.flags = [f for f in r.flags if f not in ("AMBIGUOUS_DATE", "BAD_DATE")] + ["MIXED_DATE_ORDER"]
+                    sent += 1
+        report[country] = {"day_first": e["dmy"], "month_first": e["mdy"], "mixed": mixed, "sent_to_human": sent}
+    return report
 
 
 # ------------------------------------------------------------------ de-duplication
@@ -490,7 +536,7 @@ def merge(cluster):
     for r in rows:
         for fl in r.flags:
             # a problem on one row is moot when another row of the same contact supplies the value
-            gone = {"BAD_EMAIL": out["email"], "BAD_PHONE": out["phone"], "AMBIGUOUS_DATE": out["joined"], "BAD_DATE": out["joined"],
+            gone = {"BAD_EMAIL": out["email"], "BAD_PHONE": out["phone"], "AMBIGUOUS_DATE": out["joined"], "MIXED_DATE_ORDER": out["joined"], "BAD_DATE": out["joined"],
                     "AMBIGUOUS_CURRENCY": out["value"] and out["currency"], "BAD_VALUE": out["value"],
                     "MISSING_LAST_NAME": out["last"], "COUNTRY_MISMATCH": "", "BAD_COUNTRY": out["country"]}.get(fl, "")
             if not gone and fl not in flags:
@@ -507,28 +553,124 @@ def merge(cluster):
 
 
 # ------------------------------------------------------------------ io
-def read_rows(path):
-    with open(path, "rb") as fh:
-        raw = fh.read()
+SEPARATORS = (",", ";", "\t", "|")
+
+
+def map_header(h):
+    """ROUND 10: a header text -> one of name/company/email/phone/country/city/joined/value/notes, or '' for a column we do not use.
+    Exact aliases first (round 9), then word rules for the many ways a system names the same column. Returns '' when unsure."""
+    k = re.sub(r"[^a-z]", "", h.lower())
+    if k in ALIASES:
+        return ALIASES[k]
+    words = set(re.findall(r"[a-z]+", re.sub(r"\(.*?\)", " ", h.lower()))) | set(re.findall(r"[a-z]+", h.lower().replace("-", "")))
+    k2 = re.sub(r"[^a-z]", "", re.sub(r"\(.*?\)", "", h.lower()))
+    if k2 in ALIASES:
+        return ALIASES[k2]
+    if "email" in k2 or "mail" in words:
+        return "email"
+    if words & {"phone", "mobile", "tel", "telephone", "cell"} or "phone" in k2 or "mobile" in k2:
+        return "phone"
+    if words & {"company", "organisation", "organization", "business", "employer", "firm"} or "organi" in k2 or "company" in k2:
+        return "company"
+    if words & {"country", "nation"}:
+        return "country"
+    if words & {"city", "town", "suburb"} or "city" in k2 or "town" in k2:
+        return "city"
+    if words & {"joined", "signup", "signed", "since", "registered"} or "signup" in k2 or "joined" in k2:
+        return "joined"
+    if words & {"value", "amount", "spend", "spent", "revenue", "total"} or "ordervalue" in k2 or "orderamount" in k2:
+        return "value"
+    if words & {"note", "notes", "comment", "comments", "remarks", "remark"}:
+        return "notes"
+    if "name" in words or k2.endswith("name"):
+        return "name"
+    return ""
+
+
+def decode_bytes(raw):
     for enc in ("utf-8-sig", "cp1252"):
         try:
-            text = raw.decode(enc)
-            break
+            return raw.decode(enc)
         except UnicodeDecodeError:
             continue
-    rdr = csv.reader(io.StringIO(text, newline=""))
-    head = next(rdr)
-    cols = [ALIASES.get(re.sub(r"[^a-z]", "", h.lower()), "") for h in head]
-    rows = []
-    for i, rec in enumerate(rdr, 1):
+    return raw.decode("latin-1")
+
+
+def find_header(text):
+    """-> (separator, header_record_index, columns) or None. Tries each separator on the first 15 records; the header is the first record
+    in which at least 3 columns are recognised (one of them name, email or company). Records above it (titles, blank lines) are skipped."""
+    best = None
+    for si, sep in enumerate(SEPARATORS):
+        rdr = csv.reader(io.StringIO(text, newline=""), delimiter=sep)
+        for ri, rec in enumerate(rdr):
+            if ri >= 15:
+                break
+            cols = [map_header(h) for h in rec]
+            known = [c for c in cols if c]
+            if (len(known) >= 3 and set(known) & {"name", "email", "company"}) or (len(known) == 2 and "email" in known and set(known) & {"name", "company"}):
+                score = (len(known), -si)
+                if best is None or score > best[0]:
+                    best = (score, sep, ri, cols)
+                break
+    return None if best is None else (best[1], best[2], best[3])
+
+
+def is_repeat_header(rec, cols):
+    seen = [map_header(x) for x in rec]
+    return len([s for s in seen if s]) >= 3 and [s for s in seen if s] == [c for c in cols if c][:len([s for s in seen if s])]
+
+
+SKIP_JUNK = True           # skip repeated header lines, total lines and single-cell lines below the data (listed in the change log)
+TOTAL_RE = re.compile(r"^\s*(grand\s+|sub\s*-?)?totals?\s*:?\s*$", re.I)
+
+
+def read_table(path):
+    """-> (rows, info). rows: list of (record number, cells); record numbers count every record after the header line (blank lines and
+    junk included). info: separator, header position, columns not used, rows skipped as repeated headers or totals."""
+    text = decode_bytes(open(path, "rb").read())
+    found = find_header(text)
+    if found is None:
+        head = next(csv.reader(io.StringIO(text, newline="")), [])
+        return [], {"error": "no header row recognised", "first_record": head[:6]}
+    sep, hi, cols = found
+    rdr = csv.reader(io.StringIO(text, newline=""), delimiter=sep)
+    raw_head = None
+    rows, skipped, ndata = [], [], 0
+    for ri, rec in enumerate(rdr):
+        if ri < hi:
+            continue
+        if ri == hi:
+            raw_head = rec
+            continue
+        i = ri - hi
         if not any(c.strip() for c in rec):
+            continue
+        if SKIP_JUNK and is_repeat_header(rec, cols):
+            skipped.append((i, "repeated header row skipped"))
+            continue
+        nonempty = [c for c in rec if c.strip()]
+        if SKIP_JUNK and len(nonempty) <= 2 and any(TOTAL_RE.match(x) for x in rec):
+            skipped.append((i, "total row skipped"))
+            continue
+        if SKIP_JUNK and len(nonempty) <= 1 and len(rec) <= 1:
+            skipped.append((i, "single-cell line below the data skipped"))
             continue
         cells = {}
         for c, v in zip(cols, rec):
-            if c:
+            if c and c not in cells:
                 cells[c] = v
+        if SKIP_JUNK and not any(squash(cells.get(k, "")) for k in ("name", "company", "email", "phone")):
+            skipped.append((i, "row with no name, company, email or phone (for example an unlabelled total) skipped"))
+            continue
         rows.append((i, cells))
-    return rows
+    unused = [h for h, c in zip(raw_head, cols) if not c]
+    dup = [h for j, (h, c) in enumerate(zip(raw_head, cols)) if c and c in cols[:j]]
+    return rows, {"separator": {",": "comma", ";": "semicolon", "\t": "tab", "|": "pipe"}[sep], "header_record": hi + 1, "columns_not_used": unused,
+                  "duplicate_columns_ignored": dup, "skipped": skipped}
+
+
+def read_rows(path):
+    return read_table(path)[0]
 
 
 def col_letter(i):
@@ -540,46 +682,16 @@ def col_letter(i):
 
 
 def write_xlsx(path, sheets):
-    """sheets: list of (name, columns, rows as lists). Standard-library zip of XML; numbers stay numbers, the rest is text."""
-    def cell(r, c, v, num):
-        ref = "%s%d" % (col_letter(c), r)
-        if v == "" or v is None:
-            return ""
-        if num:
-            return '<c r="%s"><v>%s</v></c>' % (ref, v)
-        return '<c r="%s" t="inlineStr"><is><t xml:space="preserve">%s</t></is></c>' % (ref, escape(str(v)))
-    parts = {}
-    for n, (name, cols, rows) in enumerate(sheets, 1):
-        numeric = {i for i, c in enumerate(cols) if c == "order_value"}
-        widths = "".join('<col min="%d" max="%d" width="%d" customWidth="1"/>' % (i + 1, i + 1, w)
-                         for i, w in enumerate(max([len(str(c))] + [min(len(str(r[i])), 60) for r in rows[:200]]) + 2 for i, c in enumerate(cols)))
-        x = ['<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">'
-             '<sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews>'
-             '<cols>%s</cols><sheetData>' % widths]
-        x.append('<row r="1">' + "".join(cell(1, i, c, False) for i, c in enumerate(cols)) + "</row>")
-        for k, row in enumerate(rows, 2):
-            x.append('<row r="%d">' % k + "".join(cell(k, i, v, i in numeric) for i, v in enumerate(row)) + "</row>")
-        x.append("</sheetData></worksheet>")
-        parts["xl/worksheets/sheet%d.xml" % n] = "".join(x)
-    ct = "".join('<Override PartName="/xl/worksheets/sheet%d.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>' % n for n in range(1, len(sheets) + 1))
-    parts["[Content_Types].xml"] = ('<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">'
-                                    '<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/>'
-                                    '<Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/>' + ct + '</Types>')
-    parts["_rels/.rels"] = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>'
-    parts["xl/workbook.xml"] = ('<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets>'
-                                + "".join('<sheet name="%s" sheetId="%d" r:id="rId%d"/>' % (escape(s[0]), n, n) for n, s in enumerate(sheets, 1)) + "</sheets></workbook>")
-    parts["xl/_rels/workbook.xml.rels"] = ('<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'
-                                           + "".join('<Relationship Id="rId%d" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet%d.xml"/>' % (n, n) for n in range(1, len(sheets) + 1))
-                                           + "</Relationships>")
-    with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as z:
-        for name in sorted(parts, key=lambda p: (p != "[Content_Types].xml", p)):
-            z.writestr(zipfile.ZipInfo(name, (2026, 12, 22, 0, 0, 0)), parts[name])
+    """Shared writer (datajob/xlsxw.py): shared strings, numbers as numbers for order_value."""
+    from .xlsxw import write_xlsx as w
+    w(path, sheets, numeric=("order_value",))
 
 
 REASON_TEXT = {
     "MISSING_LAST_NAME": "only one name word; surname unknown", "MISSING_NAME": "no name on any row of this contact",
     "MISSING_COMPANY": "no company", "MISSING_EMAIL": "no email on any row", "BAD_EMAIL": "email present but not a valid address",
     "BAD_PHONE": "phone number could not be read as a valid number", "AMBIGUOUS_DATE": "day/month order unknowable (no country)",
+    "MIXED_DATE_ORDER": "this file writes dates both day-first and month-first for this country; day and month of this date cannot be told apart, left blank",
     "BAD_DATE": "date could not be read", "AMBIGUOUS_CURRENCY": "currency unknown ($ with no country)", "BAD_VALUE": "amount could not be read",
     "COUNTRY_MISMATCH": "country column disagrees with the phone number", "BAD_COUNTRY": "country text not recognised",
     "FIELD_CONFLICT": "rows of this contact disagree on a value; one kept, see list",
@@ -587,8 +699,11 @@ REASON_TEXT = {
 
 
 def clean(inp, outdir, stem="contacts_clean"):
-    src_rows = read_rows(inp)
+    src_rows, info = read_table(inp)
+    if not src_rows and info.get("error"):
+        raise ValueError(info["error"])
     rows = [normalise(i, c) for i, c in src_rows]
+    date_report = resolve_mixed_dates(rows)
     clusters, mlog, refused = dedupe(rows)
     outs, needs, changelog = [], [], []
     raw_by = {i: c for i, c in src_rows}
@@ -618,6 +733,8 @@ def clean(inp, outdir, stem="contacts_clean"):
             o = next(x for x in outs if x["contact_id"] == cid)
             if "POSSIBLE_DUPLICATE" not in o["review"]:
                 o["review"] = (o["review"] + ";" if o["review"] else "") + "POSSIBLE_DUPLICATE"
+    for i, why in info.get("skipped", []):
+        changelog.append(["", str(i), "row skipped: " + why, "", "", ""])
     os.makedirs(outdir, exist_ok=True)
     table = [[o[c] for c in OUT_COLS] for o in outs]
     with open(os.path.join(outdir, stem + ".csv"), "w", encoding="utf-8-sig", newline="") as f:
@@ -629,10 +746,12 @@ def clean(inp, outdir, stem="contacts_clean"):
             w = csv.writer(f, lineterminator="\r\n"); w.writerow(cols); w.writerows(data)
     write_xlsx(os.path.join(outdir, stem + ".xlsx"), [("Cleaned", OUT_COLS, table), ("Change log", ch_cols, changelog), ("Needs a human", nh_cols, needs)])
     fixes = [c for c in changelog if c[2].startswith("column fix")]
+    skipped = [c for c in changelog if c[2].startswith("row skipped")]
     review_rows = sum(1 for o in outs if o["review"])
     summary = {"source_rows": len(rows), "output_rows": len(outs), "rows_merged_away": len(rows) - len(outs),
-               "merge_groups": len(changelog) - len(fixes), "rows_needing_a_human": review_rows,
-               "pairs_refused_not_merged": len(refused), "wrong_column_values_moved": len(fixes)}
+               "merge_groups": len(changelog) - len(fixes) - len(skipped), "junk_rows_skipped": len(skipped), "rows_needing_a_human": review_rows,
+               "pairs_refused_not_merged": len(refused), "wrong_column_values_moved": len(fixes),
+               "date_order_by_country": date_report}
     with open(os.path.join(outdir, "run_summary.json"), "w", encoding="utf8") as f:
         json.dump(summary, f, indent=1)
     return outs, needs, changelog, summary

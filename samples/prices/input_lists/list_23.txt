@@ -1,0 +1,48 @@
+Vinnid Supply Group
+Valid from 2026-07-01
+Prices quoted in AUD
+
+Code BRK-2662  Flanged bolt 3/4in
+    Pack: ea    Your price: $360.10
+Code BRK-9690  Nylon hinge 40mm
+    Pack: bx/50    Your price: 128.34
+Code BRK-6811  Narrow washer 3/4in
+    Pack: pk/10    Your price: 330.67
+Code BRK-9528  Brass hinge M10
+    Pack: roll    Your price: $109.18
+Code BRK-9515  Brass knob 40mm
+    Pack: roll    Your price: AUD 420.05
+Code BRK-1062  Compact bearing 40mm
+    Pack: roll    Your price: $246.01
+Code BRK-5656  Sealed knob Type YARMON
+    Pack: ea    Your price: 98.74
+Code BRK-1281  Angled clamp 3/4in
+    Pack: ea    Your price: AUD 188.05
+Code BRK-8174  Compact rail 25mm
+    Pack: ea    Your price: 466.21
+Code BRK-1715  Nylon valve M8
+    Pack: bx/100    Your price: AUD 390.64
+Code BRK-6728  Steel valve 2in
+    Pack: kg    Your price: POA
+Code BRK-3216  Flanged knob 3/4in
+    Pack: ctn/12    Your price: 110.70
+Code BRK-4382  Slotted gasket M6
+    Pack: pk/25    Your price: $85.72
+Code BRK-9897  Flanged bolt Type ROSVIN
+    Pack: pk/10    Your price: 145.21
+Code BRK-3601  Flanged bracket Type TAMZUL
+    Pack: m    Your price: $325.25
+Code BRK-2161  Flanged spring 3/4in
+    Pack: kg    Your price: $433.52
+Code BRK-5663  Brass spring M8
+    Pack: pk/25    Your price: 289.40
+Code BRK-8283  Sealed spring M10
+    Pack: pk/25    Your price: POA
+Code BRK-5052  Narrow spring M10
+    Pack: m    Your price: 418.35
+Code BRK-2764  Sealed rail 2in
+    Pack: bx/100    Your price: AUD 426.81
+Code BRK-1436  Steel bolt 3/4in
+    Pack: ea    Your price: $354.37
+Code BRK-2967  Slotted gasket 40mm
+    Pack: roll    Your price: 285.37

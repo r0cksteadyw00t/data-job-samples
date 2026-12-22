@@ -1,0 +1,34 @@
+HOVDOR WHOLESALE PTY LTD
+PRICE LIST effective July 2026
+Currency: USD
+
+Code        Description                         Unit          Price
+BRK-1759    Brass latch M10                     carton 12     198.67
+BRK-9160    Twin washer 3/4in                   roll          213.61
+BRK-9148    Zinc bushing M6                     box 50        424.55
+BRK-1572    Slotted bracket M8                  roll          54.44
+BRK-5140    Zinc rail 25mm                      pack 10       230.02
+BRK-1450    Flat bushing 2in                    kg            121.37
+BRK-8856    Round knob 2in                      box 100       234.61
+BRK-4302    Twin coupling M6                    roll          325.40
+BRK-2347    Compact washer M6                   roll          439.16
+BRK-7676    Compact bearing M10                 metre         46.78
+BRK-9220    Compact bearing 25mm                kg            121.29
+BRK-5343    Twin bolt M8                        box 50        273.62
+
+-------------------- Page 2 of 2 --------------------
+
+Code        Description                         Unit          Price
+BRK-5092    Twin gasket 2in                     roll          399.69
+BRK-4689    Nylon rail M6                       box 100       470.99
+BRK-5790    Brass clamp 2in                     pack 10       79.60
+BRK-7084    Flat gasket 3/4in                   pack 25       99.74
+BRK-2459    Sealed coupling 3/4in               each          244.77
+BRK-6671    Flanged bearing 3/4in               pack 10       368.12
+BRK-6941    Heavy duty fitting Type LURMON      carton 12     435.38
+BRK-9768    Angled coupling M6                  carton 12     77.86
+BRK-9686    Zinc spring M10                     box 50        399.72
+BRK-5000    Zinc clamp M8                       box 50        389.30
+BRK-2099    Flanged latch M8                    each          427.78
+
+Prices subject to change without notice.

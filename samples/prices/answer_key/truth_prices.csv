@@ -1,0 +1,685 @@
+file,sku,description,unit,price,currency,supplier
+list_01.txt,HNG-9214,Heavy duty bracket M6,each,467.36,AUD,Pesgal Trade Group
+list_01.txt,HNG-3545,Zinc rail M8,metre,282.82,AUD,Pesgal Trade Group
+list_01.txt,HNG-9626,Compact valve M8,box of 100,164.30,AUD,Pesgal Trade Group
+list_01.txt,HNG-9090,Compact bearing Type TAMLUR,box of 100,176.20,AUD,Pesgal Trade Group
+list_01.txt,HNG-2255,Zinc spring 2in,carton of 12,269.50,AUD,Pesgal Trade Group
+list_01.txt,HNG-4492,Round bearing M8,roll,23.26,AUD,Pesgal Trade Group
+list_01.txt,HNG-4195,Brass clamp 2in,kg,124.77,AUD,Pesgal Trade Group
+list_01.txt,HNG-6702,Slotted washer 40mm,box of 50,479.51,AUD,Pesgal Trade Group
+list_01.txt,HNG-1732,Flanged spring M6,roll,23.28,AUD,Pesgal Trade Group
+list_01.txt,HNG-8625,Slotted rail M10,pack of 25,390.88,AUD,Pesgal Trade Group
+list_01.txt,HNG-6366,Slotted valve M8,pack of 25,290.05,AUD,Pesgal Trade Group
+list_01.txt,HNG-8086,Angled spring M10,carton of 12,119.26,AUD,Pesgal Trade Group
+list_01.txt,HNG-8752,Heavy duty knob 25mm,box of 100,424.61,AUD,Pesgal Trade Group
+list_01.txt,HNG-4901,Flanged valve M10,pack of 10,297.19,AUD,Pesgal Trade Group
+list_01.txt,HNG-5833,Zinc bushing 40mm,kg,127.71,AUD,Pesgal Trade Group
+list_01.txt,HNG-8200,Flat bearing 25mm,pack of 10,139.40,AUD,Pesgal Trade Group
+list_01.txt,HNG-8338,Angled clamp M10,box of 50,57.94,AUD,Pesgal Trade Group
+list_02.txt,WSH-7333,Flanged gasket 40mm,carton of 12,68.51,GBP,Zulyarqua Industrial Pty Ltd
+list_02.txt,WSH-1023,Angled rail 3/4in,box of 50,282.87,GBP,Zulyarqua Industrial Pty Ltd
+list_02.txt,WSH-6293,Sealed rail M8,pack of 10,400.47,GBP,Zulyarqua Industrial Pty Ltd
+list_02.txt,WSH-7609,Narrow coupling M6,kg,204.98,GBP,Zulyarqua Industrial Pty Ltd
+list_02.txt,WSH-9262,Angled clamp M10,kg,15.76,GBP,Zulyarqua Industrial Pty Ltd
+list_02.txt,WSH-9737,Round clamp 40mm,box of 50,155.83,GBP,Zulyarqua Industrial Pty Ltd
+list_02.txt,WSH-6609,Sealed bolt M8,box of 100,433.26,GBP,Zulyarqua Industrial Pty Ltd
+list_02.txt,WSH-1578,Round bushing 40mm,each,289.76,GBP,Zulyarqua Industrial Pty Ltd
+list_02.txt,WSH-6330,Zinc fitting 25mm,pack of 25,275.89,GBP,Zulyarqua Industrial Pty Ltd
+list_02.txt,WSH-7481,Heavy duty rail M6,carton of 12,366.40,GBP,Zulyarqua Industrial Pty Ltd
+list_02.txt,WSH-5669,Slotted gasket 40mm,pack of 10,280.36,GBP,Zulyarqua Industrial Pty Ltd
+list_02.txt,WSH-9391,Zinc bearing 25mm,roll,255.70,GBP,Zulyarqua Industrial Pty Ltd
+list_02.txt,WSH-4186,Twin bracket 25mm,box of 50,42.30,GBP,Zulyarqua Industrial Pty Ltd
+list_02.txt,WSH-8429,Compact bearing 40mm,each,207.81,GBP,Zulyarqua Industrial Pty Ltd
+list_02.txt,WSH-2134,Heavy duty bolt M8,pack of 25,54.77,GBP,Zulyarqua Industrial Pty Ltd
+list_02.txt,WSH-1317,Flanged bushing 40mm,box of 50,31.53,GBP,Zulyarqua Industrial Pty Ltd
+list_02.txt,WSH-9435,Round latch M8,pack of 10,476.47,GBP,Zulyarqua Industrial Pty Ltd
+list_02.txt,WSH-8343,Sealed washer 40mm,box of 100,55.27,GBP,Zulyarqua Industrial Pty Ltd
+list_02.txt,WSH-5429,Steel clamp M6,metre,408.22,GBP,Zulyarqua Industrial Pty Ltd
+list_02.txt,WSH-1026,Steel latch M8,pack of 10,293.84,GBP,Zulyarqua Industrial Pty Ltd
+list_02.txt,WSH-5206,Slotted hinge Type BARTEL,pack of 10,46.17,GBP,Zulyarqua Industrial Pty Ltd
+list_02.txt,WSH-9655,Round hinge M6,carton of 12,62.57,GBP,Zulyarqua Industrial Pty Ltd
+list_03.txt,SPR-9787,Flat rail Type LURNID,box of 50,352.60,NZD,Zulpom Trade Group
+list_03.txt,SPR-4362,Compact bracket 3/4in,box of 50,176.61,NZD,Zulpom Trade Group
+list_03.txt,SPR-9754,Brass bolt 2in,carton of 12,131.26,NZD,Zulpom Trade Group
+list_03.txt,SPR-5266,Nylon bushing M10,roll,66.48,NZD,Zulpom Trade Group
+list_03.txt,SPR-4967,Nylon coupling M6,carton of 12,353.56,NZD,Zulpom Trade Group
+list_03.txt,SPR-4517,Brass spring 40mm,box of 50,142.80,NZD,Zulpom Trade Group
+list_03.txt,SPR-4198,Zinc coupling M6,roll,140.60,NZD,Zulpom Trade Group
+list_03.txt,SPR-7366,Flanged bolt 25mm,metre,232.33,NZD,Zulpom Trade Group
+list_03.txt,SPR-3086,Compact hinge 40mm,kg,350.81,NZD,Zulpom Trade Group
+list_03.txt,SPR-6363,Angled valve 40mm,roll,466.29,NZD,Zulpom Trade Group
+list_03.txt,SPR-4813,Nylon clamp 25mm,metre,57.62,NZD,Zulpom Trade Group
+list_03.txt,SPR-7570,Flanged bearing M8,carton of 12,474.62,NZD,Zulpom Trade Group
+list_04.txt,SPR-1992,Brass coupling 25mm,metre,433.34,GBP,Monnid Trade Pty Ltd
+list_04.txt,SPR-9483,Twin latch 2in,pack of 25,400.33,GBP,Monnid Trade Pty Ltd
+list_04.txt,SPR-7402,Compact knob Type QUATEL,box of 50,164.58,GBP,Monnid Trade Pty Ltd
+list_04.txt,SPR-2900,Sealed hinge 40mm,box of 100,178.52,GBP,Monnid Trade Pty Ltd
+list_04.txt,SPR-1441,Heavy duty knob M8,kg,238.38,GBP,Monnid Trade Pty Ltd
+list_04.txt,SPR-6513,Twin valve M8,box of 100,,GBP,Monnid Trade Pty Ltd
+list_04.txt,SPR-9706,Sealed bearing Type WEXDOR,box of 50,430.35,GBP,Monnid Trade Pty Ltd
+list_04.txt,SPR-6003,Nylon rail Type HOVQUA,pack of 10,35.18,GBP,Monnid Trade Pty Ltd
+list_04.txt,SPR-4713,Slotted knob 2in,each,,GBP,Monnid Trade Pty Ltd
+list_04.txt,SPR-8528,Twin hinge M8,each,375.74,GBP,Monnid Trade Pty Ltd
+list_05.txt,VLV-4452,Flanged bushing 2in,each,411.26,NZD,Zultel Supply Group
+list_05.txt,VLV-3967,Zinc fitting M10,pack of 25,313.44,NZD,Zultel Supply Group
+list_05.txt,VLV-9282,Compact spring 3/4in,metre,147.17,NZD,Zultel Supply Group
+list_05.txt,VLV-9776,Angled bolt 25mm,box of 100,143.50,NZD,Zultel Supply Group
+list_05.txt,VLV-2464,Zinc fitting 3/4in,box of 50,81.82,NZD,Zultel Supply Group
+list_05.txt,VLV-4563,Steel coupling 3/4in,kg,216.09,NZD,Zultel Supply Group
+list_05.txt,VLV-5915,Flanged hinge Type MONGAL,box of 100,7.65,NZD,Zultel Supply Group
+list_05.txt,VLV-2682,Heavy duty hinge M8,carton of 12,462.40,NZD,Zultel Supply Group
+list_05.txt,VLV-9885,Twin clamp M10,kg,24.09,NZD,Zultel Supply Group
+list_05.txt,VLV-2494,Nylon clamp M10,box of 100,431.90,NZD,Zultel Supply Group
+list_05.txt,VLV-3805,Slotted bolt 2in,pack of 25,307.51,NZD,Zultel Supply Group
+list_05.txt,VLV-6177,Sealed knob M8,each,366.45,NZD,Zultel Supply Group
+list_05.txt,VLV-5327,Flat bearing M6,roll,164.22,NZD,Zultel Supply Group
+list_05.txt,VLV-9618,Zinc clamp M6,box of 50,416.22,NZD,Zultel Supply Group
+list_05.txt,VLV-1400,Brass clamp 2in,roll,106.45,NZD,Zultel Supply Group
+list_05.txt,VLV-7572,Sealed clamp 25mm,kg,385.54,NZD,Zultel Supply Group
+list_05.txt,VLV-3819,Narrow clamp Type KELKEL,pack of 25,266.82,NZD,Zultel Supply Group
+list_05.txt,VLV-7625,Nylon knob Type YARLUR,pack of 10,,NZD,Zultel Supply Group
+list_05.txt,VLV-5539,Narrow rail M6,metre,45.16,NZD,Zultel Supply Group
+list_06.txt,FTG-6543,Narrow latch M6,box of 100,277.42,NZD,Nidlurpes Trade Co
+list_06.txt,FTG-9326,Flanged rail M10,metre,88.51,NZD,Nidlurpes Trade Co
+list_06.txt,FTG-1235,Heavy duty bracket M10,kg,,NZD,Nidlurpes Trade Co
+list_06.txt,FTG-8444,Sealed hinge 25mm,roll,168.34,NZD,Nidlurpes Trade Co
+list_06.txt,FTG-9837,Brass bolt M8,box of 100,274.06,NZD,Nidlurpes Trade Co
+list_06.txt,FTG-5263,Angled bracket 3/4in,kg,281.17,NZD,Nidlurpes Trade Co
+list_06.txt,FTG-3768,Brass gasket M6,kg,259.09,NZD,Nidlurpes Trade Co
+list_06.txt,FTG-4600,Slotted latch 2in,each,146.52,NZD,Nidlurpes Trade Co
+list_06.txt,FTG-2298,Nylon coupling 2in,box of 50,255.51,NZD,Nidlurpes Trade Co
+list_06.txt,FTG-7882,Nylon bearing 25mm,pack of 10,365.23,NZD,Nidlurpes Trade Co
+list_07.txt,VLV-6281,Zinc washer 2in,carton of 12,320.64,AUD,Galqua Supply Pty Ltd
+list_07.txt,VLV-5100,Brass bushing M8,carton of 12,255.37,AUD,Galqua Supply Pty Ltd
+list_07.txt,VLV-5894,Flat rail 2in,carton of 12,458.58,AUD,Galqua Supply Pty Ltd
+list_07.txt,VLV-6665,Narrow gasket M6,pack of 25,478.61,AUD,Galqua Supply Pty Ltd
+list_07.txt,VLV-4477,Round knob Type MONYAR,box of 100,414.97,AUD,Galqua Supply Pty Ltd
+list_07.txt,VLV-7014,Narrow washer M10,metre,334.50,AUD,Galqua Supply Pty Ltd
+list_07.txt,VLV-7600,Steel bushing M6,roll,290.79,AUD,Galqua Supply Pty Ltd
+list_07.txt,VLV-4400,Heavy duty valve 25mm,roll,225.65,AUD,Galqua Supply Pty Ltd
+list_07.txt,VLV-7980,Zinc spring 3/4in,roll,198.14,AUD,Galqua Supply Pty Ltd
+list_07.txt,VLV-8780,Sealed bearing M6,roll,61.69,AUD,Galqua Supply Pty Ltd
+list_07.txt,VLV-9086,Flat coupling 3/4in,box of 50,103.52,AUD,Galqua Supply Pty Ltd
+list_07.txt,VLV-8397,Brass valve 2in,roll,442.99,AUD,Galqua Supply Pty Ltd
+list_07.txt,VLV-5401,Zinc knob M10,carton of 12,35.13,AUD,Galqua Supply Pty Ltd
+list_07.txt,VLV-4224,Brass spring M8,kg,236.73,AUD,Galqua Supply Pty Ltd
+list_07.txt,VLV-6799,Heavy duty valve 40mm,metre,476.09,AUD,Galqua Supply Pty Ltd
+list_07.txt,VLV-5846,Heavy duty fitting Type DORTEL,metre,351.34,AUD,Galqua Supply Pty Ltd
+list_07.txt,VLV-3344,Zinc washer 40mm,each,182.46,AUD,Galqua Supply Pty Ltd
+list_07.txt,VLV-8714,Compact bushing 40mm,roll,333.79,AUD,Galqua Supply Pty Ltd
+list_07.txt,VLV-2227,Zinc rail M10,metre,307.54,AUD,Galqua Supply Pty Ltd
+list_07.txt,VLV-9251,Heavy duty rail 40mm,kg,277.42,AUD,Galqua Supply Pty Ltd
+list_07.txt,VLV-4502,Round hinge M6,each,,AUD,Galqua Supply Pty Ltd
+list_07.txt,VLV-8042,Heavy duty knob M10,metre,32.35,AUD,Galqua Supply Pty Ltd
+list_07.txt,VLV-6265,Heavy duty hinge M8,each,168.29,AUD,Galqua Supply Pty Ltd
+list_07.txt,VLV-2618,Flat rail M10,metre,257.91,AUD,Galqua Supply Pty Ltd
+list_07.txt,VLV-3882,Brass bolt M8,each,46.52,AUD,Galqua Supply Pty Ltd
+list_08.txt,GSK-1315,Sealed bearing 2in,pack of 10,47.34,AUD,Kettampes Supply Ltd
+list_08.txt,GSK-9619,Steel clamp M10,metre,288.47,AUD,Kettampes Supply Ltd
+list_08.txt,GSK-9392,Slotted bearing M8,kg,363.98,AUD,Kettampes Supply Ltd
+list_08.txt,GSK-8838,Steel fitting 25mm,metre,320.74,AUD,Kettampes Supply Ltd
+list_08.txt,GSK-6513,Steel washer 25mm,pack of 25,296.28,AUD,Kettampes Supply Ltd
+list_08.txt,GSK-1419,Nylon fitting Type ZULPOM,box of 50,438.01,AUD,Kettampes Supply Ltd
+list_08.txt,GSK-4950,Zinc bearing M6,metre,65.84,AUD,Kettampes Supply Ltd
+list_08.txt,GSK-3885,Round knob Type YARZUL,kg,106.01,AUD,Kettampes Supply Ltd
+list_08.txt,GSK-3018,Heavy duty spring 40mm,carton of 12,27.69,AUD,Kettampes Supply Ltd
+list_08.txt,GSK-1497,Twin fitting 40mm,roll,195.53,AUD,Kettampes Supply Ltd
+list_08.txt,GSK-1661,Zinc bushing 40mm,pack of 25,294.71,AUD,Kettampes Supply Ltd
+list_08.txt,GSK-4962,Round clamp M6,box of 100,147.33,AUD,Kettampes Supply Ltd
+list_08.txt,GSK-9173,Nylon washer 25mm,roll,465.04,AUD,Kettampes Supply Ltd
+list_08.txt,GSK-2223,Slotted bolt 2in,box of 100,469.74,AUD,Kettampes Supply Ltd
+list_08.txt,GSK-3451,Twin gasket 25mm,box of 100,263.25,AUD,Kettampes Supply Ltd
+list_08.txt,GSK-3924,Round spring 2in,pack of 25,298.69,AUD,Kettampes Supply Ltd
+list_08.txt,GSK-8930,Heavy duty bracket Type KETWEX,box of 100,241.87,AUD,Kettampes Supply Ltd
+list_08.txt,GSK-5537,Flanged bearing 2in,kg,82.34,AUD,Kettampes Supply Ltd
+list_08.txt,GSK-1699,Angled valve M10,each,268.29,AUD,Kettampes Supply Ltd
+list_08.txt,GSK-3128,Flat knob M10,metre,52.14,AUD,Kettampes Supply Ltd
+list_08.txt,GSK-5338,Flat bolt M8,box of 100,459.59,AUD,Kettampes Supply Ltd
+list_09.txt,WSH-7898,Narrow latch 2in,kg,422.47,NZD,Fandorgal Supply Co
+list_09.txt,WSH-9184,Zinc bushing 25mm,kg,9.26,NZD,Fandorgal Supply Co
+list_09.txt,WSH-9619,Narrow bushing M6,pack of 25,99.31,NZD,Fandorgal Supply Co
+list_09.txt,WSH-5927,Slotted rail Type BARKEL,metre,224.92,NZD,Fandorgal Supply Co
+list_09.txt,WSH-4858,Heavy duty gasket 40mm,pack of 10,51.81,NZD,Fandorgal Supply Co
+list_09.txt,WSH-2065,Zinc bolt 25mm,kg,203.89,NZD,Fandorgal Supply Co
+list_09.txt,WSH-3447,Steel spring 3/4in,carton of 12,265.36,NZD,Fandorgal Supply Co
+list_09.txt,WSH-5277,Flanged latch 2in,pack of 10,168.86,NZD,Fandorgal Supply Co
+list_09.txt,WSH-7221,Flat valve 25mm,carton of 12,426.96,NZD,Fandorgal Supply Co
+list_09.txt,WSH-9810,Heavy duty coupling M8,roll,56.38,NZD,Fandorgal Supply Co
+list_09.txt,WSH-8291,Flanged washer 40mm,pack of 10,,NZD,Fandorgal Supply Co
+list_09.txt,WSH-2108,Compact valve M10,pack of 25,368.34,NZD,Fandorgal Supply Co
+list_09.txt,WSH-1262,Compact bushing 2in,box of 100,336.82,NZD,Fandorgal Supply Co
+list_09.txt,WSH-4349,Flanged washer 2in,roll,257.47,NZD,Fandorgal Supply Co
+list_09.txt,WSH-5381,Narrow clamp 25mm,pack of 25,212.22,NZD,Fandorgal Supply Co
+list_09.txt,WSH-5104,Nylon valve Type KELROS,box of 50,463.30,NZD,Fandorgal Supply Co
+list_09.txt,WSH-1592,Narrow bearing 3/4in,roll,117.26,NZD,Fandorgal Supply Co
+list_09.txt,WSH-6931,Nylon knob 25mm,pack of 25,214.99,NZD,Fandorgal Supply Co
+list_09.txt,WSH-7711,Twin rail 2in,pack of 25,175.97,NZD,Fandorgal Supply Co
+list_09.txt,WSH-2609,Flat clamp M6,box of 50,249.83,NZD,Fandorgal Supply Co
+list_09.txt,WSH-5269,Flat valve 3/4in,roll,240.60,NZD,Fandorgal Supply Co
+list_09.txt,WSH-5578,Round clamp 2in,kg,178.92,NZD,Fandorgal Supply Co
+list_09.txt,WSH-2948,Slotted bushing 25mm,each,150.37,NZD,Fandorgal Supply Co
+list_09.txt,WSH-5524,Narrow washer M8,box of 100,297.20,NZD,Fandorgal Supply Co
+list_10.txt,SPR-8402,Sealed washer 25mm,box of 50,391.12,GBP,Vinpeslur Trade Co
+list_10.txt,SPR-6371,Zinc bracket M8,box of 100,242.25,GBP,Vinpeslur Trade Co
+list_10.txt,SPR-5422,Round fitting 2in,box of 50,265.22,GBP,Vinpeslur Trade Co
+list_10.txt,SPR-2083,Compact gasket 40mm,kg,201.23,GBP,Vinpeslur Trade Co
+list_10.txt,SPR-6617,Steel gasket 25mm,box of 50,,GBP,Vinpeslur Trade Co
+list_10.txt,SPR-8926,Compact knob Type MONLUR,box of 100,135.28,GBP,Vinpeslur Trade Co
+list_10.txt,SPR-4977,Sealed gasket 3/4in,pack of 10,106.60,GBP,Vinpeslur Trade Co
+list_10.txt,SPR-1972,Slotted bushing 25mm,each,228.83,GBP,Vinpeslur Trade Co
+list_10.txt,SPR-9625,Nylon bushing Type LURQUA,box of 100,41.81,GBP,Vinpeslur Trade Co
+list_10.txt,SPR-8361,Flanged spring 3/4in,box of 50,447.45,GBP,Vinpeslur Trade Co
+list_10.txt,SPR-1508,Flanged bolt M6,kg,470.95,GBP,Vinpeslur Trade Co
+list_10.txt,SPR-9513,Narrow latch M6,metre,153.88,GBP,Vinpeslur Trade Co
+list_10.txt,SPR-3394,Twin valve M6,each,85.83,GBP,Vinpeslur Trade Co
+list_10.txt,SPR-7825,Nylon bushing M10,pack of 25,103.52,GBP,Vinpeslur Trade Co
+list_10.txt,SPR-9733,Compact gasket Type GALWEX,roll,374.61,GBP,Vinpeslur Trade Co
+list_10.txt,SPR-4599,Flanged bolt 25mm,metre,140.72,GBP,Vinpeslur Trade Co
+list_11.txt,SPR-5063,Heavy duty bushing 3/4in,box of 50,100.12,AUD,Pomwexlur Wholesale Pty Ltd
+list_11.txt,SPR-6103,Steel clamp M6,pack of 25,455.82,AUD,Pomwexlur Wholesale Pty Ltd
+list_11.txt,SPR-6824,Zinc valve M6,roll,184.62,AUD,Pomwexlur Wholesale Pty Ltd
+list_11.txt,SPR-7934,Angled clamp Type NIDTEL,pack of 10,19.12,AUD,Pomwexlur Wholesale Pty Ltd
+list_11.txt,SPR-5411,Nylon valve M6,pack of 25,365.62,AUD,Pomwexlur Wholesale Pty Ltd
+list_11.txt,SPR-9284,Narrow bushing M6,roll,137.25,AUD,Pomwexlur Wholesale Pty Ltd
+list_11.txt,SPR-3682,Steel washer Type QUAROS,pack of 25,455.96,AUD,Pomwexlur Wholesale Pty Ltd
+list_11.txt,SPR-2972,Angled hinge 3/4in,kg,105.52,AUD,Pomwexlur Wholesale Pty Ltd
+list_11.txt,SPR-7174,Angled bushing 40mm,metre,405.83,AUD,Pomwexlur Wholesale Pty Ltd
+list_11.txt,SPR-6039,Sealed valve 25mm,pack of 25,115.98,AUD,Pomwexlur Wholesale Pty Ltd
+list_11.txt,SPR-6923,Zinc gasket 3/4in,each,,AUD,Pomwexlur Wholesale Pty Ltd
+list_11.txt,SPR-7475,Nylon knob Type NIDZUL,metre,316.29,AUD,Pomwexlur Wholesale Pty Ltd
+list_11.txt,SPR-1826,Compact bracket 2in,each,280.05,AUD,Pomwexlur Wholesale Pty Ltd
+list_11.txt,SPR-5532,Heavy duty coupling 3/4in,pack of 10,209.72,AUD,Pomwexlur Wholesale Pty Ltd
+list_11.txt,SPR-1868,Narrow bolt Type POMKEL,kg,67.58,AUD,Pomwexlur Wholesale Pty Ltd
+list_11.txt,SPR-7199,Sealed washer M10,box of 100,262.16,AUD,Pomwexlur Wholesale Pty Ltd
+list_11.txt,SPR-9422,Zinc spring 3/4in,pack of 25,138.00,AUD,Pomwexlur Wholesale Pty Ltd
+list_11.txt,SPR-1057,Nylon gasket M8,box of 100,140.75,AUD,Pomwexlur Wholesale Pty Ltd
+list_12.txt,WSH-9068,Brass fitting 40mm,box of 100,69.75,GBP,Rosketzul Wholesale Ltd
+list_12.txt,WSH-3920,Nylon valve 25mm,kg,21.76,GBP,Rosketzul Wholesale Ltd
+list_12.txt,WSH-4790,Brass bearing 40mm,each,378.33,GBP,Rosketzul Wholesale Ltd
+list_12.txt,WSH-4225,Heavy duty clamp M10,carton of 12,,GBP,Rosketzul Wholesale Ltd
+list_12.txt,WSH-1961,Flanged bushing 3/4in,carton of 12,223.13,GBP,Rosketzul Wholesale Ltd
+list_12.txt,WSH-5233,Angled hinge M6,pack of 10,23.30,GBP,Rosketzul Wholesale Ltd
+list_12.txt,WSH-6932,Heavy duty fitting M6,metre,191.64,GBP,Rosketzul Wholesale Ltd
+list_12.txt,WSH-1827,Heavy duty gasket 2in,roll,8.33,GBP,Rosketzul Wholesale Ltd
+list_12.txt,WSH-5175,Flanged clamp 3/4in,each,316.57,GBP,Rosketzul Wholesale Ltd
+list_12.txt,WSH-5514,Compact bushing 25mm,roll,,GBP,Rosketzul Wholesale Ltd
+list_12.txt,WSH-3850,Round bracket 3/4in,box of 100,193.03,GBP,Rosketzul Wholesale Ltd
+list_13.txt,HNG-6488,Brass bracket M8,roll,412.04,AUD,Niddor Industrial Ltd
+list_13.txt,HNG-3801,Flanged knob 25mm,box of 100,435.03,AUD,Niddor Industrial Ltd
+list_13.txt,HNG-9779,Steel valve M8,kg,464.12,AUD,Niddor Industrial Ltd
+list_13.txt,HNG-8792,Nylon coupling 25mm,box of 100,160.09,AUD,Niddor Industrial Ltd
+list_13.txt,HNG-3542,Brass clamp M8,pack of 25,309.42,AUD,Niddor Industrial Ltd
+list_13.txt,HNG-3165,Flanged bushing M8,each,183.60,AUD,Niddor Industrial Ltd
+list_13.txt,HNG-8273,Flanged bracket 40mm,pack of 10,188.13,AUD,Niddor Industrial Ltd
+list_13.txt,HNG-4004,Narrow hinge M8,pack of 25,312.85,AUD,Niddor Industrial Ltd
+list_13.txt,HNG-2395,Flat bolt M6,roll,348.37,AUD,Niddor Industrial Ltd
+list_13.txt,HNG-5912,Nylon clamp M8,pack of 25,18.07,AUD,Niddor Industrial Ltd
+list_13.txt,HNG-9456,Flat bracket M10,carton of 12,341.51,AUD,Niddor Industrial Ltd
+list_13.txt,HNG-9743,Flat bracket 40mm,box of 100,104.96,AUD,Niddor Industrial Ltd
+list_13.txt,HNG-2866,Flat rail 25mm,each,323.52,AUD,Niddor Industrial Ltd
+list_13.txt,HNG-4037,Nylon bracket 25mm,kg,100.66,AUD,Niddor Industrial Ltd
+list_13.txt,HNG-3611,Round washer 3/4in,kg,139.09,AUD,Niddor Industrial Ltd
+list_14.txt,BRK-5849,Steel valve 3/4in,box of 50,334.26,AUD,Pesdordor Trade Ltd
+list_14.txt,BRK-6621,Angled washer Type POMTAM,metre,122.61,AUD,Pesdordor Trade Ltd
+list_14.txt,BRK-7378,Angled spring 25mm,pack of 25,375.97,AUD,Pesdordor Trade Ltd
+list_14.txt,BRK-8051,Compact bushing 2in,pack of 10,445.46,AUD,Pesdordor Trade Ltd
+list_14.txt,BRK-9153,Round latch 25mm,box of 100,443.67,AUD,Pesdordor Trade Ltd
+list_14.txt,BRK-7328,Nylon spring M10,box of 50,24.46,AUD,Pesdordor Trade Ltd
+list_14.txt,BRK-4472,Nylon clamp M6,box of 100,51.01,AUD,Pesdordor Trade Ltd
+list_14.txt,BRK-2365,Flat fitting M6,pack of 25,195.33,AUD,Pesdordor Trade Ltd
+list_14.txt,BRK-6474,Slotted spring M10,box of 50,315.01,AUD,Pesdordor Trade Ltd
+list_14.txt,BRK-5995,Zinc fitting 40mm,metre,419.88,AUD,Pesdordor Trade Ltd
+list_14.txt,BRK-2272,Slotted rail Type BARDOR,box of 100,104.21,AUD,Pesdordor Trade Ltd
+list_14.txt,BRK-2036,Nylon bracket 3/4in,metre,94.94,AUD,Pesdordor Trade Ltd
+list_14.txt,BRK-9159,Sealed bracket M10,box of 100,88.58,AUD,Pesdordor Trade Ltd
+list_14.txt,BRK-9844,Compact bolt 40mm,pack of 10,162.95,AUD,Pesdordor Trade Ltd
+list_14.txt,BRK-9208,Sealed washer 40mm,roll,64.25,AUD,Pesdordor Trade Ltd
+list_14.txt,BRK-9246,Round coupling 40mm,each,173.48,AUD,Pesdordor Trade Ltd
+list_14.txt,BRK-4490,Compact bracket Type WEXKET,kg,444.17,AUD,Pesdordor Trade Ltd
+list_14.txt,BRK-5351,Sealed hinge 2in,box of 100,36.90,AUD,Pesdordor Trade Ltd
+list_14.txt,BRK-4348,Twin fitting 25mm,metre,225.35,AUD,Pesdordor Trade Ltd
+list_14.txt,BRK-1612,Steel gasket 40mm,carton of 12,464.94,AUD,Pesdordor Trade Ltd
+list_14.txt,BRK-5122,Zinc knob M6,pack of 10,258.87,AUD,Pesdordor Trade Ltd
+list_14.txt,BRK-2633,Nylon gasket M8,box of 50,304.90,AUD,Pesdordor Trade Ltd
+list_14.txt,BRK-7790,Zinc clamp M6,pack of 10,445.19,AUD,Pesdordor Trade Ltd
+list_15.txt,BRK-7055,Brass valve 25mm,box of 100,207.48,AUD,Galzulket Trade Ltd
+list_15.txt,BRK-8330,Flat fitting M6,box of 50,262.20,AUD,Galzulket Trade Ltd
+list_15.txt,BRK-3163,Sealed spring 25mm,carton of 12,95.23,AUD,Galzulket Trade Ltd
+list_15.txt,BRK-3228,Flat coupling M8,metre,13.95,AUD,Galzulket Trade Ltd
+list_15.txt,BRK-8727,Twin coupling M8,each,,AUD,Galzulket Trade Ltd
+list_15.txt,BRK-2311,Flat bushing M10,pack of 10,208.34,AUD,Galzulket Trade Ltd
+list_15.txt,BRK-1363,Angled spring M10,pack of 25,0.65,AUD,Galzulket Trade Ltd
+list_15.txt,BRK-9362,Angled washer 3/4in,carton of 12,31.17,AUD,Galzulket Trade Ltd
+list_15.txt,BRK-1380,Zinc rail M6,metre,69.00,AUD,Galzulket Trade Ltd
+list_15.txt,BRK-2367,Steel valve 2in,kg,219.11,AUD,Galzulket Trade Ltd
+list_15.txt,BRK-8754,Twin bearing Type VINYAR,box of 100,477.52,AUD,Galzulket Trade Ltd
+list_15.txt,BRK-1731,Narrow rail 3/4in,box of 50,459.65,AUD,Galzulket Trade Ltd
+list_15.txt,BRK-3857,Sealed bushing 25mm,roll,466.55,AUD,Galzulket Trade Ltd
+list_15.txt,BRK-8635,Slotted coupling 2in,box of 100,392.59,AUD,Galzulket Trade Ltd
+list_15.txt,BRK-2571,Flanged fitting 3/4in,each,75.57,AUD,Galzulket Trade Ltd
+list_15.txt,BRK-2798,Flat gasket 2in,pack of 25,,AUD,Galzulket Trade Ltd
+list_15.txt,BRK-3424,Narrow knob 25mm,box of 100,351.63,AUD,Galzulket Trade Ltd
+list_15.txt,BRK-8320,Flat washer 3/4in,box of 100,32.19,AUD,Galzulket Trade Ltd
+list_15.txt,BRK-1831,Flat coupling 2in,roll,211.95,AUD,Galzulket Trade Ltd
+list_15.txt,BRK-3509,Flat bushing 3/4in,pack of 10,207.64,AUD,Galzulket Trade Ltd
+list_15.txt,BRK-4211,Nylon knob M8,box of 100,335.54,AUD,Galzulket Trade Ltd
+list_15.txt,BRK-7748,Sealed bushing M8,box of 50,223.88,AUD,Galzulket Trade Ltd
+list_16.txt,VLV-6073,Flanged gasket M10,roll,179.32,AUD,Dorqua Trade Ltd
+list_16.txt,VLV-6613,Compact rail 3/4in,each,189.57,AUD,Dorqua Trade Ltd
+list_16.txt,VLV-6834,Zinc latch M6,kg,424.22,AUD,Dorqua Trade Ltd
+list_16.txt,VLV-5323,Flat latch Type TAMWEX,box of 100,415.79,AUD,Dorqua Trade Ltd
+list_16.txt,VLV-8993,Zinc bearing 25mm,box of 100,142.42,AUD,Dorqua Trade Ltd
+list_16.txt,VLV-8195,Compact knob 25mm,metre,459.93,AUD,Dorqua Trade Ltd
+list_16.txt,VLV-8335,Sealed valve 3/4in,pack of 10,333.02,AUD,Dorqua Trade Ltd
+list_16.txt,VLV-1901,Heavy duty washer M8,box of 100,102.75,AUD,Dorqua Trade Ltd
+list_16.txt,VLV-5712,Twin spring 2in,box of 50,176.92,AUD,Dorqua Trade Ltd
+list_16.txt,VLV-2583,Flanged bushing M6,carton of 12,440.84,AUD,Dorqua Trade Ltd
+list_16.txt,VLV-8675,Steel gasket 40mm,kg,136.69,AUD,Dorqua Trade Ltd
+list_16.txt,VLV-2518,Heavy duty bolt 40mm,roll,76.99,AUD,Dorqua Trade Ltd
+list_16.txt,VLV-6322,Angled spring 2in,pack of 10,178.57,AUD,Dorqua Trade Ltd
+list_16.txt,VLV-6161,Flanged clamp Type BARKET,box of 50,216.39,AUD,Dorqua Trade Ltd
+list_17.txt,GSK-4337,Brass bolt 40mm,carton of 12,246.54,AUD,Barvin Trade Co
+list_17.txt,GSK-8011,Compact valve M6,pack of 25,383.99,AUD,Barvin Trade Co
+list_17.txt,GSK-9337,Steel bolt 40mm,kg,64.57,AUD,Barvin Trade Co
+list_17.txt,GSK-7446,Twin rail 40mm,each,409.52,AUD,Barvin Trade Co
+list_17.txt,GSK-9199,Steel knob M6,pack of 25,46.06,AUD,Barvin Trade Co
+list_17.txt,GSK-9360,Round rail 40mm,carton of 12,42.26,AUD,Barvin Trade Co
+list_17.txt,GSK-5807,Twin latch M6,box of 50,454.59,AUD,Barvin Trade Co
+list_17.txt,GSK-8096,Heavy duty bearing 2in,pack of 10,9.82,AUD,Barvin Trade Co
+list_17.txt,GSK-6988,Nylon bushing 25mm,pack of 10,203.43,AUD,Barvin Trade Co
+list_17.txt,GSK-5786,Sealed clamp M10,box of 100,228.26,AUD,Barvin Trade Co
+list_17.txt,GSK-8539,Brass latch 2in,roll,427.57,AUD,Barvin Trade Co
+list_17.txt,GSK-5131,Flat valve M10,kg,312.37,AUD,Barvin Trade Co
+list_17.txt,GSK-5332,Nylon clamp Type KELHOV,carton of 12,308.40,AUD,Barvin Trade Co
+list_17.txt,GSK-1902,Round spring 2in,roll,441.58,AUD,Barvin Trade Co
+list_17.txt,GSK-9202,Flat hinge 3/4in,roll,175.36,AUD,Barvin Trade Co
+list_17.txt,GSK-7049,Nylon knob 3/4in,box of 50,112.51,AUD,Barvin Trade Co
+list_18.txt,FTG-7981,Zinc gasket 40mm,pack of 25,204.65,AUD,Zultelkel Parts Pty Ltd
+list_18.txt,FTG-7222,Round bushing 3/4in,pack of 10,33.91,AUD,Zultelkel Parts Pty Ltd
+list_18.txt,FTG-4307,Slotted bearing M10,box of 100,106.80,AUD,Zultelkel Parts Pty Ltd
+list_18.txt,FTG-3837,Flat bolt M6,kg,,AUD,Zultelkel Parts Pty Ltd
+list_18.txt,FTG-1830,Narrow coupling 3/4in,box of 50,376.20,AUD,Zultelkel Parts Pty Ltd
+list_18.txt,FTG-6936,Compact bolt 2in,pack of 10,91.60,AUD,Zultelkel Parts Pty Ltd
+list_18.txt,FTG-2462,Angled bearing 2in,carton of 12,51.12,AUD,Zultelkel Parts Pty Ltd
+list_18.txt,FTG-1976,Flat valve M10,carton of 12,459.25,AUD,Zultelkel Parts Pty Ltd
+list_18.txt,FTG-5976,Angled spring Type WEXTEL,box of 100,260.03,AUD,Zultelkel Parts Pty Ltd
+list_18.txt,FTG-3434,Heavy duty bearing 3/4in,box of 100,214.08,AUD,Zultelkel Parts Pty Ltd
+list_18.txt,FTG-2088,Compact knob M6,box of 100,290.14,AUD,Zultelkel Parts Pty Ltd
+list_18.txt,FTG-5617,Round spring Type QUAVIN,each,185.42,AUD,Zultelkel Parts Pty Ltd
+list_18.txt,FTG-8910,Nylon gasket 40mm,carton of 12,118.18,AUD,Zultelkel Parts Pty Ltd
+list_18.txt,FTG-8179,Angled fitting 3/4in,each,385.36,AUD,Zultelkel Parts Pty Ltd
+list_18.txt,FTG-4525,Brass knob 3/4in,metre,305.03,AUD,Zultelkel Parts Pty Ltd
+list_19.txt,FTG-4929,Slotted bushing M10,box of 100,285.21,AUD,Zulpespes Trade Group
+list_19.txt,FTG-3088,Zinc washer 3/4in,box of 100,316.03,AUD,Zulpespes Trade Group
+list_19.txt,FTG-3154,Narrow knob 3/4in,roll,310.47,AUD,Zulpespes Trade Group
+list_19.txt,FTG-8204,Heavy duty fitting 40mm,kg,77.93,AUD,Zulpespes Trade Group
+list_19.txt,FTG-9070,Sealed knob M6,roll,427.06,AUD,Zulpespes Trade Group
+list_19.txt,FTG-2415,Zinc hinge 2in,box of 50,3.58,AUD,Zulpespes Trade Group
+list_19.txt,FTG-6966,Slotted knob Type ROSVIN,pack of 10,,AUD,Zulpespes Trade Group
+list_19.txt,FTG-8061,Narrow coupling 25mm,box of 100,304.42,AUD,Zulpespes Trade Group
+list_19.txt,FTG-6537,Slotted rail M6,box of 100,47.19,AUD,Zulpespes Trade Group
+list_19.txt,FTG-6407,Flat bushing M6,box of 100,16.48,AUD,Zulpespes Trade Group
+list_19.txt,FTG-5505,Flanged fitting M6,box of 50,123.80,AUD,Zulpespes Trade Group
+list_19.txt,FTG-1744,Angled clamp M10,box of 50,112.05,AUD,Zulpespes Trade Group
+list_19.txt,FTG-1057,Flanged washer M6,box of 100,464.92,AUD,Zulpespes Trade Group
+list_19.txt,FTG-8100,Nylon valve 25mm,pack of 25,412.33,AUD,Zulpespes Trade Group
+list_20.txt,BRK-4934,Compact latch 3/4in,carton of 12,335.60,AUD,Tamhov Trade Group
+list_20.txt,BRK-7391,Sealed rail M6,each,92.08,AUD,Tamhov Trade Group
+list_20.txt,BRK-7792,Twin spring Type KELKET,kg,312.11,AUD,Tamhov Trade Group
+list_20.txt,BRK-1240,Sealed bushing 3/4in,metre,458.65,AUD,Tamhov Trade Group
+list_20.txt,BRK-4353,Round fitting Type WEXTAM,carton of 12,416.09,AUD,Tamhov Trade Group
+list_20.txt,BRK-8727,Flat hinge 25mm,kg,325.95,AUD,Tamhov Trade Group
+list_20.txt,BRK-5589,Narrow latch 40mm,each,228.44,AUD,Tamhov Trade Group
+list_20.txt,BRK-7400,Round fitting M10,kg,459.63,AUD,Tamhov Trade Group
+list_20.txt,BRK-8920,Steel bracket 25mm,kg,48.41,AUD,Tamhov Trade Group
+list_20.txt,BRK-5235,Compact fitting 25mm,kg,,AUD,Tamhov Trade Group
+list_20.txt,BRK-2010,Flat latch M8,kg,451.70,AUD,Tamhov Trade Group
+list_20.txt,BRK-5717,Flat latch M8,box of 50,11.99,AUD,Tamhov Trade Group
+list_20.txt,BRK-3005,Compact bushing M10,metre,333.85,AUD,Tamhov Trade Group
+list_20.txt,BRK-5161,Slotted bushing 25mm,carton of 12,139.10,AUD,Tamhov Trade Group
+list_20.txt,BRK-1797,Brass spring 25mm,box of 100,417.53,AUD,Tamhov Trade Group
+list_20.txt,BRK-6798,Flanged hinge 3/4in,pack of 10,27.70,AUD,Tamhov Trade Group
+list_20.txt,BRK-4464,Brass washer 40mm,pack of 25,297.03,AUD,Tamhov Trade Group
+list_20.txt,BRK-7674,Angled spring 2in,carton of 12,469.19,AUD,Tamhov Trade Group
+list_20.txt,BRK-1575,Angled bolt M8,box of 100,231.69,AUD,Tamhov Trade Group
+list_20.txt,BRK-3850,Sealed knob 40mm,kg,21.80,AUD,Tamhov Trade Group
+list_20.txt,BRK-3049,Zinc spring 3/4in,metre,12.33,AUD,Tamhov Trade Group
+list_20.txt,BRK-1973,Twin fitting 2in,metre,61.32,AUD,Tamhov Trade Group
+list_20.txt,BRK-9125,Flat hinge M6,box of 50,400.29,AUD,Tamhov Trade Group
+list_20.txt,BRK-9069,Flat clamp M10,metre,228.68,AUD,Tamhov Trade Group
+list_21.txt,SPR-1245,Zinc bolt 2in,metre,203.66,AUD,Yarvin Wholesale Co
+list_21.txt,SPR-5625,Flanged gasket 3/4in,kg,449.64,AUD,Yarvin Wholesale Co
+list_21.txt,SPR-6112,Nylon valve Type DORLUR,carton of 12,279.85,AUD,Yarvin Wholesale Co
+list_21.txt,SPR-3630,Twin bolt 40mm,box of 50,302.04,AUD,Yarvin Wholesale Co
+list_21.txt,SPR-5408,Round washer 40mm,box of 100,453.19,AUD,Yarvin Wholesale Co
+list_21.txt,SPR-8899,Flanged spring M6,box of 50,276.27,AUD,Yarvin Wholesale Co
+list_21.txt,SPR-1206,Steel spring 25mm,kg,472.00,AUD,Yarvin Wholesale Co
+list_21.txt,SPR-6517,Brass bracket M6,box of 100,114.45,AUD,Yarvin Wholesale Co
+list_21.txt,SPR-2280,Flanged washer 25mm,pack of 10,91.68,AUD,Yarvin Wholesale Co
+list_21.txt,SPR-2690,Steel gasket M10,kg,388.00,AUD,Yarvin Wholesale Co
+list_21.txt,SPR-5027,Flanged bolt 40mm,box of 50,49.47,AUD,Yarvin Wholesale Co
+list_22.txt,VLV-6731,Round spring M8,roll,293.78,AUD,Galyarwex Industrial Group
+list_22.txt,VLV-9820,Zinc rail M10,pack of 25,335.96,AUD,Galyarwex Industrial Group
+list_22.txt,VLV-6595,Sealed fitting M8,each,273.48,AUD,Galyarwex Industrial Group
+list_22.txt,VLV-6780,Nylon fitting M10,each,31.23,AUD,Galyarwex Industrial Group
+list_22.txt,VLV-3444,Heavy duty gasket Type PESKEL,each,248.50,AUD,Galyarwex Industrial Group
+list_22.txt,VLV-7682,Brass gasket 25mm,pack of 25,266.99,AUD,Galyarwex Industrial Group
+list_22.txt,VLV-9559,Steel rail M6,metre,416.86,AUD,Galyarwex Industrial Group
+list_22.txt,VLV-9665,Brass bolt M8,roll,68.35,AUD,Galyarwex Industrial Group
+list_22.txt,VLV-7060,Slotted bracket Type GALFAN,pack of 25,102.50,AUD,Galyarwex Industrial Group
+list_22.txt,VLV-4749,Narrow valve M8,carton of 12,311.10,AUD,Galyarwex Industrial Group
+list_22.txt,VLV-6197,Narrow spring 3/4in,pack of 25,149.81,AUD,Galyarwex Industrial Group
+list_22.txt,VLV-9717,Nylon gasket Type TAMTEL,kg,153.25,AUD,Galyarwex Industrial Group
+list_23.txt,BRK-2662,Flanged bolt 3/4in,each,360.10,AUD,Vinnid Supply Group
+list_23.txt,BRK-9690,Nylon hinge 40mm,box of 50,128.34,AUD,Vinnid Supply Group
+list_23.txt,BRK-6811,Narrow washer 3/4in,pack of 10,330.67,AUD,Vinnid Supply Group
+list_23.txt,BRK-9528,Brass hinge M10,roll,109.18,AUD,Vinnid Supply Group
+list_23.txt,BRK-9515,Brass knob 40mm,roll,420.05,AUD,Vinnid Supply Group
+list_23.txt,BRK-1062,Compact bearing 40mm,roll,246.01,AUD,Vinnid Supply Group
+list_23.txt,BRK-5656,Sealed knob Type YARMON,each,98.74,AUD,Vinnid Supply Group
+list_23.txt,BRK-1281,Angled clamp 3/4in,each,188.05,AUD,Vinnid Supply Group
+list_23.txt,BRK-8174,Compact rail 25mm,each,466.21,AUD,Vinnid Supply Group
+list_23.txt,BRK-1715,Nylon valve M8,box of 100,390.64,AUD,Vinnid Supply Group
+list_23.txt,BRK-6728,Steel valve 2in,kg,,AUD,Vinnid Supply Group
+list_23.txt,BRK-3216,Flanged knob 3/4in,carton of 12,110.70,AUD,Vinnid Supply Group
+list_23.txt,BRK-4382,Slotted gasket M6,pack of 25,85.72,AUD,Vinnid Supply Group
+list_23.txt,BRK-9897,Flanged bolt Type ROSVIN,pack of 10,145.21,AUD,Vinnid Supply Group
+list_23.txt,BRK-3601,Flanged bracket Type TAMZUL,metre,325.25,AUD,Vinnid Supply Group
+list_23.txt,BRK-2161,Flanged spring 3/4in,kg,433.52,AUD,Vinnid Supply Group
+list_23.txt,BRK-5663,Brass spring M8,pack of 25,289.40,AUD,Vinnid Supply Group
+list_23.txt,BRK-8283,Sealed spring M10,pack of 25,,AUD,Vinnid Supply Group
+list_23.txt,BRK-5052,Narrow spring M10,metre,418.35,AUD,Vinnid Supply Group
+list_23.txt,BRK-2764,Sealed rail 2in,box of 100,426.81,AUD,Vinnid Supply Group
+list_23.txt,BRK-1436,Steel bolt 3/4in,each,354.37,AUD,Vinnid Supply Group
+list_23.txt,BRK-2967,Slotted gasket 40mm,roll,285.37,AUD,Vinnid Supply Group
+list_24.txt,BRK-7371,Zinc coupling M6,each,264.90,USD,Fangal Industrial Co
+list_24.txt,BRK-4620,Compact clamp M10,box of 50,189.24,USD,Fangal Industrial Co
+list_24.txt,BRK-1709,Steel hinge 2in,each,180.71,USD,Fangal Industrial Co
+list_24.txt,BRK-2380,Sealed bracket Type HOVPES,metre,151.75,USD,Fangal Industrial Co
+list_24.txt,BRK-1885,Flanged bushing 3/4in,each,448.81,USD,Fangal Industrial Co
+list_24.txt,BRK-3478,Sealed washer 2in,pack of 10,2.73,USD,Fangal Industrial Co
+list_24.txt,BRK-7481,Narrow bolt 25mm,metre,294.14,USD,Fangal Industrial Co
+list_24.txt,BRK-9666,Twin clamp M8,box of 100,238.82,USD,Fangal Industrial Co
+list_24.txt,BRK-5120,Brass bushing M6,box of 100,387.80,USD,Fangal Industrial Co
+list_24.txt,BRK-8262,Narrow fitting M6,box of 100,154.59,USD,Fangal Industrial Co
+list_24.txt,BRK-6999,Zinc knob 25mm,each,463.65,USD,Fangal Industrial Co
+list_24.txt,BRK-9803,Heavy duty latch M6,box of 50,479.22,USD,Fangal Industrial Co
+list_24.txt,BRK-1016,Flat valve 3/4in,box of 100,76.66,USD,Fangal Industrial Co
+list_24.txt,BRK-8412,Steel hinge M6,roll,191.07,USD,Fangal Industrial Co
+list_24.txt,BRK-3282,Angled clamp 2in,pack of 10,371.30,USD,Fangal Industrial Co
+list_24.txt,BRK-1932,Flanged clamp M8,kg,88.95,USD,Fangal Industrial Co
+list_24.txt,BRK-4518,Twin fitting 2in,each,10.55,USD,Fangal Industrial Co
+list_24.txt,BRK-2931,Flanged gasket Type LURTEL,pack of 10,202.83,USD,Fangal Industrial Co
+list_24.txt,BRK-5547,Slotted spring M6,box of 50,379.54,USD,Fangal Industrial Co
+list_24.txt,BRK-6575,Heavy duty washer 25mm,carton of 12,376.39,USD,Fangal Industrial Co
+list_24.txt,BRK-9081,Narrow rail Type FANNID,box of 50,287.89,USD,Fangal Industrial Co
+list_24.txt,BRK-7287,Compact valve M10,box of 100,286.83,USD,Fangal Industrial Co
+list_25.txt,BRK-1759,Brass latch M10,carton of 12,198.67,USD,Hovdor Wholesale Pty Ltd
+list_25.txt,BRK-9160,Twin washer 3/4in,roll,213.61,USD,Hovdor Wholesale Pty Ltd
+list_25.txt,BRK-9148,Zinc bushing M6,box of 50,424.55,USD,Hovdor Wholesale Pty Ltd
+list_25.txt,BRK-1572,Slotted bracket M8,roll,54.44,USD,Hovdor Wholesale Pty Ltd
+list_25.txt,BRK-5140,Zinc rail 25mm,pack of 10,230.02,USD,Hovdor Wholesale Pty Ltd
+list_25.txt,BRK-1450,Flat bushing 2in,kg,121.37,USD,Hovdor Wholesale Pty Ltd
+list_25.txt,BRK-8856,Round knob 2in,box of 100,234.61,USD,Hovdor Wholesale Pty Ltd
+list_25.txt,BRK-4302,Twin coupling M6,roll,325.40,USD,Hovdor Wholesale Pty Ltd
+list_25.txt,BRK-2347,Compact washer M6,roll,439.16,USD,Hovdor Wholesale Pty Ltd
+list_25.txt,BRK-7676,Compact bearing M10,metre,46.78,USD,Hovdor Wholesale Pty Ltd
+list_25.txt,BRK-9220,Compact bearing 25mm,kg,121.29,USD,Hovdor Wholesale Pty Ltd
+list_25.txt,BRK-5343,Twin bolt M8,box of 50,273.62,USD,Hovdor Wholesale Pty Ltd
+list_25.txt,BRK-5092,Twin gasket 2in,roll,399.69,USD,Hovdor Wholesale Pty Ltd
+list_25.txt,BRK-4689,Nylon rail M6,box of 100,470.99,USD,Hovdor Wholesale Pty Ltd
+list_25.txt,BRK-5790,Brass clamp 2in,pack of 10,79.60,USD,Hovdor Wholesale Pty Ltd
+list_25.txt,BRK-7084,Flat gasket 3/4in,pack of 25,99.74,USD,Hovdor Wholesale Pty Ltd
+list_25.txt,BRK-2459,Sealed coupling 3/4in,each,244.77,USD,Hovdor Wholesale Pty Ltd
+list_25.txt,BRK-6671,Flanged bearing 3/4in,pack of 10,368.12,USD,Hovdor Wholesale Pty Ltd
+list_25.txt,BRK-6941,Heavy duty fitting Type LURMON,carton of 12,435.38,USD,Hovdor Wholesale Pty Ltd
+list_25.txt,BRK-9768,Angled coupling M6,carton of 12,77.86,USD,Hovdor Wholesale Pty Ltd
+list_25.txt,BRK-9686,Zinc spring M10,box of 50,399.72,USD,Hovdor Wholesale Pty Ltd
+list_25.txt,BRK-5000,Zinc clamp M8,box of 50,389.30,USD,Hovdor Wholesale Pty Ltd
+list_25.txt,BRK-2099,Flanged latch M8,each,427.78,USD,Hovdor Wholesale Pty Ltd
+list_26.txt,GSK-1884,Slotted rail Type KELLUR,box of 100,,USD,Vingal Trade Group
+list_26.txt,GSK-6278,Steel bushing 25mm,each,121.15,USD,Vingal Trade Group
+list_26.txt,GSK-3222,Slotted bolt 2in,roll,196.90,USD,Vingal Trade Group
+list_26.txt,GSK-8602,Steel coupling M8,box of 100,35.19,USD,Vingal Trade Group
+list_26.txt,GSK-8966,Flanged fitting Type ROSZUL,carton of 12,286.87,USD,Vingal Trade Group
+list_26.txt,GSK-4724,Sealed bearing M10,pack of 10,94.51,USD,Vingal Trade Group
+list_26.txt,GSK-7920,Compact rail M10,box of 100,228.20,USD,Vingal Trade Group
+list_26.txt,GSK-9151,Angled bushing M6,roll,136.99,USD,Vingal Trade Group
+list_26.txt,GSK-1798,Narrow bearing M6,box of 50,314.53,USD,Vingal Trade Group
+list_26.txt,GSK-2670,Flat bearing M10,pack of 25,267.74,USD,Vingal Trade Group
+list_27.txt,FTG-7097,Flanged hinge 40mm,metre,271.97,AUD,Wexdor Wholesale Co
+list_27.txt,FTG-9465,Compact hinge Type LURMON,pack of 25,436.41,AUD,Wexdor Wholesale Co
+list_27.txt,FTG-7554,Angled knob 40mm,pack of 25,100.53,AUD,Wexdor Wholesale Co
+list_27.txt,FTG-3020,Slotted valve M6,each,13.38,AUD,Wexdor Wholesale Co
+list_27.txt,FTG-4163,Slotted bracket M10,each,134.59,AUD,Wexdor Wholesale Co
+list_27.txt,FTG-2757,Brass bushing 3/4in,metre,366.99,AUD,Wexdor Wholesale Co
+list_27.txt,FTG-2605,Flat latch 2in,box of 50,,AUD,Wexdor Wholesale Co
+list_27.txt,FTG-9651,Flanged spring Type PESWEX,box of 100,148.27,AUD,Wexdor Wholesale Co
+list_27.txt,FTG-7053,Round bushing M8,roll,191.83,AUD,Wexdor Wholesale Co
+list_27.txt,FTG-2102,Brass rail 2in,roll,105.82,AUD,Wexdor Wholesale Co
+list_27.txt,FTG-9823,Steel bearing M6,pack of 10,440.68,AUD,Wexdor Wholesale Co
+list_27.txt,FTG-4882,Twin fitting 25mm,kg,421.19,AUD,Wexdor Wholesale Co
+list_28.txt,CLP-7833,Sealed washer M8,metre,,AUD,Zultelfan Trade Ltd
+list_28.txt,CLP-2565,Heavy duty knob Type VINFAN,each,467.33,AUD,Zultelfan Trade Ltd
+list_28.txt,CLP-9541,Flat bushing M10,pack of 10,416.18,AUD,Zultelfan Trade Ltd
+list_28.txt,CLP-5468,Angled valve M6,each,247.73,AUD,Zultelfan Trade Ltd
+list_28.txt,CLP-2781,Heavy duty knob 25mm,pack of 25,455.52,AUD,Zultelfan Trade Ltd
+list_28.txt,CLP-5542,Compact latch M6,pack of 25,88.99,AUD,Zultelfan Trade Ltd
+list_28.txt,CLP-6071,Round valve 40mm,box of 50,14.14,AUD,Zultelfan Trade Ltd
+list_28.txt,CLP-3356,Round bracket Type LURWEX,box of 100,439.07,AUD,Zultelfan Trade Ltd
+list_28.txt,CLP-6020,Narrow spring 2in,kg,479.24,AUD,Zultelfan Trade Ltd
+list_28.txt,CLP-4480,Narrow clamp 2in,metre,285.98,AUD,Zultelfan Trade Ltd
+list_28.txt,CLP-8987,Sealed coupling 40mm,each,186.06,AUD,Zultelfan Trade Ltd
+list_28.txt,CLP-1641,Brass washer M10,box of 100,98.60,AUD,Zultelfan Trade Ltd
+list_28.txt,CLP-4898,Steel bushing M6,metre,,AUD,Zultelfan Trade Ltd
+list_28.txt,CLP-5314,Heavy duty gasket 25mm,pack of 25,262.03,AUD,Zultelfan Trade Ltd
+list_28.txt,CLP-4499,Angled bracket M6,pack of 10,,AUD,Zultelfan Trade Ltd
+list_28.txt,CLP-7743,Brass bushing 25mm,box of 100,145.60,AUD,Zultelfan Trade Ltd
+list_28.txt,CLP-4621,Steel bushing 25mm,box of 100,137.52,AUD,Zultelfan Trade Ltd
+list_28.txt,CLP-4571,Flat bolt 40mm,carton of 12,469.10,AUD,Zultelfan Trade Ltd
+list_28.txt,CLP-1288,Slotted gasket M6,roll,234.04,AUD,Zultelfan Trade Ltd
+list_28.txt,CLP-7823,Flat bracket 25mm,carton of 12,46.80,AUD,Zultelfan Trade Ltd
+list_29.txt,WSH-6061,Angled latch 25mm,roll,3.11,USD,Kelgal Trade Ltd
+list_29.txt,WSH-9476,Nylon spring M10,box of 50,323.13,USD,Kelgal Trade Ltd
+list_29.txt,WSH-1460,Round bracket 25mm,pack of 25,63.74,USD,Kelgal Trade Ltd
+list_29.txt,WSH-7788,Flat rail Type QUAYAR,kg,21.28,USD,Kelgal Trade Ltd
+list_29.txt,WSH-4594,Angled clamp 25mm,kg,304.68,USD,Kelgal Trade Ltd
+list_29.txt,WSH-5777,Slotted hinge M6,pack of 10,478.87,USD,Kelgal Trade Ltd
+list_29.txt,WSH-1041,Slotted gasket M10,pack of 25,351.21,USD,Kelgal Trade Ltd
+list_29.txt,WSH-4471,Compact gasket Type BARWEX,box of 100,89.39,USD,Kelgal Trade Ltd
+list_29.txt,WSH-2055,Flanged bushing 3/4in,roll,59.36,USD,Kelgal Trade Ltd
+list_29.txt,WSH-3007,Flanged gasket 2in,box of 50,398.91,USD,Kelgal Trade Ltd
+list_29.txt,WSH-2859,Heavy duty clamp M8,pack of 25,402.68,USD,Kelgal Trade Ltd
+list_29.txt,WSH-5001,Compact bracket M8,pack of 10,329.15,USD,Kelgal Trade Ltd
+list_29.txt,WSH-9044,Sealed bushing 25mm,pack of 25,,USD,Kelgal Trade Ltd
+list_29.txt,WSH-4813,Round valve 3/4in,kg,72.84,USD,Kelgal Trade Ltd
+list_29.txt,WSH-5794,Round bushing M6,pack of 25,392.45,USD,Kelgal Trade Ltd
+list_29.txt,WSH-5403,Steel coupling M8,box of 50,166.46,USD,Kelgal Trade Ltd
+list_29.txt,WSH-9014,Angled bracket 40mm,each,343.62,USD,Kelgal Trade Ltd
+list_29.txt,WSH-9339,Round hinge 25mm,pack of 25,125.58,USD,Kelgal Trade Ltd
+list_29.txt,WSH-5581,Sealed spring Type QUALUR,metre,472.25,USD,Kelgal Trade Ltd
+list_29.txt,WSH-5137,Twin spring 2in,carton of 12,353.98,USD,Kelgal Trade Ltd
+list_29.txt,WSH-1978,Round latch 25mm,box of 100,170.76,USD,Kelgal Trade Ltd
+list_30.txt,CLP-2191,Nylon gasket M10,roll,27.63,AUD,Kelwex Parts Group
+list_30.txt,CLP-2222,Heavy duty rail 40mm,each,172.77,AUD,Kelwex Parts Group
+list_30.txt,CLP-7754,Twin hinge M10,pack of 10,445.17,AUD,Kelwex Parts Group
+list_30.txt,CLP-7513,Slotted washer M10,pack of 10,259.90,AUD,Kelwex Parts Group
+list_30.txt,CLP-1666,Flanged clamp 2in,kg,451.51,AUD,Kelwex Parts Group
+list_30.txt,CLP-8603,Flanged coupling 40mm,each,217.12,AUD,Kelwex Parts Group
+list_30.txt,CLP-6172,Round washer 40mm,pack of 25,299.34,AUD,Kelwex Parts Group
+list_30.txt,CLP-8118,Flanged bushing M8,pack of 25,420.58,AUD,Kelwex Parts Group
+list_30.txt,CLP-4723,Nylon knob M10,roll,237.37,AUD,Kelwex Parts Group
+list_30.txt,CLP-8472,Slotted bushing M8,each,459.57,AUD,Kelwex Parts Group
+list_30.txt,CLP-7521,Flat bearing 2in,carton of 12,333.91,AUD,Kelwex Parts Group
+list_30.txt,CLP-1012,Narrow bushing 40mm,kg,422.63,AUD,Kelwex Parts Group
+list_30.txt,CLP-9361,Slotted spring 3/4in,pack of 10,101.05,AUD,Kelwex Parts Group
+list_30.txt,CLP-5393,Compact coupling 3/4in,pack of 25,99.02,AUD,Kelwex Parts Group
+list_30.txt,CLP-3389,Slotted spring 3/4in,roll,129.46,AUD,Kelwex Parts Group
+list_30.txt,CLP-5701,Flat bushing Type QUALUR,pack of 25,249.26,AUD,Kelwex Parts Group
+list_30.txt,CLP-2599,Nylon bearing M10,carton of 12,321.50,AUD,Kelwex Parts Group
+list_30.txt,CLP-7577,Slotted gasket 25mm,box of 50,142.35,AUD,Kelwex Parts Group
+list_30.txt,CLP-1963,Sealed valve M6,metre,237.15,AUD,Kelwex Parts Group
+list_30.txt,CLP-6621,Round valve Type BARWEX,box of 50,37.69,AUD,Kelwex Parts Group
+list_30.txt,CLP-7645,Flat bolt M6,metre,381.09,AUD,Kelwex Parts Group
+list_30.txt,CLP-1690,Compact latch Type ROSGAL,pack of 10,17.53,AUD,Kelwex Parts Group
+list_31.txt,SPR-9000,Twin gasket M8,carton of 12,60.49,AUD,Quazultam Wholesale Pty Ltd
+list_31.txt,SPR-6272,Zinc knob 3/4in,pack of 25,107.02,AUD,Quazultam Wholesale Pty Ltd
+list_31.txt,SPR-5087,Zinc latch 40mm,metre,140.96,AUD,Quazultam Wholesale Pty Ltd
+list_31.txt,SPR-2474,Sealed gasket M6,each,295.54,AUD,Quazultam Wholesale Pty Ltd
+list_31.txt,SPR-1965,Angled hinge M8,pack of 25,117.82,AUD,Quazultam Wholesale Pty Ltd
+list_31.txt,SPR-4741,Nylon rail M6,carton of 12,38.67,AUD,Quazultam Wholesale Pty Ltd
+list_31.txt,SPR-9438,Sealed washer 3/4in,pack of 10,287.89,AUD,Quazultam Wholesale Pty Ltd
+list_31.txt,SPR-2254,Flanged bolt Type DORTAM,box of 50,51.51,AUD,Quazultam Wholesale Pty Ltd
+list_31.txt,SPR-3731,Sealed gasket M10,box of 100,22.10,AUD,Quazultam Wholesale Pty Ltd
+list_31.txt,SPR-6459,Round washer M8,carton of 12,342.77,AUD,Quazultam Wholesale Pty Ltd
+list_32.txt,GSK-2610,Heavy duty bushing M10,box of 100,416.50,GBP,Hovwex Wholesale Pty Ltd
+list_32.txt,GSK-8525,Compact valve Type ZULWEX,box of 100,422.09,GBP,Hovwex Wholesale Pty Ltd
+list_32.txt,GSK-8528,Compact valve 25mm,pack of 10,468.61,GBP,Hovwex Wholesale Pty Ltd
+list_32.txt,GSK-3435,Sealed gasket 3/4in,kg,320.93,GBP,Hovwex Wholesale Pty Ltd
+list_32.txt,GSK-4243,Sealed valve M6,box of 50,310.90,GBP,Hovwex Wholesale Pty Ltd
+list_32.txt,GSK-8922,Angled latch 3/4in,roll,,GBP,Hovwex Wholesale Pty Ltd
+list_32.txt,GSK-2910,Nylon hinge 40mm,pack of 25,97.96,GBP,Hovwex Wholesale Pty Ltd
+list_32.txt,GSK-6353,Sealed bracket Type KETPOM,metre,31.46,GBP,Hovwex Wholesale Pty Ltd
+list_32.txt,GSK-4346,Flanged bushing 25mm,carton of 12,174.02,GBP,Hovwex Wholesale Pty Ltd
+list_32.txt,GSK-9450,Compact bushing 25mm,box of 50,260.27,GBP,Hovwex Wholesale Pty Ltd
+list_32.txt,GSK-8902,Round gasket Type KETFAN,carton of 12,317.57,GBP,Hovwex Wholesale Pty Ltd
+list_32.txt,GSK-6609,Steel spring M10,box of 50,120.65,GBP,Hovwex Wholesale Pty Ltd
+list_32.txt,GSK-8241,Heavy duty coupling M10,box of 100,285.61,GBP,Hovwex Wholesale Pty Ltd
+list_32.txt,GSK-6906,Angled rail M6,each,8.82,GBP,Hovwex Wholesale Pty Ltd
+list_33.txt,GSK-4135,Nylon hinge M8,roll,263.68,USD,Dorlur Supply Co
+list_33.txt,GSK-9072,Narrow gasket 25mm,each,433.47,USD,Dorlur Supply Co
+list_33.txt,GSK-2124,Zinc spring 2in,metre,116.50,USD,Dorlur Supply Co
+list_33.txt,GSK-7361,Sealed clamp 3/4in,carton of 12,11.06,USD,Dorlur Supply Co
+list_33.txt,GSK-9452,Angled spring M8,pack of 10,274.64,USD,Dorlur Supply Co
+list_33.txt,GSK-7431,Angled bracket Type POMNID,roll,96.65,USD,Dorlur Supply Co
+list_33.txt,GSK-7324,Compact bolt 3/4in,kg,352.91,USD,Dorlur Supply Co
+list_33.txt,GSK-8321,Heavy duty valve M8,kg,94.53,USD,Dorlur Supply Co
+list_33.txt,GSK-6247,Slotted fitting 40mm,pack of 10,401.23,USD,Dorlur Supply Co
+list_33.txt,GSK-9321,Steel latch 40mm,pack of 10,449.93,USD,Dorlur Supply Co
+list_33.txt,GSK-5555,Sealed bolt M10,box of 100,356.93,USD,Dorlur Supply Co
+list_33.txt,GSK-7054,Brass rail M6,carton of 12,85.88,USD,Dorlur Supply Co
+list_33.txt,GSK-7799,Zinc bracket 2in,box of 50,59.79,USD,Dorlur Supply Co
+list_33.txt,GSK-1648,Zinc knob 25mm,kg,354.34,USD,Dorlur Supply Co
+list_34.txt,SPR-3879,Zinc bushing 3/4in,carton of 12,265.27,AUD,Nidgalket Industrial Pty Ltd
+list_34.txt,SPR-3931,Nylon washer M10,pack of 25,412.81,AUD,Nidgalket Industrial Pty Ltd
+list_34.txt,SPR-5342,Nylon clamp M8,metre,342.03,AUD,Nidgalket Industrial Pty Ltd
+list_34.txt,SPR-2866,Steel spring 40mm,metre,206.50,AUD,Nidgalket Industrial Pty Ltd
+list_34.txt,SPR-1636,Twin bolt 2in,pack of 10,305.64,AUD,Nidgalket Industrial Pty Ltd
+list_34.txt,SPR-2399,Nylon fitting Type POMGAL,carton of 12,284.75,AUD,Nidgalket Industrial Pty Ltd
+list_34.txt,SPR-6009,Flat bolt M10,roll,346.05,AUD,Nidgalket Industrial Pty Ltd
+list_34.txt,SPR-8903,Heavy duty bearing M8,each,204.21,AUD,Nidgalket Industrial Pty Ltd
+list_34.txt,SPR-6834,Zinc clamp 2in,roll,74.57,AUD,Nidgalket Industrial Pty Ltd
+list_34.txt,SPR-5469,Flat spring 25mm,each,200.41,AUD,Nidgalket Industrial Pty Ltd
+list_34.txt,SPR-9006,Sealed fitting Type YARKEL,box of 50,191.03,AUD,Nidgalket Industrial Pty Ltd
+list_34.txt,SPR-5207,Compact latch M6,pack of 25,170.26,AUD,Nidgalket Industrial Pty Ltd
+list_34.txt,SPR-2447,Steel bushing M8,box of 50,279.77,AUD,Nidgalket Industrial Pty Ltd
+list_34.txt,SPR-9056,Nylon latch 2in,box of 100,256.78,AUD,Nidgalket Industrial Pty Ltd
+list_35.txt,CLP-4602,Zinc bracket 40mm,box of 100,184.34,GBP,Hovbarros Supply Co
+list_35.txt,CLP-6619,Compact latch 25mm,carton of 12,212.30,GBP,Hovbarros Supply Co
+list_35.txt,CLP-4756,Narrow bearing M6,each,145.58,GBP,Hovbarros Supply Co
+list_35.txt,CLP-4459,Sealed bearing M10,each,,GBP,Hovbarros Supply Co
+list_35.txt,CLP-3290,Flat coupling Type BARMON,pack of 25,166.20,GBP,Hovbarros Supply Co
+list_35.txt,CLP-1165,Twin bracket M10,roll,321.08,GBP,Hovbarros Supply Co
+list_35.txt,CLP-5996,Flat latch M8,metre,477.81,GBP,Hovbarros Supply Co
+list_35.txt,CLP-1544,Narrow latch 2in,each,442.75,GBP,Hovbarros Supply Co
+list_35.txt,CLP-6860,Nylon washer 2in,roll,89.32,GBP,Hovbarros Supply Co
+list_35.txt,CLP-6910,Narrow spring Type ZULNID,each,,GBP,Hovbarros Supply Co
+list_35.txt,CLP-1461,Zinc latch M10,each,413.52,GBP,Hovbarros Supply Co
+list_35.txt,CLP-2785,Heavy duty coupling 40mm,pack of 25,153.25,GBP,Hovbarros Supply Co
+list_35.txt,CLP-8106,Flanged clamp 3/4in,roll,178.45,GBP,Hovbarros Supply Co
+list_35.txt,CLP-9579,Brass clamp M10,each,273.74,GBP,Hovbarros Supply Co
+list_35.txt,CLP-8635,Brass rail 3/4in,box of 50,277.72,GBP,Hovbarros Supply Co
+list_35.txt,CLP-7241,Steel rail 40mm,kg,187.94,GBP,Hovbarros Supply Co
+list_35.txt,CLP-1849,Brass clamp 3/4in,each,177.94,GBP,Hovbarros Supply Co
+list_35.txt,CLP-9746,Compact fitting M10,each,34.36,GBP,Hovbarros Supply Co
+list_35.txt,CLP-5794,Round valve 40mm,roll,79.15,GBP,Hovbarros Supply Co
+list_35.txt,CLP-4239,Heavy duty hinge Type ROSBAR,metre,155.53,GBP,Hovbarros Supply Co
+list_35.txt,CLP-2915,Heavy duty bushing M6,carton of 12,241.71,GBP,Hovbarros Supply Co
+list_35.txt,CLP-7646,Heavy duty rail 40mm,roll,95.93,GBP,Hovbarros Supply Co
+list_35.txt,CLP-8344,Zinc valve 25mm,roll,477.46,GBP,Hovbarros Supply Co
+list_35.txt,CLP-6320,Heavy duty valve M6,carton of 12,292.93,GBP,Hovbarros Supply Co
+list_36.txt,GSK-3500,Compact valve M10,kg,228.25,AUD,Ketwex Trade Co
+list_36.txt,GSK-8286,Round gasket 3/4in,box of 100,119.91,AUD,Ketwex Trade Co
+list_36.txt,GSK-7116,Slotted washer M8,roll,216.33,AUD,Ketwex Trade Co
+list_36.txt,GSK-5719,Flat bushing 40mm,pack of 10,212.59,AUD,Ketwex Trade Co
+list_36.txt,GSK-6534,Flanged fitting 40mm,carton of 12,350.07,AUD,Ketwex Trade Co
+list_36.txt,GSK-9608,Round valve M8,pack of 10,229.78,AUD,Ketwex Trade Co
+list_36.txt,GSK-1909,Angled fitting 40mm,roll,406.15,AUD,Ketwex Trade Co
+list_36.txt,GSK-4645,Round bolt 3/4in,pack of 10,5.33,AUD,Ketwex Trade Co
+list_36.txt,GSK-8555,Sealed spring Type ZULQUA,roll,75.82,AUD,Ketwex Trade Co
+list_36.txt,GSK-8989,Round spring M8,box of 50,273.83,AUD,Ketwex Trade Co
+list_36.txt,GSK-2950,Brass latch 25mm,box of 100,161.72,AUD,Ketwex Trade Co
+list_36.txt,GSK-2502,Angled latch M10,pack of 25,261.86,AUD,Ketwex Trade Co
+list_36.txt,GSK-6470,Flat spring 25mm,each,176.12,AUD,Ketwex Trade Co
+list_36.txt,GSK-6689,Flanged bearing Type NIDVIN,pack of 25,165.15,AUD,Ketwex Trade Co
+list_36.txt,GSK-7011,Slotted bracket M8,pack of 25,68.82,AUD,Ketwex Trade Co
+list_36.txt,GSK-5730,Flat washer 25mm,metre,292.33,AUD,Ketwex Trade Co
+list_36.txt,GSK-2004,Angled bearing M8,metre,,AUD,Ketwex Trade Co
+list_37.txt,HNG-8898,Zinc gasket M6,box of 100,105.94,AUD,Pesbar Supply Ltd
+list_37.txt,HNG-1850,Flat bearing 3/4in,pack of 25,248.58,AUD,Pesbar Supply Ltd
+list_37.txt,HNG-7829,Brass clamp 3/4in,roll,345.88,AUD,Pesbar Supply Ltd
+list_37.txt,HNG-8333,Angled clamp 25mm,kg,113.33,AUD,Pesbar Supply Ltd
+list_37.txt,HNG-2831,Brass spring M6,metre,4.38,AUD,Pesbar Supply Ltd
+list_37.txt,HNG-7689,Angled bolt M6,metre,280.88,AUD,Pesbar Supply Ltd
+list_37.txt,HNG-3859,Compact valve M6,metre,250.73,AUD,Pesbar Supply Ltd
+list_37.txt,HNG-8745,Steel gasket 40mm,box of 100,286.35,AUD,Pesbar Supply Ltd
+list_37.txt,HNG-1359,Flat fitting Type TELKET,box of 100,381.93,AUD,Pesbar Supply Ltd
+list_37.txt,HNG-1592,Flat rail 3/4in,metre,371.50,AUD,Pesbar Supply Ltd
+list_37.txt,HNG-8170,Twin valve 2in,kg,231.38,AUD,Pesbar Supply Ltd
+list_37.txt,HNG-1468,Round washer M6,each,186.27,AUD,Pesbar Supply Ltd
+list_37.txt,HNG-6476,Flat washer 3/4in,kg,119.32,AUD,Pesbar Supply Ltd
+list_38.txt,GSK-4255,Angled spring M10,pack of 10,267.34,GBP,Rospesket Supply Group
+list_38.txt,GSK-1018,Nylon bearing Type QUAPES,pack of 25,417.69,GBP,Rospesket Supply Group
+list_38.txt,GSK-4619,Slotted gasket Type QUAKEL,box of 50,286.57,GBP,Rospesket Supply Group
+list_38.txt,GSK-2362,Brass bracket 3/4in,box of 100,402.95,GBP,Rospesket Supply Group
+list_38.txt,GSK-6473,Steel valve Type TAMQUA,roll,279.57,GBP,Rospesket Supply Group
+list_38.txt,GSK-1180,Sealed hinge 3/4in,carton of 12,38.80,GBP,Rospesket Supply Group
+list_38.txt,GSK-3618,Compact washer 40mm,each,352.70,GBP,Rospesket Supply Group
+list_38.txt,GSK-7702,Nylon hinge 3/4in,box of 50,163.95,GBP,Rospesket Supply Group
+list_38.txt,GSK-1412,Heavy duty bracket 40mm,pack of 25,58.52,GBP,Rospesket Supply Group
+list_38.txt,GSK-5063,Nylon bracket 40mm,carton of 12,256.31,GBP,Rospesket Supply Group
+list_38.txt,GSK-1167,Compact bolt Type LURROS,kg,416.06,GBP,Rospesket Supply Group
+list_38.txt,GSK-2579,Zinc rail M10,roll,381.44,GBP,Rospesket Supply Group
+list_38.txt,GSK-8102,Heavy duty clamp 25mm,box of 100,82.09,GBP,Rospesket Supply Group
+list_38.txt,GSK-4499,Steel rail M10,metre,451.09,GBP,Rospesket Supply Group
+list_38.txt,GSK-2297,Slotted bearing 40mm,box of 50,254.32,GBP,Rospesket Supply Group
+list_38.txt,GSK-6248,Steel fitting M8,each,442.48,GBP,Rospesket Supply Group
+list_39.txt,HNG-3170,Narrow washer M6,carton of 12,470.02,AUD,Rosnid Trade Co
+list_39.txt,HNG-6659,Flat gasket M8,box of 50,88.87,AUD,Rosnid Trade Co
+list_39.txt,HNG-8213,Twin latch M10,kg,475.56,AUD,Rosnid Trade Co
+list_39.txt,HNG-8335,Compact bolt M10,roll,175.32,AUD,Rosnid Trade Co
+list_39.txt,HNG-3922,Narrow bolt Type VINLUR,pack of 10,331.85,AUD,Rosnid Trade Co
+list_39.txt,HNG-9753,Heavy duty spring Type POMPOM,roll,389.13,AUD,Rosnid Trade Co
+list_39.txt,HNG-8951,Flanged coupling M6,kg,70.03,AUD,Rosnid Trade Co
+list_39.txt,HNG-5486,Steel latch 3/4in,carton of 12,138.35,AUD,Rosnid Trade Co
+list_39.txt,HNG-5401,Flat coupling M6,each,192.22,AUD,Rosnid Trade Co
+list_39.txt,HNG-6349,Steel washer Type POMBAR,pack of 25,363.94,AUD,Rosnid Trade Co
+list_39.txt,HNG-6021,Steel rail 25mm,metre,345.10,AUD,Rosnid Trade Co
+list_39.txt,HNG-9072,Slotted latch 3/4in,metre,479.98,AUD,Rosnid Trade Co
+list_39.txt,HNG-3639,Twin washer 25mm,roll,91.63,AUD,Rosnid Trade Co
+list_39.txt,HNG-2759,Heavy duty hinge Type WEXKEL,box of 100,352.36,AUD,Rosnid Trade Co
+list_39.txt,HNG-4246,Flanged rail 25mm,roll,,AUD,Rosnid Trade Co
+list_39.txt,HNG-5536,Flat hinge M6,pack of 10,91.93,AUD,Rosnid Trade Co
+list_39.txt,HNG-4430,Twin washer Type GALVIN,carton of 12,159.92,AUD,Rosnid Trade Co
+list_39.txt,HNG-8349,Slotted coupling 40mm,metre,478.61,AUD,Rosnid Trade Co
+list_39.txt,HNG-9359,Flanged clamp M10,metre,106.98,AUD,Rosnid Trade Co
+list_39.txt,HNG-5735,Nylon washer 25mm,carton of 12,101.84,AUD,Rosnid Trade Co
+list_39.txt,HNG-2640,Flanged bracket M10,box of 100,278.16,AUD,Rosnid Trade Co
+list_39.txt,HNG-7123,Narrow gasket M8,box of 100,,AUD,Rosnid Trade Co
+list_39.txt,HNG-6605,Sealed clamp 3/4in,kg,337.32,AUD,Rosnid Trade Co
+list_40.txt,VLV-5584,Nylon rail Type TAMZUL,box of 100,372.13,AUD,Fanbargal Supply Co
+list_40.txt,VLV-6629,Flat gasket M6,roll,297.57,AUD,Fanbargal Supply Co
+list_40.txt,VLV-8991,Narrow coupling 40mm,pack of 25,249.60,AUD,Fanbargal Supply Co
+list_40.txt,VLV-1394,Narrow bracket M6,roll,24.73,AUD,Fanbargal Supply Co
+list_40.txt,VLV-4350,Slotted rail M10,each,287.96,AUD,Fanbargal Supply Co
+list_40.txt,VLV-1034,Steel washer M6,metre,364.37,AUD,Fanbargal Supply Co
+list_40.txt,VLV-8263,Flat rail 40mm,pack of 10,122.15,AUD,Fanbargal Supply Co
+list_40.txt,VLV-5754,Angled coupling M8,each,,AUD,Fanbargal Supply Co
+list_40.txt,VLV-4046,Steel clamp M8,each,130.28,AUD,Fanbargal Supply Co
+list_40.txt,VLV-9063,Round latch M10,roll,214.51,AUD,Fanbargal Supply Co
+list_40.txt,VLV-9185,Narrow gasket 2in,box of 50,361.65,AUD,Fanbargal Supply Co
+list_40.txt,VLV-2675,Nylon valve Type LURKEL,pack of 10,153.90,AUD,Fanbargal Supply Co
+list_40.txt,VLV-6877,Zinc rail M8,kg,,AUD,Fanbargal Supply Co
+list_40.txt,VLV-3199,Flat bracket 2in,pack of 25,,AUD,Fanbargal Supply Co
+list_40.txt,VLV-9630,Narrow valve Type GALQUA,pack of 25,341.33,AUD,Fanbargal Supply Co
+list_40.txt,VLV-9767,Round knob M10,kg,406.91,AUD,Fanbargal Supply Co

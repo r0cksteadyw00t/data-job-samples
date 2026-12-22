@@ -1,0 +1,28 @@
+Kelwex Parts Group
+Trade price list - 01/07/2026
+
+Code|UOM|Item|Price (AUD)
+CLP-2191|roll|Nylon gasket M10|27.63
+CLP-2222|ea|Heavy duty rail 40mm|172.77
+CLP-7754|pk/10|Twin hinge M10|445.17
+CLP-7513|pk/10|Slotted washer M10|259.90
+CLP-1666|kg|Flanged clamp 2in|451.51
+CLP-8603|ea|Flanged coupling 40mm|217.12
+CLP-6172|pk/25|Round washer 40mm|299.34
+CLP-8118|pk/25|Flanged bushing M8|420.58
+CLP-4723|roll|Nylon knob M10|237.37
+CLP-8472|ea|Slotted bushing M8|459.57
+CLP-7521|ctn/12|Flat bearing 2in|333.91
+CLP-1012|kg|Narrow bushing 40mm|422.63
+CLP-9361|pk/10|Slotted spring 3/4in|101.05
+CLP-5393|pk/25|Compact coupling 3/4in|99.02
+CLP-3389|roll|Slotted spring 3/4in|129.46
+CLP-5701|pk/25|Flat bushing Type QUALUR|249.26
+CLP-2599|ctn/12|Nylon bearing M10|321.50
+CLP-7577|bx/50|Slotted gasket 25mm|142.35
+CLP-1963|m|Sealed valve M6|237.15
+CLP-6621|bx/50|Round valve Type BARWEX|37.69
+CLP-7645|m|Flat bolt M6|381.09
+CLP-1690|pk/10|Compact latch Type ROSGAL|17.53
+
+End of list

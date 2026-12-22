@@ -1,0 +1,18 @@
+YARVIN WHOLESALE CO
+PRICE LIST effective 01/07/2026
+All prices in AUD, excluding GST
+
+SKU         Description                     Unit          Unit price
+SPR-1245    Zinc bolt 2in                   metre         203.66
+SPR-5625    Flanged gasket 3/4in            kg            449.64
+SPR-6112    Nylon valve Type DORLUR         carton 12     279.85
+SPR-3630    Twin bolt 40mm                  box 50        302.04
+SPR-5408    Round washer 40mm               box 100       453.19
+SPR-8899    Flanged spring M6               box 50        276.27
+SPR-1206    Steel spring 25mm               kg            472.00
+SPR-6517    Brass bracket M6                box 100       114.45
+SPR-2280    Flanged washer 25mm             pack 10       91.68
+SPR-2690    Steel gasket M10                kg            388.00
+SPR-5027    Flanged bolt 40mm               box 50        49.47
+
+Prices subject to change without notice.

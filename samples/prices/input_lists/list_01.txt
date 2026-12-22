@@ -1,0 +1,29 @@
+PESGAL TRADE GROUP
+PRICE LIST effective 01/07/2026
+All prices in AUD, excluding GST
+
+Code        Description                 Unit          Price
+HNG-9214    Heavy duty bracket M6       each          467.36
+HNG-3545    Zinc rail M8                metre         282.82
+HNG-9626    Compact valve M8            Box of 100    164.30
+HNG-9090    Compact bearing Type        Box of 100    176.20
+            TAMLUR
+HNG-2255    Zinc spring 2in             Carton of 12  269.50
+HNG-4492    Round bearing M8            roll          23.26
+HNG-4195    Brass clamp 2in             kg            124.77
+HNG-6702    Slotted washer 40mm         Box of 50     479.51
+HNG-1732    Flanged spring M6           roll          23.28
+HNG-8625    Slotted rail M10            Pack of 25    390.88
+HNG-6366    Slotted valve M8            Pack of 25    290.05
+HNG-8086    Angled spring M10           Carton of 12  119.26
+
+-------------------- Page 2 of 2 --------------------
+
+Code        Description                 Unit          Price
+HNG-8752    Heavy duty knob 25mm        Box of 100    424.61
+HNG-4901    Flanged valve M10           Pack of 10    297.19
+HNG-5833    Zinc bushing 40mm           kg            127.71
+HNG-8200    Flat bearing 25mm           Pack of 10    139.40
+HNG-8338    Angled clamp M10            Box of 50     57.94
+
+Prices subject to change without notice.

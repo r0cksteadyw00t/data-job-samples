@@ -1,0 +1,26 @@
+NIDDOR INDUSTRIAL LTD
+PRICE LIST effective 2026-07-01
+All prices in AUD, excluding GST
+
+Code        Description                         Unit          Price
+HNG-6488    Brass bracket M8                    roll          412.04
+HNG-3801    Flanged knob 25mm                   box 100       435.03
+HNG-9779    Steel valve M8                      kg            464.12
+HNG-8792    Nylon coupling 25mm                 box 100       160.09
+HNG-3542    Brass clamp M8                      pack 25       309.42
+HNG-3165    Flanged bushing M8                  each          183.60
+HNG-8273    Flanged bracket 40mm                pack 10       188.13
+HNG-4004    Narrow hinge M8                     pack 25       312.85
+HNG-2395    Flat bolt M6                        roll          348.37
+HNG-5912    Nylon clamp M8                      pack 25       18.07
+HNG-9456    Flat bracket M10                    carton 12     341.51
+HNG-9743    Flat bracket 40mm                   box 100       104.96
+
+-------------------- Page 2 of 2 --------------------
+
+Code        Description                         Unit          Price
+HNG-2866    Flat rail 25mm                      each          323.52
+HNG-4037    Nylon bracket 25mm                  kg            100.66
+HNG-3611    Round washer 3/4in                  kg            139.09
+
+Prices subject to change without notice.

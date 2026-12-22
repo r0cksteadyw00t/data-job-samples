@@ -1,0 +1,25 @@
+CLEAN-UP REPORT: supplier price lists
+
+Files received: {{files_read}}, from {{suppliers}} suppliers.
+
+WHAT WAS CHANGED
+- {{rows}} item lines were read into one table with the columns file, line, supplier, sku, description, unit, price, currency, review.
+- The four layouts found in price lists (fixed columns, separated columns, two lines per item, dotted lines) were all read into the same form.
+- Units are written one way (for example box of 100). Prices are plain numbers with two decimals; a was and now price takes the now price. Wrapped descriptions are joined to their item.
+- The columns file and line give the place in the original file for every row.
+
+WHAT NEEDS A PERSON
+- {{rows_with_a_flag}} of {{rows}} rows ({{flag_percent}}) carry a note, and {{lines_not_read}} lines that looked like items could not be read. All are on the Needs a human sheet. Reasons:
+  {{count}}: {{reason}} ({{code}})
+- Where a list did not state its currency, {{default_currency}} was used on your instruction; those rows are marked CURRENCY_ASSUMED.
+Nothing marked for a person was guessed: the cell is blank and the reason is listed.
+
+HOW TO CHECK TEN ROWS YOURSELF
+1. Open the table and pick any ten rows.
+2. The columns file and line say where each row came from in the original lists.
+3. Compare each cell with the original. The change should be a tidier form of the same value: nothing new added, nothing dropped.
+4. Find the line in the original file and compare sku, description, unit and price.
+If any of the ten is wrong, tell me which row and what it should read.
+
+FILE CHECK
+The spreadsheet file was tested against the file format rules by script: {{xlsx_check_result}}.

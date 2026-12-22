@@ -1,0 +1,16 @@
+Nidlurpes Trade Co
+Trade price list - 2026-07-01
+
+Code;Product;Pack;Unit Price
+FTG-6543;Narrow latch M6;bx/100;$277.42
+FTG-9326;Flanged rail M10;m;$88.51
+FTG-1235;Heavy duty bracket M10;kg;POA
+FTG-8444;Sealed hinge 25mm;roll;$168.34
+FTG-9837;Brass bolt M8;bx/100;$274.06
+FTG-5263;Angled bracket 3/4in;kg;$281.17
+FTG-3768;Brass gasket M6;kg;$259.09
+FTG-4600;Slotted latch 2in;ea;$146.52
+FTG-2298;Nylon coupling 2in;bx/50;$255.51
+FTG-7882;Nylon bearing 25mm;pk/10;$365.23
+
+End of list

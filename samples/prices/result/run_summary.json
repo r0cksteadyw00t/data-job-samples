@@ -1,0 +1,14 @@
+{
+ "files_read": 40,
+ "rows": 684,
+ "suppliers": 40,
+ "rows_with_a_flag": 82,
+ "lines_not_read": 13,
+ "flags_by_code": {
+  "NO_PRICE": 32,
+  "NO_UNIT": 13,
+  "UNKNOWN_CURRENCY": 52,
+  "LINE_NOT_READ": 13
+ },
+ "default_currency": ""
+}

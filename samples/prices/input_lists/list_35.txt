@@ -1,0 +1,52 @@
+Hovbarros Supply Co
+Valid from 2026-07-01
+Prices quoted in GBP
+
+Part CLP-4602  Zinc bracket 40mm
+    Pack: bx/100    Price: £184.34
+Part CLP-6619  Compact latch 25mm
+    Pack: ctn/12    Price: 212.30
+Part CLP-4756  Narrow bearing M6
+    Pack: ea    Price: £145.58
+Part CLP-4459  Sealed bearing M10
+    Pack: ea    Price: POA
+Part CLP-3290  Flat coupling Type BARMON
+    Pack: pk/25    Price: GBP 166.20
+Part CLP-1165  Twin bracket M10
+    Pack: roll    Price: GBP 321.08
+Part CLP-5996  Flat latch M8
+    Pack: m    Price: £477.81
+Part CLP-1544  Narrow latch 2in
+    Pack: ea    Price: £442.75
+Part CLP-6860  Nylon washer 2in
+    Pack: roll    Price: 89.32
+Part CLP-6910  Narrow spring Type ZULNID
+    Pack: ea    Price: POA
+Part CLP-1461  Zinc latch M10
+    Pack: ea    Price: 413.52
+Part CLP-2785  Heavy duty coupling 40mm
+    Pack: pk/25    Price: 153.25
+Part CLP-8106  Flanged clamp 3/4in
+    Pack: roll    Price: £178.45
+Part CLP-9579  Brass clamp M10
+    Pack: ea    Price: £273.74
+Part CLP-8635  Brass rail 3/4in
+    Pack: bx/50    Price: GBP 277.72
+Part CLP-7241  Steel rail 40mm
+    Pack: kg    Price: £187.94
+Part CLP-1849  Brass clamp 3/4in
+    Pack: ea    Price: GBP 177.94
+Part CLP-9746  Compact fitting M10
+    Pack: ea    Price: £34.36
+Part CLP-5794  Round valve 40mm
+    Pack: roll    Price: 79.15
+Part CLP-4239  Heavy duty hinge Type ROSBAR
+    Pack: m    Price: £155.53
+Part CLP-2915  Heavy duty bushing M6
+    Pack: ctn/12    Price: GBP 241.71
+Part CLP-7646  Heavy duty rail 40mm
+    Pack: roll    Price: 95.93
+Part CLP-8344  Zinc valve 25mm
+    Pack: roll    Price: £477.46
+Part CLP-6320  Heavy duty valve M6
+    Pack: ctn/12    Price: GBP 292.93

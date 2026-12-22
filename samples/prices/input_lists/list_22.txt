@@ -1,0 +1,18 @@
+Galyarwex Industrial Group
+Trade price list - 2026-07-01
+
+Description	Item No	Price ex GST	Pack
+Round spring M8	VLV-6731	293.78	roll
+Zinc rail M10	VLV-9820	335.96	pk/25
+Sealed fitting M8	VLV-6595	273.48	ea
+Nylon fitting M10	VLV-6780	31.23	ea
+Heavy duty gasket Type PESKEL	VLV-3444	248.50	ea
+Brass gasket 25mm	VLV-7682	266.99	pk/25
+Steel rail M6	VLV-9559	416.86	m
+Brass bolt M8	VLV-9665	68.35	roll
+Slotted bracket Type GALFAN	VLV-7060	102.50	pk/25
+Narrow valve M8	VLV-4749	311.10	ctn/12
+Narrow spring 3/4in	VLV-6197	149.81	pk/25
+Nylon gasket Type TAMTEL	VLV-9717	153.25	kg
+
+End of list

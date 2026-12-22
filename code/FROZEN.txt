@@ -4,3 +4,9 @@ aba110861a599ec6c695f6b602945ff6a45c4bd07326b839b58fa1f4d18ab170 *score.py
 911df865d14bfbe48ae005871c0f04b5242b138e147163230263201f94a31aad *tests/test_clean.py
 Tue Dec 22 17:22:46 AUSEST 2026
 note: after scoring, one word in the docstring of tests/test_clean.py was changed (an old folder name was replaced by "the code folder"), so its hash above no longer matches; clean.py, gen.py and score.py are unchanged.
+
+Added in the second building round (hashes of the files named, taken before the unseen files were made):
+datajob/pricelist.py b0624418... (price lists, first scoring) then 88b97a16... (after the stress fixes)
+datajob/merge.py 9fa9c321...
+datajob/contacts.py 083b3700... (file shape and header names) then 6801f12f... (junk rows, date numbers)
+Each unseen file was made after the hash was taken and scored once. Later edits changed behaviour of none of them (a free-mail word list entry, a city name in the generator, two lines of the file checker) and the figures were re-run and are unchanged.

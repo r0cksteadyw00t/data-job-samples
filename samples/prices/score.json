@@ -1,0 +1,31 @@
+{
+ "truth_rows": 684,
+ "found": 684,
+ "missed": 0,
+ "extra_rows": 0,
+ "fields_right": {
+  "description": 684,
+  "unit": 671,
+  "price": 684,
+  "currency": 632,
+  "supplier": 684
+ },
+ "fields_wrong": {
+  "description": 0,
+  "unit": 0,
+  "price": 0,
+  "currency": 0,
+  "supplier": 0
+ },
+ "fields_blank_where_source_unreadable": {
+  "description": 0,
+  "unit": 13,
+  "price": 0,
+  "currency": 52,
+  "supplier": 0
+ },
+ "rows_wrong_no_flag": 0,
+ "rows_flagged": 82,
+ "lines_for_human": 13,
+ "rows_all_fields_right": 619
+}

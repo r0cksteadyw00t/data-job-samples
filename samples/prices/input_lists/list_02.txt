@@ -1,0 +1,28 @@
+Zulyarqua Industrial Pty Ltd
+Trade price list - July 2026
+
+Product,Item No,Price (GBP),Pack
+Flanged gasket 40mm,WSH-7333,68.51,Carton of 12
+Angled rail 3/4in,WSH-1023,282.87,Box of 50
+Sealed rail M8,WSH-6293,400.47,Pack of 10
+Narrow coupling M6,WSH-7609,204.98,kg
+Angled clamp M10,WSH-9262,15.76,kg
+Round clamp 40mm,WSH-9737,155.83,Box of 50
+Sealed bolt M8,WSH-6609,433.26,Box of 100
+Round bushing 40mm,WSH-1578,289.76,each
+Zinc fitting 25mm,WSH-6330,275.89,Pack of 25
+Heavy duty rail M6,WSH-7481,366.40,Carton of 12
+Slotted gasket 40mm,WSH-5669,280.36,Pack of 10
+Zinc bearing 25mm,WSH-9391,255.70,roll
+Twin bracket 25mm,WSH-4186,42.30,Box of 50
+Compact bearing 40mm,WSH-8429,207.81,each
+Heavy duty bolt M8,WSH-2134,54.77,Pack of 25
+Flanged bushing 40mm,WSH-1317,31.53,Box of 50
+Round latch M8,WSH-9435,476.47,Pack of 10
+Sealed washer 40mm,WSH-8343,55.27,Box of 100
+Steel clamp M6,WSH-5429,408.22,metre
+Steel latch M8,WSH-1026,293.84,Pack of 10
+Slotted hinge Type BARTEL,WSH-5206,46.17,Pack of 10
+Round hinge M6,WSH-9655,62.57,Carton of 12
+
+End of list

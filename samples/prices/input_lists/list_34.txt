@@ -1,0 +1,20 @@
+Nidgalket Industrial Pty Ltd
+Trade price list - 01/07/2026
+
+Code	UOM	Description	Price ex GST
+SPR-3879	Carton of 12	Zinc bushing 3/4in	265.27
+SPR-3931	Pack of 25	Nylon washer M10	412.81
+SPR-5342	metre	Nylon clamp M8	342.03
+SPR-2866	metre	Steel spring 40mm	206.50
+SPR-1636	Pack of 10	Twin bolt 2in	305.64
+SPR-2399	Carton of 12	Nylon fitting Type POMGAL	284.75
+SPR-6009	roll	Flat bolt M10	346.05
+SPR-8903	each	Heavy duty bearing M8	204.21
+SPR-6834	roll	Zinc clamp 2in	74.57
+SPR-5469	each	Flat spring 25mm	200.41
+SPR-9006	Box of 50	Sealed fitting Type YARKEL	191.03
+SPR-5207	Pack of 25	Compact latch M6	170.26
+SPR-2447	Box of 50	Steel bushing M8	279.77
+SPR-9056	Box of 100	Nylon latch 2in	256.78
+
+End of list

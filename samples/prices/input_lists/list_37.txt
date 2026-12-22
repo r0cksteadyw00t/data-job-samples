@@ -1,0 +1,24 @@
+PESBAR SUPPLY LTD
+PRICE LIST effective 2026-07-01
+All prices in AUD, excluding GST
+
+Part No     Description                         Unit          Unit price
+HNG-8898    Zinc gasket M6                      Box of 100    $105.94
+HNG-1850    Flat bearing 3/4in                  Pack of 25    $248.58
+HNG-7829    Brass clamp 3/4in                   roll          $345.88
+HNG-8333    Angled clamp 25mm                   kg            $113.33
+HNG-2831    Brass spring M6                     metre         $4.38
+HNG-7689    Angled bolt M6                      metre         $280.88
+HNG-3859    Compact valve M6                    metre         $250.73
+HNG-8745    Steel gasket 40mm                   Box of 100    $286.35
+HNG-1359    Flat fitting Type TELKET            Box of 100    $381.93
+HNG-1592    Flat rail 3/4in                     metre         $371.50
+HNG-8170    Twin valve 2in                      kg            $231.38
+HNG-1468    Round washer M6                     each          $186.27
+
+-------------------- Page 2 of 2 --------------------
+
+Part No     Description                         Unit          Unit price
+HNG-6476    Flat washer 3/4in                   kg            $119.32
+
+Prices subject to change without notice.

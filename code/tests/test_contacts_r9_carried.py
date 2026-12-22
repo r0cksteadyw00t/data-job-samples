@@ -3,8 +3,8 @@ import csv, os, sys, tempfile, unittest, zipfile, io
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, ROOT)
-import clean as C
-import gen as G
+from datajob import contacts as C
+from datajob import gen_contacts as G
 
 HEAD = "Name,Company,Email,Phone,Country,City,Joined,Order Value,Notes\r\n"
 

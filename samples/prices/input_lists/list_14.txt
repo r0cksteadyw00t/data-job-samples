@@ -1,0 +1,29 @@
+Pesdordor Trade Ltd
+Trade price list - 2026-07-01
+
+Code;Description;Pack;Price (AUD)
+BRK-5849;Steel valve 3/4in;bx/50;334.26
+BRK-6621;Angled washer Type POMTAM;m;122.61
+BRK-7378;Angled spring 25mm;pk/25;375.97
+BRK-8051;Compact bushing 2in;pk/10;445.46
+BRK-9153;Round latch 25mm;bx/100;443.67
+BRK-7328;Nylon spring M10;bx/50;24.46
+BRK-4472;Nylon clamp M6;bx/100;51.01
+BRK-2365;Flat fitting M6;pk/25;195.33
+BRK-6474;Slotted spring M10;bx/50;315.01
+BRK-5995;Zinc fitting 40mm;m;419.88
+BRK-2272;Slotted rail Type BARDOR;bx/100;104.21
+BRK-2036;Nylon bracket 3/4in;m;94.94
+BRK-9159;Sealed bracket M10;bx/100;88.58
+BRK-9844;Compact bolt 40mm;pk/10;162.95
+BRK-9208;Sealed washer 40mm;roll;64.25
+BRK-9246;Round coupling 40mm;ea;173.48
+BRK-4490;Compact bracket Type WEXKET;kg;444.17
+BRK-5351;Sealed hinge 2in;bx/100;36.90
+BRK-4348;Twin fitting 25mm;m;225.35
+BRK-1612;Steel gasket 40mm;ctn/12;464.94
+BRK-5122;Zinc knob M6;pk/10;258.87
+BRK-2633;Nylon gasket M8;bx/50;304.90
+BRK-7790;Zinc clamp M6;pk/10;445.19
+
+End of list

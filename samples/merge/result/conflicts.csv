@@ -1,0 +1,410 @@
+﻿person_no,field,crm_value,list_value,kept,why
+2,email,brenelltam.zulketcal@fanvinsupply.example.net,bzulketcal@fanvinsupply.example.net,brenelltam.zulketcal@fanvinsupply.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+3,marketing_consent,Y,opted out,No,exports disagree; treated as No until a person confirms
+5,email,vinpom_dunzulwex@zuldorsystems.example.com,vdunzulwex@zuldorsystems.example.com,vinpom_dunzulwex@zuldorsystems.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+8,marketing_consent,Y,unsubscribed,No,exports disagree; treated as No until a person confirms
+13,email,mzulelltor@pesnidpartners.example.com,marfanell.zulelltor@pesnidpartners.example.com,mzulelltor@pesnidpartners.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+18,phone,+61344225975,+61282293965,+61344225975,"different numbers; CRM kept, list number shown as phone_other"
+20,email,yellteldun@rosmarpartners.example.net,yarwexe@rosmarpartners.example.net,yellteldun@rosmarpartners.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+29,email,doryarsilyardorros@vinnidfoods.example.net,dyardorros@vinnidfoods.example.net,doryarsilyardorros@vinnidfoods.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+42,phone,+61311817790,+61369150132,+61311817790,"different numbers; CRM kept, list number shown as phone_other"
+45,phone,+61752952116,+61431970989,+61752952116,"different numbers; CRM kept, list number shown as phone_other"
+59,company,Lurlur Industries,Zulqua Studio Pty Ltd,Lurlur Industries,different company names; CRM kept
+61,email,btammarros@vinmarpartners.example.net,barmonhal.tammarros@vinmarpartners.example.net,btammarros@vinmarpartners.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+62,marketing_consent,N,subscribed,No,exports disagree; treated as No until a person confirms
+66,company,Zulpom Works Pty Ltd,Hovtor Industries Pty Ltd,Zulpom Works Pty Ltd,different company names; CRM kept
+68,email,bpesvingor@zulgalfoods.example.net,brenrospompesvingor@zulgalfoods.example.net,bpesvingor@zulgalfoods.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+68,marketing_consent,Y,opted out,No,exports disagree; treated as No until a person confirms
+73,email,yarfan_galmarell@calcalworks.example.net,yarfan_galmmarell@calcalworks.example.net,yarfan_galmarell@calcalworks.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+75,marketing_consent,N,Yes,No,exports disagree; treated as No until a person confirms
+77,email,yartamdor.pomwextor@marmonstudio.example.com,yartaamdor.pomwextor@marmonstudio.example.com,yartamdor.pomwextor@marmonstudio.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+81,marketing_consent,Y,Unsubscribed,No,exports disagree; treated as No until a person confirms
+90,email,pommar_marbartel@tamdunpartners.example.com,pmarbartel@tamdunpartners.example.com,pommar_marbartel@tamdunpartners.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+106,email,fenellpesq@zuldorsupply.example.net,fenellpsq@zuldorsupply.example.net,fenellpesq@zuldorsupply.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+110,email,zellgorhal@monfanfoods.example.net,zellgorhl@monfanfoods.example.net,zellgorhal@monfanfoods.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+111,marketing_consent,Y,opted out,No,exports disagree; treated as No until a person confirms
+113,first_name,Zuldorpes,Zuld,Zuldorpes,different form of the first name; the longer kept
+120,email,halsilsilz@quanidworks.example.net,hzulkelfan@quanidworks.example.net,halsilsilz@quanidworks.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+122,email,fanfanmarpommon@haldorsystems.example.com,fmarpommon@haldorsystems.example.com,fanfanmarpommon@haldorsystems.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+125,marketing_consent,Y,unsubscribed,No,exports disagree; treated as No until a person confirms
+136,marketing_consent,Y,opted out,No,exports disagree; treated as No until a person confirms
+139,email,drosgalcal@quabarsupply.example.org,dunhovr@quabarsupply.example.org,drosgalcal@quabarsupply.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+141,first_name,Dormon,Dor,Dormon,different form of the first name; the longer kept
+147,email,marfanmarvinpom@dortelstudio.example.net,mmarvinpom@dortelstudio.example.net,marfanmarvinpom@dortelstudio.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+150,marketing_consent,N,yes,No,exports disagree; treated as No until a person confirms
+151,email,galbar__zulnidmon@fengorworks.example.net,galbar_zulnidmon@fengorworks.example.net,galbar__zulnidmon@fengorworks.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+154,company,Nidcal Industries Pty Ltd,Rosell Systems Group,Nidcal Industries Pty Ltd,different company names; CRM kept
+160,phone,+61251336927,+61244948003,+61251336927,"different numbers; CRM kept, list number shown as phone_other"
+160,marketing_consent,Y,unsubscribed,No,exports disagree; treated as No until a person confirms
+161,phone,+61486719245,+61352313650,+61486719245,"different numbers; CRM kept, list number shown as phone_other"
+162,marketing_consent,Y,opted out,No,exports disagree; treated as No until a person confirms
+164,marketing_consent,N,Yes,No,exports disagree; treated as No until a person confirms
+172,marketing_consent,N,Yes,No,exports disagree; treated as No until a person confirms
+175,company,Nidket Works,Torbar Industries Pty Ltd,Nidket Works,different company names; CRM kept
+178,email,psilfentam@wexsilsystems.example.com,pesketsilfentam@wexsilsystems.example.com,psilfentam@wexsilsystems.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+185,email,dbrenkelkel@nidpompartners.example.org,duntelhovbrenkelkel@nidpompartners.example.org,dbrenkelkel@nidpompartners.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+191,marketing_consent,Y,unsubscribed,No,exports disagree; treated as No until a person confirms
+199,email,tnidmardun@galtorfoods.example.org,tnidmarddun@galtorfoods.example.org,tnidmardun@galtorfoods.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+201,email,calzul_ellfenbar@ketbarpartners.example.net,cellfenbar@ketbarpartners.example.net,calzul_ellfenbar@ketbarpartners.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+201,company,Torpes Industries Pty Ltd,Ketbar Partners Ltd,Torpes Industries Pty Ltd,different company names; CRM kept
+202,email,ttelrosbar@monquaworks.example.org,torlurnid_telrosbar@monquaworks.example.org,ttelrosbar@monquaworks.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+209,company,Silvin Supply Group,Dorell Industries Pty Ltd,Silvin Supply Group,different company names; CRM kept
+213,email,kpomcalhal@lurmarfoods.example.org,kellurcal.pomcalhal@lurmarfoods.example.org,kpomcalhal@lurmarfoods.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+216,email,lpespomgor@fenbrenfoods.example.net,lurgal_pespomgor@fenbrenfoods.example.net,lpespomgor@fenbrenfoods.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+221,email,vinbard@halketstudio.example.org,vdunquator@halketstudio.example.org,vinbard@halketstudio.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+229,marketing_consent,Y,Unsubscribed,No,exports disagree; treated as No until a person confirms
+230,email,hbarvintor@pesgalworks.example.org,hovdorvinb@pesgalworks.example.org,hbarvintor@pesgalworks.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+230,first_name,Hovd,Hovdorvin,Hovdorvin,different form of the first name; the longer kept
+231,email,peszul_calhovvin@dormarsupply.example.com,pcalhovvin@dormarsupply.example.com,peszul_calhovvin@dormarsupply.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+240,marketing_consent,N,yes,No,exports disagree; treated as No until a person confirms
+250,marketing_consent,Y,unsubscribed,No,exports disagree; treated as No until a person confirms
+251,marketing_consent,N,Yes,No,exports disagree; treated as No until a person confirms
+253,first_name,Galzul,Gal,Galzul,different form of the first name; the longer kept
+255,marketing_consent,N,Yes,No,exports disagree; treated as No until a person confirms
+258,email,sfanmarzul@lurdunfoods.example.net,silellmon.fanmarzul@lurdunfoods.example.net,sfanmarzul@lurdunfoods.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+262,first_name,Kelmon,Kel,Kelmon,different form of the first name; the longer kept
+267,marketing_consent,Y,unsubscribed,No,exports disagree; treated as No until a person confirms
+268,marketing_consent,Y,unsubscribed,No,exports disagree; treated as No until a person confirms
+272,first_name,Dordun,Dord,Dordun,different form of the first name; the longer kept
+281,company,Telket Industries,Ketlur Partners Pty Ltd,Telket Industries,different company names; CRM kept
+281,first_name,Yarket,Yar,Yarket,different form of the first name; the longer kept
+283,email,pbardoryar@nidcalpartners.example.com,pesgorb@nidcalpartners.example.com,pbardoryar@nidcalpartners.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+284,marketing_consent,Y,unsubscribed,No,exports disagree; treated as No until a person confirms
+286,email,nhovsiltam@brensilworks.example.com,nidfen.hovsiltam@brensilworks.example.com,nhovsiltam@brensilworks.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+290,email,barpeszul.halzulgor@galketsupply.example.org,bhalzulgor@galketsupply.example.org,barpeszul.halzulgor@galketsupply.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+293,marketing_consent,N,Yes,No,exports disagree; treated as No until a person confirms
+300,email,cfanfengal@nidwexworks.example.org,calgorf@nidwexworks.example.org,cfanfengal@nidwexworks.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+300,phone,+61386300411,+61448734316,+61386300411,"different numbers; CRM kept, list number shown as phone_other"
+300,company,Siltel Industries,Nidwex Works Pty Ltd,Siltel Industries,different company names; CRM kept
+301,email,calhalt@calyarsystems.example.com,ctorcaltam@calyarsystems.example.com,calhalt@calyarsystems.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+302,email,silyarket_bardunlur@pesdunworks.example.org,sbardunlur@pesdunworks.example.org,silyarket_bardunlur@pesdunworks.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+303,marketing_consent,Y,opted out,No,exports disagree; treated as No until a person confirms
+304,company,Gorhal Industries,Niddor Partners Pty Ltd,Gorhal Industries,different company names; CRM kept
+307,marketing_consent,N,Yes,No,exports disagree; treated as No until a person confirms
+315,marketing_consent,Y,Unsubscribed,No,exports disagree; treated as No until a person confirms
+324,first_name,Dor,Dorgalmar,Dorgalmar,different form of the first name; the longer kept
+332,first_name,Barnid,Bar,Barnid,different form of the first name; the longer kept
+345,first_name,Hov,Hovtel,Hovtel,different form of the first name; the longer kept
+348,marketing_consent,N,yes,No,exports disagree; treated as No until a person confirms
+365,marketing_consent,N,yes,No,exports disagree; treated as No until a person confirms
+368,email,telketkel.ellpesnid@calvinstudio.example.com,tellpesnid@calvinstudio.example.com,telketkel.ellpesnid@calvinstudio.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+370,email,pomdordun.fenyartor@pessilsupply.example.org,pomdordun.feenyartor@pessilsupply.example.org,pomdordun.fenyartor@pessilsupply.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+371,email,telgal_halpomhov@galmonworks.example.org,tegal_halpomhov@galmonworks.example.org,telgal_halpomhov@galmonworks.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+392,marketing_consent,N,Yes,No,exports disagree; treated as No until a person confirms
+395,email,gorzulfenwexfenpom@yarbrenfoods.example.net,gwexfenpom@yarbrenfoods.example.net,gorzulfenwexfenpom@yarbrenfoods.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+400,email,dungor_barsilcal@rosfansupply.example.net,dbarsilcal@rosfansupply.example.net,dungor_barsilcal@rosfansupply.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+403,marketing_consent,N,subscribed,No,exports disagree; treated as No until a person confirms
+414,first_name,Ving,Vingor,Vingor,different form of the first name; the longer kept
+417,email,ppfannidbar@hovvinsupply.example.org,pfannidbar@hovvinsupply.example.org,ppfannidbar@hovvinsupply.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+420,first_name,Bar,Barmonpom,Barmonpom,different form of the first name; the longer kept
+429,email,clurkelqua@fenbarsupply.example.com,calfanyarlurkelqua@fenbarsupply.example.com,clurkelqua@fenbarsupply.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+436,email,pesmon.lurgorhov@yarbrenworks.example.org,plurgorhov@yarbrenworks.example.org,pesmon.lurgorhov@yarbrenworks.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+441,marketing_consent,N,Yes,No,exports disagree; treated as No until a person confirms
+445,email,fhalhalwex@brenhalworks.example.org,fenlur_halhalwex@brenhalworks.example.org,fhalhalwex@brenhalworks.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+448,first_name,Gorwex,Gorw,Gorwex,different form of the first name; the longer kept
+450,email,silbarwexhalfenvin@telpomsupply.example.org,shalfenvin@telpomsupply.example.org,silbarwexhalfenvin@telpomsupply.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+451,marketing_consent,Y,Unsubscribed,No,exports disagree; treated as No until a person confirms
+453,email,mondorhalzultor@teltelsystems.example.org,mhalzultor@teltelsystems.example.org,mondorhalzultor@teltelsystems.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+456,email,nbrendunzul@galwexpartners.example.com,nrendunzul@galwexpartners.example.com,nbrendunzul@galwexpartners.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+457,marketing_consent,Y,unsubscribed,No,exports disagree; treated as No until a person confirms
+458,email,roshald@fantorfoods.example.net,rdunyarsil@fantorfoods.example.net,roshald@fantorfoods.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+459,marketing_consent,Y,unsubscribed,No,exports disagree; treated as No until a person confirms
+460,first_name,Sil,Silkelbren,Silkelbren,different form of the first name; the longer kept
+460,marketing_consent,Y,Unsubscribed,No,exports disagree; treated as No until a person confirms
+461,email,halpom.dorquatam@dordunstudio.example.com,hdorquatam@dordunstudio.example.com,halpom.dorquatam@dordunstudio.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+463,company,Halnid Works Group,Silros Industries Pty Ltd,Halnid Works Group,different company names; CRM kept
+463,marketing_consent,Y,Unsubscribed,No,exports disagree; treated as No until a person confirms
+466,email,bsilrossil@wexwexsystems.example.net,barpesfansilrossil@wexwexsystems.example.net,bsilrossil@wexwexsystems.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+469,email,quamarvincaltam@marhovsupply.example.org,qvincaltam@marhovsupply.example.org,quamarvincaltam@marhovsupply.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+469,marketing_consent,N,Yes,No,exports disagree; treated as No until a person confirms
+471,email,pvinfengal@vingalfoods.example.com,pesvindor_vinfengal@vingalfoods.example.com,pvinfengal@vingalfoods.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+481,email,gdunwexpom@lurzulsupply.example.org,gorroslurd@lurzulsupply.example.org,gdunwexpom@lurzulsupply.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+483,first_name,Brenwex,Bre,Brenwex,different form of the first name; the longer kept
+488,phone,+61319669347,+61305900281,+61319669347,"different numbers; CRM kept, list number shown as phone_other"
+489,marketing_consent,N,Yes,No,exports disagree; treated as No until a person confirms
+492,email,wqualurcal@galyarworks.example.net,wexkelqualurcal@galyarworks.example.net,wqualurcal@galyarworks.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+493,email,dormarc@tamdorstudio.example.org,dcalvinzul@tamdorstudio.example.org,dormarc@tamdorstudio.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+495,email,ketmarkettelkelhov@dorellsupply.example.com,ktelkelhov@dorellsupply.example.com,ketmarkettelkelhov@dorellsupply.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+501,first_name,Siltelgal,Silt,Siltelgal,different form of the first name; the longer kept
+503,marketing_consent,Y,Unsubscribed,No,exports disagree; treated as No until a person confirms
+510,first_name,Lurrostam,Lurr,Lurrostam,different form of the first name; the longer kept
+513,first_name,Fensil,Fens,Fensil,different form of the first name; the longer kept
+517,marketing_consent,N,yes,No,exports disagree; treated as No until a person confirms
+518,email,yarfantel.ellhovvkel@zuldunsupply.example.org,yarfantel.ellhovkel@zuldunsupply.example.org,yarfantel.ellhovvkel@zuldunsupply.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+519,phone,+61426928877,+61433056378,+61426928877,"different numbers; CRM kept, list number shown as phone_other"
+526,email,fanellgalp@wextorsupply.example.net,fpessilsil@wextorsupply.example.net,fanellgalp@wextorsupply.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+531,phone,+61733347108,+61420209411,+61733347108,"different numbers; CRM kept, list number shown as phone_other"
+531,marketing_consent,Y,Unsubscribed,No,exports disagree; treated as No until a person confirms
+534,marketing_consent,Y,Unsubscribed,No,exports disagree; treated as No until a person confirms
+541,phone,+61455380450,+61453336888,+61455380450,"different numbers; CRM kept, list number shown as phone_other"
+545,marketing_consent,N,Yes,No,exports disagree; treated as No until a person confirms
+549,email,tmonyarsil@halpespartners.example.net,torhovlur_monyarsil@halpespartners.example.net,tmonyarsil@halpespartners.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+549,marketing_consent,Y,opted out,No,exports disagree; treated as No until a person confirms
+551,email,tellurteln@martorfoods.example.org,tnidgorgor@martorfoods.example.org,tellurteln@martorfoods.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+554,email,kelzul.silbargal@bartorsupply.example.com,ksilbargal@bartorsupply.example.com,kelzul.silbargal@bartorsupply.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+557,first_name,Bar,Barelltel,Barelltel,different form of the first name; the longer kept
+572,marketing_consent,Y,unsubscribed,No,exports disagree; treated as No until a person confirms
+576,email,vinpomket.hovkelpom@torsilfoods.example.net,vhovkelpom@torsilfoods.example.net,vinpomket.hovkelpom@torsilfoods.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+576,first_name,Vinp,Vinpomket,Vinpomket,different form of the first name; the longer kept
+576,marketing_consent,N,yes,No,exports disagree; treated as No until a person confirms
+578,marketing_consent,Y,Unsubscribed,No,exports disagree; treated as No until a person confirms
+579,email,zuldun_vindunvin@hallurworks.example.com,zuldun_vindunvn@hallurworks.example.com,zuldun_vindunvin@hallurworks.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+579,first_name,Zul,Zuldun,Zuldun,different form of the first name; the longer kept
+579,marketing_consent,Y,Unsubscribed,No,exports disagree; treated as No until a person confirms
+580,first_name,Wexkelmar,Wex,Wexkelmar,different form of the first name; the longer kept
+581,marketing_consent,Y,Unsubscribed,No,exports disagree; treated as No until a person confirms
+582,email,mwexhovdun@lurcalpartners.example.net,mardor_wexhovdun@lurcalpartners.example.net,mwexhovdun@lurcalpartners.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+585,email,marqua_ellnidtor@calpomsupply.example.org,marqua_eellnidtor@calpomsupply.example.org,marqua_ellnidtor@calpomsupply.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+586,marketing_consent,Y,opted out,No,exports disagree; treated as No until a person confirms
+588,first_name,Halell,Hale,Halell,different form of the first name; the longer kept
+592,first_name,Yarqua,Yar,Yarqua,different form of the first name; the longer kept
+594,email,galkelyarfancalbren@pesdunworks.example.org,gfancalbren@pesdunworks.example.org,galkelyarfancalbren@pesdunworks.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+600,email,hwexbrenbar@yarcalsupply.example.net,hovhalhovwexbrenbar@yarcalsupply.example.net,hwexbrenbar@yarcalsupply.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+601,phone,+61403346140,+61784708473,+61403346140,"different numbers; CRM kept, list number shown as phone_other"
+606,phone,+61747586808,+61723245732,+61747586808,"different numbers; CRM kept, list number shown as phone_other"
+607,marketing_consent,N,subscribed,No,exports disagree; treated as No until a person confirms
+611,email,fenhalquahaldorbar@fenrosworks.example.net,fhaldorbar@fenrosworks.example.net,fenhalquahaldorbar@fenrosworks.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+611,marketing_consent,N,subscribed,No,exports disagree; treated as No until a person confirms
+619,marketing_consent,N,subscribed,No,exports disagree; treated as No until a person confirms
+620,marketing_consent,N,subscribed,No,exports disagree; treated as No until a person confirms
+621,email,quaellp@pesbrensystems.example.org,quallp@pesbrensystems.example.org,quaellp@pesbrensystems.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+624,marketing_consent,N,yes,No,exports disagree; treated as No until a person confirms
+629,email,fanbrenkelsilfanfan@rosrospartners.example.org,fsilfanfan@rosrospartners.example.org,fanbrenkelsilfanfan@rosrospartners.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+632,marketing_consent,N,Yes,No,exports disagree; treated as No until a person confirms
+634,first_name,Bren,Brenmon,Brenmon,different form of the first name; the longer kept
+635,email,sellcalqua@barvinstudio.example.net,sellcalqa@barvinstudio.example.net,sellcalqua@barvinstudio.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+637,email,pbrendungal@calnidsupply.example.com,pbrendngal@calnidsupply.example.com,pbrendungal@calnidsupply.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+643,marketing_consent,N,subscribed,No,exports disagree; treated as No until a person confirms
+649,email,dunfenfan_telgorell@zultamsystems.example.net,dtelgorell@zultamsystems.example.net,dunfenfan_telgorell@zultamsystems.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+650,email,monvindung@brenellsystems.example.net,monvindunng@brenellsystems.example.net,monvindung@brenellsystems.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+651,email,tbrenhovqua@monkelsupply.example.com,tamyarmarbrenhovqua@monkelsupply.example.com,tbrenhovqua@monkelsupply.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+659,phone,+61306715088,+61402443476,+61306715088,"different numbers; CRM kept, list number shown as phone_other"
+664,email,kelzulyar_dunvinwex@barpompartners.example.com,kdunvinwex@barpompartners.example.com,kelzulyar_dunvinwex@barpompartners.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+666,email,roselldun_nidbrendor@lurhalpartners.example.com,rnidbrendor@lurhalpartners.example.com,roselldun_nidbrendor@lurhalpartners.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+674,marketing_consent,N,subscribed,No,exports disagree; treated as No until a person confirms
+675,first_name,Zulbar,Zulb,Zulbar,different form of the first name; the longer kept
+675,marketing_consent,N,Yes,No,exports disagree; treated as No until a person confirms
+678,email,fenkelt@fenkelworks.example.com,ftorketzul@fenkelworks.example.com,fenkelt@fenkelworks.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+681,marketing_consent,N,Yes,No,exports disagree; treated as No until a person confirms
+692,first_name,Tel,Teldor,Teldor,different form of the first name; the longer kept
+693,email,zulketmon.hovfangal@fanpesstudio.example.net,zhovfangal@fanpesstudio.example.net,zulketmon.hovfangal@fanpesstudio.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+694,marketing_consent,Y,unsubscribed,No,exports disagree; treated as No until a person confirms
+695,email,dunketwex_lurnidqua@silrosfoods.example.net,dunketwex_lurndqua@silrosfoods.example.net,dunketwex_lurnidqua@silrosfoods.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+698,email,mmonpomzul@toryarsystems.example.org,monelltel_monpomzul@toryarsystems.example.org,mmonpomzul@toryarsystems.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+700,phone,+61213245129,+61368185435,+61213245129,"different numbers; CRM kept, list number shown as phone_other"
+710,marketing_consent,Y,opted out,No,exports disagree; treated as No until a person confirms
+711,first_name,Gorcalzul,Gorc,Gorcalzul,different form of the first name; the longer kept
+713,email,hlurquaell@lurmarsystems.example.org,haldorros.lurquaell@lurmarsystems.example.org,hlurquaell@lurmarsystems.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+714,email,galmar.qualurfan@tamdunsupply.example.net,gqualurfan@tamdunsupply.example.net,galmar.qualurfan@tamdunsupply.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+717,first_name,Hovk,Hovket,Hovket,different form of the first name; the longer kept
+719,email,silbren.ssildunvin@monbrenworks.example.com,silbren.sildunvin@monbrenworks.example.com,silbren.ssildunvin@monbrenworks.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+719,marketing_consent,Y,opted out,No,exports disagree; treated as No until a person confirms
+731,marketing_consent,N,yes,No,exports disagree; treated as No until a person confirms
+734,marketing_consent,N,yes,No,exports disagree; treated as No until a person confirms
+739,first_name,Marpom,Mar,Marpom,different form of the first name; the longer kept
+747,first_name,Calkel,Cal,Calkel,different form of the first name; the longer kept
+752,marketing_consent,N,Yes,No,exports disagree; treated as No until a person confirms
+753,marketing_consent,Y,Unsubscribed,No,exports disagree; treated as No until a person confirms
+756,first_name,Fenvin,Fenv,Fenvin,different form of the first name; the longer kept
+760,email,rosrosteld@duntorfoods.example.org,rdunpesvin@duntorfoods.example.org,rosrosteld@duntorfoods.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+761,email,calhve@duncalstudio.example.org,calhove@duncalstudio.example.org,calhve@duncalstudio.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+762,email,llurzulrosv@marketpartners.example.org,lurzulrosv@marketpartners.example.org,llurzulrosv@marketpartners.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+762,first_name,Lur,Lurzulros,Lurzulros,different form of the first name; the longer kept
+766,marketing_consent,Y,unsubscribed,No,exports disagree; treated as No until a person confirms
+774,first_name,Tam,Tamyarpom,Tamyarpom,different form of the first name; the longer kept
+775,first_name,Bre,Brendun,Brendun,different form of the first name; the longer kept
+778,company,Galtel Supply,Brenmon Industries Pty Ltd,Galtel Supply,different company names; CRM kept
+779,email,vintam.kelhalyar@bartamfoods.example.com,vintaam.kelhalyar@bartamfoods.example.com,vintam.kelhalyar@bartamfoods.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+781,first_name,Hallurvin,Hal,Hallurvin,different form of the first name; the longer kept
+782,email,brosdorgal@barhovsupply.example.net,brosdogal@barhovsupply.example.net,brosdorgal@barhovsupply.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+787,email,pdungalzul@gormonsystems.example.org,pomdunhal.dungalzul@gormonsystems.example.org,pdungalzul@gormonsystems.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+794,email,rmarkelmar@calfenstudio.example.net,rosyargalmarkelmar@calfenstudio.example.net,rmarkelmar@calfenstudio.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+796,email,keldun.wexvingal@quaellsupply.example.org,kwexvingal@quaellsupply.example.org,keldun.wexvingal@quaellsupply.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+803,email,yfanbrendor@marpesfoods.example.com,yarsilwexfanbrendor@marpesfoods.example.com,yfanbrendor@marpesfoods.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+812,email,tzulteltam@tamkelsystems.example.com,telmar.zulteltam@tamkelsystems.example.com,tzulteltam@tamkelsystems.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+813,phone,+61236513661,+61474090272,+61236513661,"different numbers; CRM kept, list number shown as phone_other"
+813,first_name,Wexs,Wexsilqua,Wexsilqua,different form of the first name; the longer kept
+818,email,thalgorros@silmonstudio.example.net,telbren.halgorros@silmonstudio.example.net,thalgorros@silmonstudio.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+819,phone,+61724517563,+61430093599,+61724517563,"different numbers; CRM kept, list number shown as phone_other"
+822,email,pfanzuldun@kelsilstudio.example.net,pomdunrosf@kelsilstudio.example.net,pfanzuldun@kelsilstudio.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+822,first_name,Pom,Pomdunros,Pomdunros,different form of the first name; the longer kept
+824,phone,+61246893591,+61461495502,+61246893591,"different numbers; CRM kept, list number shown as phone_other"
+827,first_name,Zulnid,Zuln,Zulnid,different form of the first name; the longer kept
+830,marketing_consent,N,subscribed,No,exports disagree; treated as No until a person confirms
+831,email,barbarmar_marfenfen@kelbrensupply.example.org,bmarfenfen@kelbrensupply.example.org,barbarmar_marfenfen@kelbrensupply.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+831,first_name,Barb,Barbarmar,Barbarmar,different form of the first name; the longer kept
+832,company,Quawex Industries Pty Ltd,Dunpom Partners Pty Ltd,Quawex Industries Pty Ltd,different company names; CRM kept
+837,marketing_consent,Y,opted out,No,exports disagree; treated as No until a person confirms
+840,email,wzulbrrenket@nidkelworks.example.org,wzulbrenket@nidkelworks.example.org,wzulbrrenket@nidkelworks.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+841,first_name,Pes,Peskel,Peskel,different form of the first name; the longer kept
+844,marketing_consent,Y,opted out,No,exports disagree; treated as No until a person confirms
+852,marketing_consent,Y,Unsubscribed,No,exports disagree; treated as No until a person confirms
+855,marketing_consent,Y,Unsubscribed,No,exports disagree; treated as No until a person confirms
+856,marketing_consent,Y,opted out,No,exports disagree; treated as No until a person confirms
+858,marketing_consent,N,Yes,No,exports disagree; treated as No until a person confirms
+859,email,ktvind@fankelfoods.example.org,ketvind@fankelfoods.example.org,ktvind@fankelfoods.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+869,marketing_consent,N,yes,No,exports disagree; treated as No until a person confirms
+870,email,nlurpomell@nidtorpartners.example.net,nidhovl@nidtorpartners.example.net,nlurpomell@nidtorpartners.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+872,email,emonfanvin@torhalfoods.example.net,ellyar_monfanvin@torhalfoods.example.net,emonfanvin@torhalfoods.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+872,first_name,Ellyar,Elly,Ellyar,different form of the first name; the longer kept
+873,email,fhovtammon@pomdunsystems.example.net,fantelmonh@pomdunsystems.example.net,fhovtammon@pomdunsystems.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+874,email,mzultamgal@zulfenpartners.example.com,monhovsilzultamgal@zulfenpartners.example.com,mzultamgal@zulfenpartners.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+875,marketing_consent,N,subscribed,No,exports disagree; treated as No until a person confirms
+886,email,ptamhovttam@ketellworks.example.org,ptamhovtam@ketellworks.example.org,ptamhovttam@ketellworks.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+888,marketing_consent,Y,opted out,No,exports disagree; treated as No until a person confirms
+895,first_name,Halg,Halgal,Halgal,different form of the first name; the longer kept
+900,marketing_consent,Y,Unsubscribed,No,exports disagree; treated as No until a person confirms
+901,first_name,Marv,Marvinfen,Marvinfen,different form of the first name; the longer kept
+902,first_name,Doryar,Dory,Doryar,different form of the first name; the longer kept
+904,company,Wexhal Partners Ltd,Hovfen Industries Pty Ltd,Wexhal Partners Ltd,different company names; CRM kept
+905,marketing_consent,Y,Unsubscribed,No,exports disagree; treated as No until a person confirms
+911,email,ptormarwex@vindorsupply.example.net,pomhaltamt@vindorsupply.example.net,ptormarwex@vindorsupply.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+913,email,blurnidbren@dungalfoods.example.net,barhov_lurnidbren@dungalfoods.example.net,blurnidbren@dungalfoods.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+917,phone,+61293119289,+61289622810,+61293119289,"different numbers; CRM kept, list number shown as phone_other"
+924,marketing_consent,N,Yes,No,exports disagree; treated as No until a person confirms
+928,first_name,Hovpesgal,Hov,Hovpesgal,different form of the first name; the longer kept
+931,marketing_consent,Y,opted out,No,exports disagree; treated as No until a person confirms
+937,first_name,Wexh,Wexhal,Wexhal,different form of the first name; the longer kept
+940,email,hovpeslurfanbartel@kelkelworks.example.org,hfanbartel@kelkelworks.example.org,hovpeslurfanbartel@kelkelworks.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+942,first_name,Barkel,Bark,Barkel,different form of the first name; the longer kept
+949,marketing_consent,N,Yes,No,exports disagree; treated as No until a person confirms
+951,company,Galgal Foods,Monnid Industries Pty Ltd,Galgal Foods,different company names; CRM kept
+952,email,hvinwextor@silhalworks.example.net,halfanvinwextor@silhalworks.example.net,hvinwextor@silhalworks.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+954,first_name,Bar,Barzulbar,Barzulbar,different form of the first name; the longer kept
+955,first_name,Mar,Martelpom,Martelpom,different form of the first name; the longer kept
+962,email,ddbrenvinbar@pesfenstudio.example.org,dbrenvinbar@pesfenstudio.example.org,ddbrenvinbar@pesfenstudio.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+970,first_name,Marpesnid,Mar,Marpesnid,different form of the first name; the longer kept
+971,phone,+61395975315,+61495789456,+61395975315,"different numbers; CRM kept, list number shown as phone_other"
+981,email,gvintorqua@hovellstudio.example.org,galtelvinv@hovellstudio.example.org,gvintorqua@hovellstudio.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+982,company,Rostam Industries,Yarkel Supply Pty Ltd,Rostam Industries,different company names; CRM kept
+984,email,pomnid.vinbrentor@dortelsystems.example.org,pvinbrentor@dortelsystems.example.org,pomnid.vinbrentor@dortelsystems.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+986,email,fdorbarkel@tamlurworks.example.com,fanvindorbarkel@tamlurworks.example.com,fdorbarkel@tamlurworks.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+991,phone,+61447505582,+61219424711,+61447505582,"different numbers; CRM kept, list number shown as phone_other"
+993,marketing_consent,Y,opted out,No,exports disagree; treated as No until a person confirms
+995,marketing_consent,Y,unsubscribed,No,exports disagree; treated as No until a person confirms
+998,email,barzulk@dorlurworks.example.org,barzul@dorlurworks.example.org,barzulk@dorlurworks.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+999,marketing_consent,Y,unsubscribed,No,exports disagree; treated as No until a person confirms
+1001,email,hovmon.monbrnmar@lurquapartners.example.com,hovmon.monbrenmar@lurquapartners.example.com,hovmon.monbrnmar@lurquapartners.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1003,marketing_consent,Y,unsubscribed,No,exports disagree; treated as No until a person confirms
+1005,email,wexdunhal_hovpesdor@telhovstudio.example.net,whovpesdor@telhovstudio.example.net,wexdunhal_hovpesdor@telhovstudio.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1005,marketing_consent,Y,opted out,No,exports disagree; treated as No until a person confirms
+1009,email,fgorkelsil@yarvinfoods.example.net,fanketmon.gorkelsil@yarvinfoods.example.net,fgorkelsil@yarvinfoods.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1012,email,pommon_ellpestel@dunvinpartners.example.com,pommon_ellpeste@dunvinpartners.example.com,pommon_ellpestel@dunvinpartners.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1013,first_name,Baryar,Bar,Baryar,different form of the first name; the longer kept
+1017,first_name,Hovw,Hovwexmar,Hovwexmar,different form of the first name; the longer kept
+1021,first_name,Tel,Telfen,Telfen,different form of the first name; the longer kept
+1021,marketing_consent,Y,unsubscribed,No,exports disagree; treated as No until a person confirms
+1029,company,Yarmon Industries Pty Ltd,Monqua Studio Ltd,Yarmon Industries Pty Ltd,different company names; CRM kept
+1029,first_name,Pes,Pesgor,Pesgor,different form of the first name; the longer kept
+1031,marketing_consent,N,subscribed,No,exports disagree; treated as No until a person confirms
+1033,email,lurquaquab@dunkelsystems.example.org,luruaquab@dunkelsystems.example.org,lurquaquab@dunkelsystems.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1036,email,barhalvin..torbrenpom@halwexsystems.example.org,barhalvin.torbrenpom@halwexsystems.example.org,barhalvin..torbrenpom@halwexsystems.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1036,phone,+61293834280,+61302616540,+61293834280,"different numbers; CRM kept, list number shown as phone_other"
+1037,email,yarmon_hovtelpes@gallursystems.example.org,yhovtelpes@gallursystems.example.org,yarmon_hovtelpes@gallursystems.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1044,marketing_consent,Y,opted out,No,exports disagree; treated as No until a person confirms
+1045,email,torlurvinduntamgor@pesyarsystems.example.com,tduntamgor@pesyarsystems.example.com,torlurvinduntamgor@pesyarsystems.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1046,email,vteltelkel@hovketstudio.example.com,vinhov.teltelkel@hovketstudio.example.com,vteltelkel@hovketstudio.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1047,email,cctamtelhal@nidsilpartners.example.org,ctamtelhal@nidsilpartners.example.org,cctamtelhal@nidsilpartners.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1047,marketing_consent,N,yes,No,exports disagree; treated as No until a person confirms
+1048,email,tbarsilnid@lurgalsupply.example.net,teltelbarb@lurgalsupply.example.net,tbarsilnid@lurgalsupply.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1050,marketing_consent,N,yes,No,exports disagree; treated as No until a person confirms
+1052,first_name,Zulyar,Zul,Zulyar,different form of the first name; the longer kept
+1055,marketing_consent,Y,unsubscribed,No,exports disagree; treated as No until a person confirms
+1058,email,wcalhovzul@lurgorsupply.example.com,wexfanc@lurgorsupply.example.com,wcalhovzul@lurgorsupply.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1059,email,erosbarell@monmonsystems.example.com,ellnid_rosbarell@monmonsystems.example.com,erosbarell@monmonsystems.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1059,phone,+61218653844,+61751715439,+61218653844,"different numbers; CRM kept, list number shown as phone_other"
+1060,first_name,Elld,Elldun,Elldun,different form of the first name; the longer kept
+1075,phone,+61734010279,+61758335721,+61734010279,"different numbers; CRM kept, list number shown as phone_other"
+1077,email,rdoryarfan@lurnidfoods.example.org,rrdoryarfan@lurnidfoods.example.org,rdoryarfan@lurnidfoods.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1078,company,Ketpes Industries Pty Ltd,Monfan Foods Group,Ketpes Industries Pty Ltd,different company names; CRM kept
+1078,first_name,Zulgorgor,Zulg,Zulgorgor,different form of the first name; the longer kept
+1088,email,martam.pestordor@halvinfoods.example.org,mpestordor@halvinfoods.example.org,martam.pestordor@halvinfoods.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1091,email,rosfangalc@monyarpartners.example.com,rcaltoryar@monyarpartners.example.com,rosfangalc@monyarpartners.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1093,phone,+61454506261,+61278173943,+61454506261,"different numbers; CRM kept, list number shown as phone_other"
+1099,email,barketrosh@yarfanworks.example.org,bhaltelros@yarfanworks.example.org,barketrosh@yarfanworks.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1105,marketing_consent,Y,opted out,No,exports disagree; treated as No until a person confirms
+1108,email,yarhovpesy@pesdorsystems.example.net,yrhovpesy@pesdorsystems.example.net,yarhovpesy@pesdorsystems.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1110,email,wexnidtel_torcalgor@torhalpartners.example.com,wtorcalgor@torhalpartners.example.com,wexnidtel_torcalgor@torhalpartners.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1111,email,hovwexq@silzulstudio.example.com,hquahalgor@silzulstudio.example.com,hovwexq@silzulstudio.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1112,email,nidqua_zulyarwex@barpessystems.example.org,nzulyarwex@barpessystems.example.org,nidqua_zulyarwex@barpessystems.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1115,marketing_consent,Y,Unsubscribed,No,exports disagree; treated as No until a person confirms
+1124,email,brenfengal_yarcalzul@torellworks.example.org,brenfengal_yrcalzul@torellworks.example.org,brenfengal_yarcalzul@torellworks.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1125,marketing_consent,Y,Unsubscribed,No,exports disagree; treated as No until a person confirms
+1139,marketing_consent,Y,Unsubscribed,No,exports disagree; treated as No until a person confirms
+1140,first_name,Vinp,Vinpes,Vinpes,different form of the first name; the longer kept
+1141,company,Ketmon Foods,Caldun Industries Pty Ltd,Ketmon Foods,different company names; CRM kept
+1142,company,Hovtor Industries Pty Ltd,Baryar Systems Pty Ltd,Hovtor Industries Pty Ltd,different company names; CRM kept
+1143,company,Margor Supply Pty Ltd,Duncal Industries Pty Ltd,Margor Supply Pty Ltd,different company names; CRM kept
+1144,email,quacalsildunmon@silmonworks.example.net,qsildunmon@silmonworks.example.net,quacalsildunmon@silmonworks.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1155,marketing_consent,Y,Unsubscribed,No,exports disagree; treated as No until a person confirms
+1162,first_name,Brenmontel,Bre,Brenmontel,different form of the first name; the longer kept
+1164,email,plurcalell@lurtampartners.example.org,pesellvinl@lurtampartners.example.org,plurcalell@lurtampartners.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1168,marketing_consent,Y,unsubscribed,No,exports disagree; treated as No until a person confirms
+1169,marketing_consent,Y,opted out,No,exports disagree; treated as No until a person confirms
+1170,phone,+61319116230,+61717600801,+61319116230,"different numbers; CRM kept, list number shown as phone_other"
+1172,email,wfengorqua@monnidfoods.example.com,wfegorqua@monnidfoods.example.com,wfengorqua@monnidfoods.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1174,email,ykelkelsil@elltamsystems.example.com,yarroskelkelsil@elltamsystems.example.com,ykelkelsil@elltamsystems.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1184,marketing_consent,Y,opted out,No,exports disagree; treated as No until a person confirms
+1191,email,peshovfenellsilhal@qualurworks.example.org,pellsilhal@qualurworks.example.org,peshovfenellsilhal@qualurworks.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1193,email,bsilpomyar@dunbrenworks.example.com,barqua.silpomyar@dunbrenworks.example.com,bsilpomyar@dunbrenworks.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1200,email,tamtel_pesvinqua@gorbarsystems.example.net,tpesvinqua@gorbarsystems.example.net,tamtel_pesvinqua@gorbarsystems.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1209,email,doryarbren_mongalnid@dunpessupply.example.com,dmongalnid@dunpessupply.example.com,doryarbren_mongalnid@dunpessupply.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1215,email,nbarmongal@telwexpartners.example.org,nbaarmongal@telwexpartners.example.org,nbarmongal@telwexpartners.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1216,email,pomhalpomm@monhovsystems.example.org,pmonhalbar@monhovsystems.example.org,pomhalpomm@monhovsystems.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1222,company,Mondor Works Pty Ltd,Halwex Industries Pty Ltd,Mondor Works Pty Ltd,different company names; CRM kept
+1229,first_name,Qua,Quapomdor,Quapomdor,different form of the first name; the longer kept
+1236,marketing_consent,N,yes,No,exports disagree; treated as No until a person confirms
+1238,first_name,Torf,Torfenbren,Torfenbren,different form of the first name; the longer kept
+1240,email,stelmonket@telsilsupply.example.org,siltam_telmonket@telsilsupply.example.org,stelmonket@telsilsupply.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1242,email,ekelwexbren@nidbrensystems.example.org,ellketpomkelwexbren@nidbrensystems.example.org,ekelwexbren@nidbrensystems.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1245,email,rsildorgal@wexdorworks.example.org,rosrosmon.sildorgal@wexdorworks.example.org,rsildorgal@wexdorworks.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1253,marketing_consent,Y,unsubscribed,No,exports disagree; treated as No until a person confirms
+1255,email,dunsilwev@brenketworks.example.net,dunsilwexv@brenketworks.example.net,dunsilwev@brenketworks.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1255,marketing_consent,Y,unsubscribed,No,exports disagree; treated as No until a person confirms
+1256,email,dpeslurtam@barzulworks.example.com,dpeslurrtam@barzulworks.example.com,dpeslurtam@barzulworks.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1258,email,wexpomkel.silquaros@telpomworks.example.com,wsilquaros@telpomworks.example.com,wexpomkel.silquaros@telpomworks.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1260,first_name,Gor,Gorzul,Gorzul,different form of the first name; the longer kept
+1262,email,caltel_yafencal@calellpartners.example.org,caltel_yarfencal@calellpartners.example.org,caltel_yafencal@calellpartners.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1262,marketing_consent,Y,opted out,No,exports disagree; treated as No until a person confirms
+1267,marketing_consent,Y,unsubscribed,No,exports disagree; treated as No until a person confirms
+1271,marketing_consent,N,subscribed,No,exports disagree; treated as No until a person confirms
+1272,company,Quaket Foods Ltd,Galdun Industries Pty Ltd,Quaket Foods Ltd,different company names; CRM kept
+1272,marketing_consent,N,yes,No,exports disagree; treated as No until a person confirms
+1278,email,barvin_wexpesqua@roswexfoods.example.net,barvn_wexpesqua@roswexfoods.example.net,barvin_wexpesqua@roswexfoods.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1280,first_name,Nidmon,Nid,Nidmon,different form of the first name; the longer kept
+1285,email,vinwe.pesketvin@torlurpartners.example.org,vinwex.pesketvin@torlurpartners.example.org,vinwe.pesketvin@torlurpartners.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1285,marketing_consent,N,Yes,No,exports disagree; treated as No until a person confirms
+1296,first_name,Pes,Pestel,Pestel,different form of the first name; the longer kept
+1298,email,calros.monpeskel@vinrospartners.example.com,cmonpeskel@vinrospartners.example.com,calros.monpeskel@vinrospartners.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1299,first_name,Toryarfen,Tory,Toryarfen,different form of the first name; the longer kept
+1306,marketing_consent,Y,opted out,No,exports disagree; treated as No until a person confirms
+1311,email,pwextelvin@dunwexpartners.example.net,pomfan_wextelvin@dunwexpartners.example.net,pwextelvin@dunwexpartners.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1319,email,gorwexbar_bargalhal@galquapartners.example.com,gbargalhal@galquapartners.example.com,gorwexbar_bargalhal@galquapartners.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1331,first_name,Zulyar,Zuly,Zulyar,different form of the first name; the longer kept
+1333,marketing_consent,N,Yes,No,exports disagree; treated as No until a person confirms
+1335,phone,+61339843372,+61709157783,+61339843372,"different numbers; CRM kept, list number shown as phone_other"
+1338,phone,+61347379056,+61793343004,+61347379056,"different numbers; CRM kept, list number shown as phone_other"
+1340,email,hovfen.ellzulnid@dorwexsupply.example.org,hellzulnid@dorwexsupply.example.org,hovfen.ellzulnid@dorwexsupply.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1340,company,Dorwex Supply Group,Zulpom Industries Pty Ltd,Dorwex Supply Group,different company names; CRM kept
+1340,first_name,Hovfen,Hov,Hovfen,different form of the first name; the longer kept
+1340,marketing_consent,Y,unsubscribed,No,exports disagree; treated as No until a person confirms
+1342,email,lurqua_wexpesdun@ellcalstudio.example.net,lwexpesdun@ellcalstudio.example.net,lurqua_wexpesdun@ellcalstudio.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1343,first_name,Pes,Pestor,Pestor,different form of the first name; the longer kept
+1347,email,teldunketcalzul@quabarstudio.example.org,tketcalzul@quabarstudio.example.org,teldunketcalzul@quabarstudio.example.org,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1348,marketing_consent,Y,opted out,No,exports disagree; treated as No until a person confirms
+1354,email,zrossilhal@dunlursupply.example.net,zulgalr@dunlursupply.example.net,zrossilhal@dunlursupply.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1354,first_name,Zul,Zulgal,Zulgal,different form of the first name; the longer kept
+1357,marketing_consent,N,yes,No,exports disagree; treated as No until a person confirms
+1366,email,torddor.calvinbren@quavinworks.example.com,tordor.calvinbren@quavinworks.example.com,torddor.calvinbren@quavinworks.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1367,marketing_consent,Y,opted out,No,exports disagree; treated as No until a person confirms
+1368,email,yartelgal_fancalyar@tambarpartners.example.net,yfancalyar@tambarpartners.example.net,yartelgal_fancalyar@tambarpartners.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1369,first_name,Kelnid,Keln,Kelnid,different form of the first name; the longer kept
+1369,marketing_consent,N,subscribed,No,exports disagree; treated as No until a person confirms
+1370,first_name,Torc,Torcal,Torcal,different form of the first name; the longer kept
+1371,first_name,Pomqua,Pom,Pomqua,different form of the first name; the longer kept
+1382,marketing_consent,N,subscribed,No,exports disagree; treated as No until a person confirms
+1385,phone,+61470372998,+61299643408,+61470372998,"different numbers; CRM kept, list number shown as phone_other"
+1390,email,tvinhovmon@galdorworks.example.net,tamsil.vinhovmon@galdorworks.example.net,tvinhovmon@galdorworks.example.net,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1393,email,hzuldungor@calquasupply.example.com,hovquapom.zuldungor@calquasupply.example.com,hzuldungor@calquasupply.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1395,email,yarfen.margalzul@peshovfoods.example.com,yarffen.margalzul@peshovfoods.example.com,yarfen.margalzul@peshovfoods.example.com,"the two exports hold different addresses; CRM kept, list address shown as email_other"
+1395,first_name,Yar,Yarfen,Yarfen,different form of the first name; the longer kept

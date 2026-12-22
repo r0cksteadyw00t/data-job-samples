@@ -1,0 +1,22 @@
+Rospesket Supply Group
+Trade price list - 1 July 2026
+
+SKU;Item;UOM;Price (GBP)
+GSK-4255;Angled spring M10;pk/10;267.34
+GSK-1018;Nylon bearing Type QUAPES;pk/25;417.69
+GSK-4619;Slotted gasket Type QUAKEL;bx/50;286.57
+GSK-2362;Brass bracket 3/4in;bx/100;402.95
+GSK-6473;Steel valve Type TAMQUA;roll;279.57
+GSK-1180;Sealed hinge 3/4in;ctn/12;38.80
+GSK-3618;Compact washer 40mm;ea;352.70
+GSK-7702;Nylon hinge 3/4in;bx/50;163.95
+GSK-1412;Heavy duty bracket 40mm;pk/25;58.52
+GSK-5063;Nylon bracket 40mm;ctn/12;256.31
+GSK-1167;Compact bolt Type LURROS;kg;416.06
+GSK-2579;Zinc rail M10;roll;381.44
+GSK-8102;Heavy duty clamp 25mm;bx/100;82.09
+GSK-4499;Steel rail M10;m;451.09
+GSK-2297;Slotted bearing 40mm;bx/50;254.32
+GSK-6248;Steel fitting M8;ea;442.48
+
+End of list

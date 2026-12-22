@@ -1,0 +1,29 @@
+MERGE REPORT: two exports of the same people
+
+Files received: crm.csv (2,000 rows) and list.csv (2,000 rows).
+
+WHAT WAS CHANGED
+- One table of 2,602 people. 1,398 people were found in both files and joined; 602 are only in the first file and 602 only in the second.
+- A person is joined only when a strong identifier agrees (the same email, or the same phone and surname, or the same name and company) and the names fit. Each joined row says which rule joined it.
+- Where the two files hold different values, the first file's value is kept and the other file's value sits beside it (email_other, phone_other).
+- Marketing consent is never guessed. If either file says no, unsubscribed or opted out, the merged answer is No: 646 people are No and 0 are Unknown.
+
+WHAT NEEDS A PERSON
+- 409 disagreements between the two files are on the Conflicts sheet. By kind:
+  165: email
+  119: marketing_consent
+  74: first_name
+  28: phone
+  23: company
+- 46 pairs look possible but were not joined and are on the Possible matches sheet; both rows are kept.
+- 460 of 2,602 people carry a review note.
+
+HOW TO CHECK TEN ROWS YOURSELF
+1. Open the merged file and pick any ten rows.
+2. The columns crm_id and list_row give the row of each person in the two original files.
+3. Compare each cell with the original. The change should be a tidier form of the same value: nothing new added, nothing dropped.
+4. For a joined person, read the match_rule column and the matching lines of the Conflicts sheet.
+If any of the ten is wrong, tell me which row and what it should read.
+
+FILE CHECK
+The spreadsheet file was tested against the file format rules by script: passed, 0 errors and 0 warnings.

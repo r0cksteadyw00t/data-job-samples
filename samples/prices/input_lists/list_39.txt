@@ -1,0 +1,50 @@
+Rosnid Trade Co
+Valid from 1 July 2026
+Prices quoted in AUD
+
+Item HNG-3170  Narrow washer M6
+    Unit: carton 12    Your price: $470.02
+Item HNG-6659  Flat gasket M8
+    Unit: box 50    Your price: $88.87
+Item HNG-8213  Twin latch M10
+    Unit: kg    Your price: 475.56
+Item HNG-8335  Compact bolt M10
+    Unit: roll    Your price: $175.32
+Item HNG-3922  Narrow bolt Type VINLUR
+    Unit: pack 10    Your price: AUD 331.85
+Item HNG-9753  Heavy duty spring Type POMPOM
+    Unit: roll    Your price: 389.13
+Item HNG-8951  Flanged coupling M6
+    Unit: kg    Your price: $70.03
+Item HNG-5486  Steel latch 3/4in
+    Unit: carton 12    Your price: AUD 138.35
+Item HNG-5401  Flat coupling M6
+    Unit: each    Your price: 192.22
+Item HNG-6349  Steel washer Type POMBAR
+    Unit: pack 25    Your price: $363.94
+Item HNG-6021  Steel rail 25mm
+    Unit: metre    Your price: 345.10
+Item HNG-9072  Slotted latch 3/4in
+    Unit: metre    Your price: AUD 479.98
+Item HNG-3639  Twin washer 25mm
+    Unit: roll    Your price: AUD 91.63
+Item HNG-2759  Heavy duty hinge Type WEXKEL
+    Unit: box 100    Your price: 352.36
+Item HNG-4246  Flanged rail 25mm
+    Unit: roll    Your price: POA
+Item HNG-5536  Flat hinge M6
+    Unit: pack 10    Your price: 91.93
+Item HNG-4430  Twin washer Type GALVIN
+    Unit: carton 12    Your price: AUD 159.92
+Item HNG-8349  Slotted coupling 40mm
+    Unit: metre    Your price: AUD 478.61
+Item HNG-9359  Flanged clamp M10
+    Unit: metre    Your price: AUD 106.98
+Item HNG-5735  Nylon washer 25mm
+    Unit: carton 12    Your price: 101.84
+Item HNG-2640  Flanged bracket M10
+    Unit: box 100    Your price: AUD 278.16
+Item HNG-7123  Narrow gasket M8
+    Unit: box 100    Your price: POA
+Item HNG-6605  Sealed clamp 3/4in
+    Unit: kg    Your price: AUD 337.32

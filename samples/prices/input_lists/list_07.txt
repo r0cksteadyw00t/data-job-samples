@@ -1,0 +1,54 @@
+Galqua Supply Pty Ltd
+Valid from July 2026
+Prices quoted in AUD
+
+Code VLV-6281  Zinc washer 2in
+    Unit: Carton of 12    Price: 320.64
+Code VLV-5100  Brass bushing M8
+    Unit: Carton of 12    Price: $255.37
+Code VLV-5894  Flat rail 2in
+    Unit: Carton of 12    Price: AUD 458.58
+Code VLV-6665  Narrow gasket M6
+    Unit: Pack of 25    Price: $478.61
+Code VLV-4477  Round knob Type MONYAR
+    Unit: Box of 100    Price: $414.97
+Code VLV-7014  Narrow washer M10
+    Unit: metre    Price: 334.50
+Code VLV-7600  Steel bushing M6
+    Unit: roll    Price: AUD 290.79
+Code VLV-4400  Heavy duty valve 25mm
+    Unit: roll    Price: $225.65
+Code VLV-7980  Zinc spring 3/4in
+    Unit: roll    Price: 198.14
+Code VLV-8780  Sealed bearing M6
+    Unit: roll    Price: AUD 61.69
+Code VLV-9086  Flat coupling 3/4in
+    Unit: Box of 50    Price: $103.52
+Code VLV-8397  Brass valve 2in
+    Unit: roll    Price: $442.99
+Code VLV-5401  Zinc knob M10
+    Unit: Carton of 12    Price: 35.13
+Code VLV-4224  Brass spring M8
+    Unit: kg    Price: AUD 236.73
+Code VLV-6799  Heavy duty valve 40mm
+    Unit: metre    Price: 476.09
+Code VLV-5846  Heavy duty fitting Type DORTEL
+    Unit: metre    Price: AUD 351.34
+Code VLV-3344  Zinc washer 40mm
+    Unit: each    Price: $182.46
+Code VLV-8714  Compact bushing 40mm
+    Unit: roll    Price: 333.79
+Code VLV-2227  Zinc rail M10
+    Unit: metre    Price: 307.54
+Code VLV-9251  Heavy duty rail 40mm
+    Unit: kg    Price: AUD 277.42
+Code VLV-4502  Round hinge M6
+    Unit: each    Price: POA
+Code VLV-8042  Heavy duty knob M10
+    Unit: metre    Price: AUD 32.35
+Code VLV-6265  Heavy duty hinge M8
+    Unit: each    Price: 168.29
+Code VLV-2618  Flat rail M10
+    Unit: metre    Price: 257.91
+Code VLV-3882  Brass bolt M8
+    Unit: each    Price: AUD 46.52

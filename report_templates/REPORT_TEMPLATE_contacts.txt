@@ -1,0 +1,28 @@
+CLEAN-UP REPORT: contact list
+
+File received: {{file_name}} ({{rows_in}} rows read, below the header line).
+How it was read: columns separated by {{separator}}; the header was found on line {{header_line}}.
+Columns not used (not contact fields): {{unused_columns}}.
+
+WHAT WAS CHANGED
+- Rows delivered: {{rows_out}}. {{rows_merged}} rows were repeats of another row and were merged into it, in {{merge_groups}} groups. Every group is on the Change log sheet with the reason.
+- {{values_moved}} values sat in the wrong column and were moved back. Each move is on the Change log sheet.
+- {{junk_rows}} rows were not contacts (repeated header lines, total lines) and were left out. Each is on the Change log sheet.
+- Every name, email, phone number, date and amount was written in one fixed form: names as first and last name; emails in lower case; phone numbers with the country code; dates as YYYY-MM-DD; amounts as a number plus a currency code.
+
+WHAT NEEDS A PERSON
+- {{rows_review}} of {{rows_out}} delivered rows ({{review_percent}}) carry a review note and are listed on the Needs a human sheet. Reasons:
+  {{count}}: {{reason}} ({{code}})
+- {{pairs_refused}} pairs of rows look alike but were not merged; both rows are kept.
+- Dates in {{country}}: {{day_first}} rows prove day-first and {{month_first}} prove month-first, so the file mixes the two. {{dates_blank}} ambiguous dates were left blank for you to settle.
+Nothing marked for a person was guessed: the cell is blank or the rows are kept apart.
+
+HOW TO CHECK TEN ROWS YOURSELF
+1. Open the cleaned file and pick any ten rows.
+2. The column source_rows gives the row numbers in your original file, counting the first row under the header as 1.
+3. Compare each cell with the original. The change should be a tidier form of the same value: nothing new added, nothing dropped.
+4. For a row with two or more numbers in source_rows, read the matching line of the Change log: it says why they were joined. Check that they are one person.
+If any of the ten is wrong, tell me which row and what it should read.
+
+FILE CHECK
+The spreadsheet file was tested against the file format rules by script: {{xlsx_check_result}}.

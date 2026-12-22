@@ -1,0 +1,22 @@
+Vinpeslur Trade Co
+Trade price list - 2026-07-01
+
+Code;Item;UOM;Price ex GST
+SPR-8402;Sealed washer 25mm;Box of 50;391.12
+SPR-6371;Zinc bracket M8;Box of 100;242.25
+SPR-5422;Round fitting 2in;Box of 50;265.22
+SPR-2083;Compact gasket 40mm;kg;201.23
+SPR-6617;Steel gasket 25mm;Box of 50;POA
+SPR-8926;Compact knob Type MONLUR;Box of 100;135.28
+SPR-4977;Sealed gasket 3/4in;Pack of 10;106.60
+SPR-1972;Slotted bushing 25mm;each;228.83
+SPR-9625;Nylon bushing Type LURQUA;Box of 100;41.81
+SPR-8361;Flanged spring 3/4in;Box of 50;447.45
+SPR-1508;Flanged bolt M6;kg;470.95
+SPR-9513;Narrow latch M6;metre;153.88
+SPR-3394;Twin valve M6;each;85.83
+SPR-7825;Nylon bushing M10;Pack of 25;103.52
+SPR-9733;Compact gasket Type GALWEX;roll;374.61
+SPR-4599;Flanged bolt 25mm;metre;140.72
+
+End of list

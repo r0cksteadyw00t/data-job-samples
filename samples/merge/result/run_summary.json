@@ -1,0 +1,13 @@
+{
+ "crm_rows": 2000,
+ "list_rows": 2000,
+ "people_out": 2602,
+ "joined": 1398,
+ "crm_only": 602,
+ "list_only": 602,
+ "conflicts": 409,
+ "possible_matches": 46,
+ "rows_for_review": 460,
+ "consent_no": 646,
+ "consent_unknown": 0
+}

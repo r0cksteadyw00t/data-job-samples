@@ -1,0 +1,27 @@
+BARVIN TRADE CO
+PRICE LIST effective 01/07/2026
+All prices in AUD, excluding GST
+
+Code        Description                 Unit          Price
+GSK-4337    Brass bolt 40mm             ctn/12        246.54
+GSK-8011    Compact valve M6            pk/25         383.99
+GSK-9337    Steel bolt 40mm             kg            64.57
+GSK-7446    Twin rail 40mm              ea            409.52
+GSK-9199    Steel knob M6               pk/25         46.06
+GSK-9360    Round rail 40mm             ctn/12        42.26
+GSK-5807    Twin latch M6               bx/50         454.59
+GSK-8096    Heavy duty bearing 2in      pk/10         9.82
+GSK-6988    Nylon bushing 25mm          pk/10         203.43
+GSK-5786    Sealed clamp M10            bx/100        228.26
+GSK-8539    Brass latch 2in             roll          427.57
+GSK-5131    Flat valve M10              kg            312.37
+
+-------------------- Page 2 of 2 --------------------
+
+Code        Description                 Unit          Price
+GSK-5332    Nylon clamp Type KELHOV     ctn/12        308.40
+GSK-1902    Round spring 2in            roll          441.58
+GSK-9202    Flat hinge 3/4in            roll          175.36
+GSK-7049    Nylon knob 3/4in            bx/50         112.51
+
+Prices subject to change without notice.
