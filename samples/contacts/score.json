@@ -1,0 +1,162 @@
+{
+ "source_rows": 1497,
+ "rows_accounted_once": true,
+ "output_rows": 1225,
+ "true_contacts": 1210,
+ "true_duplicate_pairs": 315,
+ "pairs_found": 296,
+ "pairs_missed": 19,
+ "pairs_missed_but_on_human_list": 14,
+ "pairs_missed_silently": 5,
+ "duplicate_rows_to_remove": 287,
+ "duplicate_rows_removed": 272,
+ "fields": {
+  "first_name": {
+   "right": 1207,
+   "blank": 11,
+   "wrong": 7
+  },
+  "last_name": {
+   "right": 1214,
+   "blank": 11,
+   "wrong": 0
+  },
+  "company": {
+   "right": 1197,
+   "blank": 28,
+   "wrong": 0
+  },
+  "email": {
+   "right": 1166,
+   "blank": 54,
+   "wrong": 5
+  },
+  "phone": {
+   "right": 1179,
+   "blank": 46,
+   "wrong": 0
+  },
+  "country": {
+   "right": 1225,
+   "blank": 0,
+   "wrong": 0
+  },
+  "city": {
+   "right": 1177,
+   "blank": 48,
+   "wrong": 0
+  },
+  "joined": {
+   "right": 1188,
+   "blank": 37,
+   "wrong": 0
+  },
+  "order_value": {
+   "right": 1168,
+   "blank": 57,
+   "wrong": 0
+  },
+  "currency": {
+   "right": 1168,
+   "blank": 57,
+   "wrong": 0
+  }
+ },
+ "fields_total": 12250,
+ "fields_right": 11889,
+ "fields_blank": 349,
+ "fields_wrong": 12,
+ "wrong_fields_silent": 0,
+ "wrong_fields_in_flagged_rows": 12,
+ "rows_wrongly_merged": 0,
+ "pairs_of_different_people_joined": 0,
+ "wrong_merge_examples": [],
+ "rows_refused": 166,
+ "refused_pairs": 48,
+ "wrong_detail": [
+  [
+   "C0156",
+   "email",
+   "bfenfir2@belransystems.example.org",
+   "bfenfir@belransystems.example.org",
+   true
+  ],
+  [
+   "C0441",
+   "first_name",
+   "Wétxon",
+   "Wéxton",
+   true
+  ],
+  [
+   "C0498",
+   "email",
+   "braden_torwen2@callorkin.example.net",
+   "braden_torwen@callorkin.example.net",
+   true
+  ],
+  [
+   "C0604",
+   "email",
+   "temtas.temtis2@selmonshalabs.example.net",
+   "temtas.temtis@selmonshalabs.example.net",
+   true
+  ],
+  [
+   "C0628",
+   "first_name",
+   "Rolsor",
+   "Roslor",
+   true
+  ],
+  [
+   "C0851",
+   "first_name",
+   "Quiovr",
+   "Quivor",
+   true
+  ],
+  [
+   "C0851",
+   "email",
+   "quivor_temley2@junleypartners.example.org",
+   "quivor_temley@junleypartners.example.org",
+   true
+  ],
+  [
+   "C0973",
+   "first_name",
+   "Mromon",
+   "Mormon",
+   true
+  ],
+  [
+   "C1025",
+   "first_name",
+   "Quriol",
+   "Quirol",
+   true
+  ],
+  [
+   "C1135",
+   "email",
+   "bellin.ashlor2@junranworks.example.net",
+   "bellin.ashlor@junranworks.example.net",
+   true
+  ],
+  [
+   "C1168",
+   "first_name",
+   "Lavner",
+   "Lanver",
+   true
+  ],
+  [
+   "C1217",
+   "first_name",
+   "Kroroa",
+   "Korroa",
+   true
+  ]
+ ]
+}

@@ -1,0 +1,11 @@
+﻿item_id,posted_utc,company,yc_batch,role_titles,role_count,location_raw,cities,countries,region_scope,remote,employment_type,salary_min,salary_max,salary_currency,salary_period,salary_currency_assumed,technologies,contact_type,header_format,source_url
+1,2026-12-01T17:01:40Z,Brelmor Systems,,Senior Backend Engineer; Data Engineer,2,"Denver, CO ; ONSITE",Denver,United States,,no,full_time,150000,190000,USD,year,yes,Kubernetes; PostgreSQL; Python,apply_link,pipe,invented-post-1
+2,2026-12-01T18:01:40Z,Quindal Freight (W22),,Product Designer,1,REMOTE (Europe),,,Europe,yes,contract,114400,145600,EUR,hour,no,,none,pipe,invented-post-2
+3,2026-12-01T19:01:40Z,Tovrak Health,,Staff Machine Learning Engineer,1,"London, UK ; Hybrid, 3 days in the office",London,United Kingdom,,hybrid,,120000,150000,GBP,year,no,AWS; Python; PyTorch,apply_link,pipe,invented-post-3
+4,2026-12-01T20:01:40Z,Hallowmere Games,,Gameplay Programmer,1,"Toronto, Canada ; Remote OK",Toronto,Canada,,yes,full_time,,,,,,C++; Unreal,email,pipe,invented-post-4
+5,2026-12-01T21:01:40Z,Pennick Works,,Frontend Engineer,1,Remote (US only),,United States,,yes,full_time,,,,,,GraphQL; React; TypeScript,apply_link,pipe,invented-post-5
+6,2026-12-01T22:01:40Z,Sorvane Analytics,,Data Analyst (Intern),1,"Sydney, Australia ; ONSITE",Sydney,Australia,,no,internship,,,,,,Python; SQL,email,pipe,invented-post-6
+7,2026-12-01T23:01:40Z,Lumeric Robotics,,Robotics Engineer; Embedded Software Engineer; Mechanical Engineer,3,"Austin, TX ; ONSITE",Austin,United States,,no,,,,,,,C++; Rust,apply_link,pipe,invented-post-7
+8,2026-12-02T00:01:40Z,Drossel Cloud,,Site Reliability Engineer,1,"Berlin, Germany ; Hybrid",Berlin,Germany,,hybrid,full_time,85000,105000,EUR,year,no,Docker; Kubernetes; Terraform,apply_link,pipe,invented-post-8
+9,2026-12-02T01:01:40Z,Kestrow Labs,,Full Stack Engineer,1,Remote (Worldwide),,,worldwide,yes,part_time,83200,124800,USD,hour,no,MongoDB; Node.js; Vue,email,pipe,invented-post-9
+10,2026-12-02T02:01:40Z,Vantalo Press,,Operations Manager,1,"New York, NY ; ONSITE",New York,United States,,no,full_time,,,,,,,apply_link,pipe,invented-post-10

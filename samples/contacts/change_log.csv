@@ -1,0 +1,308 @@
+﻿contact_id,source_rows_merged,why_merged,kept,blank_fields_filled_from_other_rows,conflicts_between_rows
+C0001,1;1337,"same email, compatible name",kept Quikin Jungan / quikin.jungan@belton.example.net,"city, joined",none
+C0006,6;502,"same email, compatible name",kept Vinfir O'Dorgan / vinfir.odorgan@kennexlabs.example.com,phone,none
+C0010,10;290,"same email, compatible name",kept Törton Torrøl / torton.torrol@sarfirfoods.example.com,none,none
+C0012,12;815,"same email, compatible name",kept Dorlin Quisha-Sardal / dorlin.quishasardal@velverbortrading.example.com,none,none
+C0013,13;973,"same email, compatible name",kept Brarol Morton / brarol.morton@korbortrading.example.net,none,none
+C0017,17;735,"same phone, same surname, compatible first name",kept Braran Quiden / bquiden@kenlorpartners.example.com,none,none
+C0018,18;844,"same email, compatible name",kept Talkin Berweñ / talkin.berwen@junpelnexsystems.example.com,"company, value, currency",none
+C0023,23;105,"same email, compatible name",kept Bramon Marsim / bramon.marsim@velrannexlabs.example.net,company,none
+C0026,26;853,"same email, compatible name",kept Calver Selgan / calver.selgan@denleytaspartners.example.org,"first, last",none
+C0027,27;213,"same email, compatible name",kept Quitis Morlor / quitis_morlor@marlorfoods.example.org,phone,none
+C0029,29;740,"same email, compatible name",kept Velgån Sarley / vsarley@berdisprint.example.net,city,first: Velgån / Vlegån (kept Velgån)
+C0033,33;269,"same email, compatible name",kept Calran Calton / ccalton@nolnexstudio.example.org,phone,first: Calran / Carlan (kept Calran)
+C0033,269,column fix: name and company columns were swapped; put back,,,
+C0036,36;303;1118,"same email, compatible name",kept Temliñ Garton / temlin_garton@fentonpartners.example.com,none,none
+C0037,37;360,"same email, compatible name",kept Garton Ashrol / garton.ashrol@wexsimprint.example.org,none,none
+C0038,38;840,"same email, compatible name",kept Ashmon Temlor / atemlor@rosrolprint.example.org,phone,none
+C0039,39;509,"same email, compatible name",kept Bertis Bramer / bertisbramer@juntassupply.example.com,joined,none
+C0042,42;216,"same email, compatible name",kept Garwen Pirsha / garwen_pirsha@vellinlinsystems.example.net,none,none
+C0043,43;1423,"same email, compatible name",kept Rosnex McKenran / rosnex_mckenran@nollorlortrading.example.com,phone,none
+C0044,44;1303,"same email, compatible name",kept Rostas Quinex / rostas.quinex@torborborsupply.example.com,phone,none
+C0045,45;1466,"same email, compatible name",kept Bradis Sarsim / bradis_sarsim@quikinmonlogistics.example.net,none,none
+C0048,48;1105,"same email, compatible name",kept Berkin Junrol / berkin.junrol@dormerworks.example.com,city,none
+C0052,52;581,"same email, compatible name",kept Pirsha Selsim / pirshaselsim@kenlinstudio.example.com,none,none
+C0055,55;1121,"same email, compatible name",kept Vinlor McBranex / vinlor.mcbranex@garmerlorfreight.example.net,none,none
+C0057,57;1002,"same email, compatible name",kept Juntis Berbor / juntis.berbor@halrolpartners.example.com,none,none
+C0063,63,column fix: email found in the notes column; moved,,,
+C0064,64;790;1380,"same email, compatible name",kept Kørfir Wexden / korfir.wexden@marwenlabs.example.com,none,none
+C0068,68;1360,"same first name, surname and company",kept Torran Viñpel-Jungan / torranvinpeljungan@lioborsystems.example.net,none,none
+C0069,69;1195;1326,"same email, compatible name",kept Nolnex Fioley / nolnex.fioley@quidalfirfreight.example.com,none,none
+C0075,75;1063,"same email, compatible name",kept Wextas Wexden / wextas.wexden@wexdalstudio.example.net,none,none
+C0078,78;1225,"same first name, surname and company",kept Liotas Haltas / liotashaltas@nolshatispartners.example.com,email,none
+C0079,79;430,"same email, compatible name",kept Morwen Quimer / mquimer@garlorgroup.example.net,city,none
+C0080,80;188,"same phone, same surname, compatible first name",kept Kenmon Noldal / kenmonnoldal@vinmonlabs.example.net,email,none
+C0081,81;1022,"same email, compatible name",kept Temshå Tordal / temsha.tordal@ashdenpartners.example.com,none,none
+C0084,84;515,"same email, compatible name",kept Jungan McSelley / jungan.mcselley@torverprint.example.org,joined,none
+C0090,90,column fix: name and company columns were swapped; put back,,,
+C0093,93;1228,"same email, compatible name",kept Korsha Caldal / korsha_caldal@noldispartners.example.com,none,none
+C0094,94;1452,"same email, compatible name",kept Garvor Nolbor / garvor.nolbor@nolborpartners.example.org,none,none
+C0097,97;1071,"same email, compatible name",kept Calfir Veldén-Kenton / cveldenkenton@calwensystems.example.org,none,none
+C0099,99;168;1412,"same email, compatible name",kept Pirdål Talwen / pirdal.talwen@dorleyshatrading.example.com,first,first: Pridål / Pirdål (kept Pirdål)
+C0103,103;983,"same phone, same surname, compatible first name",kept Calsha Kenver / calsha.kenver@kennextongroup.example.com,email,none
+C0105,106;393,"same email, compatible name",kept Garden Junmer / garden_junmer@quidenfreight.example.org,none,none
+C0106,107;1167,"same email, compatible name",kept Garlor Fiover / gfiover@callorganfreight.example.org,phone,none
+C0110,111;630,"same email, compatible name",kept Torpel Fiotis / torpel.fiotis@kendalwenfreight.example.net,none,none
+C0118,119;554,"same email, compatible name",kept Pirmon McVelver / pirmon.mcvelver@taldiskinfreight.example.com,"first, last, city",none
+C0119,120;219;1142,"same email, compatible name + same first name, surname and company",kept Velley O'Dörbor / velley.odorbor@noltasgroup.example.org,"value, currency",none
+C0121,122;1133,"same email, compatible name",kept Calbor Kendal / calbor_kendal@fiokin.example.org,"first, company",first: Clabor / Calbor (kept Calbor)
+C0123,124;507,"same email, compatible name",kept Wéxton Sardal / wexton.sardal@ashtonlorfoods.example.org,none,none
+C0124,125;833,"same email, compatible name",kept Liokin Pirgan / lpirgan@sartasfreight.example.com,"phone, city",none
+C0125,126;683;798,"same email, compatible name + same phone, same surname, compatible first name",kept Talbor Rossha / talbor_rossha@ashtisvergroup.example.org,"email, joined",none
+C0125,798,column fix: email found in the notes column; moved,,,
+C0126,127;763,"same first name, surname and company",kept Lanran Lanton / llanton@wexlorfreight.example.net,none,none
+C0131,132;1474,"same email, compatible name",kept Sårdis Nolden / sardis_nolden@ashtasdisstudio.example.com,"value, currency",none
+C0133,134;1210,"same email, compatible name",kept Fiobor Mardal / fiobormardal@fionextrading.example.org,none,none
+C0134,135;879,"same email, compatible name",kept Callor Pirmer / callorpirmer@marwenfreight.example.com,city,none
+C0140,141;799;830,"same email, compatible name + same phone, same surname, compatible first name",kept Hallin McMorden / hallin.mcmorden@bertassystems.example.net,"value, currency",none
+C0145,146,column fix: email and phone columns were swapped; put back,,,
+C0146,147;227;298,"same phone, same surname, compatible first name",kept Hallin O'Temsim / hallinotemsim@dorrangroup.example.net,none,none
+C0148,149;644,"same email, compatible name",kept Veldis Gardal / veldis_gardal@korroldenfreight.example.org,none,none
+C0149,150;971,"same email, compatible name",kept Quibor Tortis / quibortortis@kenfirgroup.example.org,none,none
+C0155,156;956,"same email, compatible name",kept Branex Korkin-Korkin / branexkorkinkorkin@denvorstudio.example.com,"value, currency",none
+C0160,161;867,"same email, compatible name",kept Fendis Calbor / fendis_calbor@torversupply.example.net,none,none
+C0160,867,column fix: country and city columns were swapped; put back,,,
+C0163,164;260,"same email, compatible name",kept Bèllin Junnex / bellinjunnex@fiodisrolprint.example.com,none,none
+C0165,166;855,"same email, compatible name",kept Nolsha Sarver / nolsha.sarver@landislogistics.example.com,city,none
+C0166,167;270,"same email, compatible name",kept Pirwen Fensha / accounts@belvorfoodsptyltd.example.com,none,none
+C0167,169;858;1232,"same email, compatible name + same phone, same surname, compatible first name",kept Selton Liomer-Lioley / selton.liomerlioley@fiorolpartners.example.com,none,none
+C0174,176;1084,"same email, compatible name",kept Fiobor Korden / fiobor.korden@torlinlabs.example.com,city,none
+C0175,177;676,"same email, compatible name",kept Temfir Vintas / temfirvintas@denverlinsystems.example.com,none,none
+C0180,182;389,"same phone, same surname, compatible first name",kept Dengan Nolden / dengan_nolden@rosdalwenlabs.example.org,none,none
+C0181,183;1457,"same email, compatible name",kept Junlor Fenmer / junlorfenmer@belsimmerprint.example.com,none,none
+C0181,1457,column fix: email found in the notes column; moved,,,
+C0183,185;299,"same email, compatible name",kept Gardis Beldal / gardis_beldal@caldisgroup.example.net,none,none
+C0184,186;787,"same email, compatible name",kept Velton Pirdal / velton.pirdal@kenleylogistics.example.com,"company, value, currency",none
+C0191,194;945,"same email, compatible name",kept Braden Torwen / braden_torwen@callorkin.example.net,"joined, value, currency",none
+C0193,196;419,"same email, compatible name",kept Sartis Lioton / sartis.lioton@landallogistics.example.com,none,none
+C0203,206;990,"same email, compatible name",kept Långan Liomer / langan.liomer@kenleyleysupply.example.com,none,none
+C0205,208,column fix: country and city columns were swapped; put back,,,
+C0209,212;1056,"same email, compatible name",kept Marbor O'Dentas / marborodentas@quifirdalprint.example.net,none,none
+C0211,215;774;794,"same email, compatible name",kept Rosden Tormon / rosdentormon@tempelsupply.example.net,none,none
+C0213,218;1353,"same email, compatible name",kept Korlin Marlin / korlin_marlin@morverworks.example.com,none,none
+C0217,223;405,"same email, compatible name",kept Torvor Fenlin / torvor.fenlin@wexrangroup.example.org,none,none
+C0223,230;1341,"same email, compatible name",kept Vintas Rosmer / vrosmer@sarlortrading.example.net,none,none
+C0225,232;968,"same email, compatible name",kept Dentas Halvor / dhalvor@halvorfirlogistics.example.com,"value, currency",none
+C0228,235;704,"same first name, surname and company",kept Dentis Marrol / dentis_marrol@quifirlabs.example.org,city,none
+C0233,240;545,"same email, compatible name",kept Korden Ashliñ / kordenashlin@wexdenprint.example.org,none,none
+C0238,245;511,"same email, compatible name",kept Berden Belpel / berdenbelpel@belleylabs.example.com,"value, currency",none
+C0240,247,column fix: country and city columns were swapped; put back,,,
+C0242,249;876,"same phone, same surname, compatible first name",kept Langan McLantas / langan.mclantas@bernexfoods.example.com,email,none
+C0243,250;1229,"same email, compatible name",kept Temdis O'Fenlor / temdisofenlor@temverleylabs.example.org,none,none
+C0251,258,column fix: name and company columns were swapped; put back,,,
+C0257,265;1478,"same first name, surname and company",kept Martis Torden / no email,"phone, joined",none
+C0261,271,column fix: email found in the notes column; moved,,,
+C0262,272;1256,"same email, compatible name",kept Fenvor Junsim / fenvor_junsim@junlinprint.example.com,none,none
+C0262,1256,column fix: email found in the notes column; moved,,,
+C0265,275;591,"same email, compatible name",kept Tallin Liopel / tallin.liopel@talnexsupply.example.com,none,none
+C0266,276;1343,"same email, compatible name",kept Mornex Ashgañ-Dorlor / mornex.ashgandorlor@dennexstudio.example.net,"value, currency",none
+C0270,280,column fix: email found in the notes column; moved,,,
+C0271,281;1115,"same email, compatible name",kept Dortis Velñex / dortis.velnex@fendalranprint.example.com,none,none
+C0276,286;969,"same email, compatible name",kept Taldis Dennex / taldisdennex@haltistrading.example.com,none,none
+C0279,289,column fix: email found in the notes column; moved,,,
+C0281,292;568,"same phone, same surname, compatible first name",kept Bellor Dorver / bellor_dorver@morpeltrading.example.com,none,none
+C0287,300;962;1442,"same email, compatible name",kept Temkin Garran / temkin.garran@taltaswensystems.example.com,joined,none
+C0297,311;1020,"same email, compatible name",kept Lanley Hålfir / lanleyhalfir@sarlorworks.example.net,joined,none
+C0302,316;903,"same email, compatible name",kept Wexdal Beldis / wexdal_beldis@tempel.example.net,joined,none
+C0303,317,column fix: email found in the notes column; moved,,,
+C0307,321;1138,"same email, compatible name",kept Roslin Garden / roslin_garden@taldentrading.example.net,none,none
+C0311,325;1322,"same phone, same surname, compatible first name",kept Garley Brarol / garley.brarol@fioton.example.com,none,none
+C0314,328;883,"same email, compatible name",kept Selmer Kortas / skortas@nollinworks.example.org,none,none
+C0324,338;384,"same email, compatible name",kept Garlin Liodal / garlinliodal@fenverlinlabs.example.com,none,none
+C0325,339;828,"same email, compatible name",kept Quitis Fenlin / quitis.fenlin@junbordal.example.com,joined,none
+C0326,340;409,"same email, compatible name",kept Bradis Roslor / broslor@bradalvortrading.example.org,none,none
+C0331,345;435,"same email, compatible name",kept Velden Ashdal / vashdal@sarkinlogistics.example.net,none,none
+C0336,350;850,"same phone, same surname, compatible first name",kept Junran Junlor / junranjunlor@kensimfreight.example.com,email,none
+C0338,352,column fix: email and phone columns were swapped; put back,,,
+C0339,353;895,"same email, compatible name",kept Ashtis Liomer / ashtis.liomer@martontrading.example.net,first,first: Asthis / Ashtis (kept Ashtis)
+C0340,354;1148,"same email, compatible name",kept Belsim Wexnex / belsimwexnex@fiokinprint.example.com,"value, currency",none
+C0342,356,column fix: name and company columns were swapped; put back,,,
+C0343,357;363;1377,"same email, compatible name",kept Dortås Juntis / dortas_juntis@halsha.example.com,none,none
+C0345,359,column fix: name and company columns were swapped; put back,,,
+C0347,362;555,"same email, compatible name",kept Selweñ Torsim / selwen_torsim@fiofirborlabs.example.com,none,none
+C0348,364;1239,"same email, compatible name",kept Rosrol Densha / rosrol.densha@junsimsupply.example.net,phone,none
+C0353,369;952,"same email, compatible name",kept Vinton Velpel / vinton.velpel@quitislabs.example.net,phone,none
+C0353,952,column fix: country and city columns were swapped; put back,,,
+C0361,377;1154,"same phone, same surname, compatible first name",kept Talley Juntas / talleyjuntas@selborstudio.example.com,email,none
+C0362,378;1184;1376,"same email, compatible name",kept Lioton Braton / liotonbraton@ashvertrading.example.org,phone,none
+C0362,1184,column fix: email found in the notes column; moved,,,
+C0366,382;1234,"same email, compatible name",kept Talpel Liokin / tliokin@velnexprint.example.org,joined,none
+C0371,388;1122,"same email, compatible name",kept Marsha Lanran / marsha_lanran@talmonpartners.example.org,city,none
+C0373,391;1460,"same email, compatible name",kept Talmon Velsha / talmon.velsha@seldalprint.example.com,none,none
+C0377,396;1454,"same email, compatible name",kept Korlor Garlin / korlor.garlin@velvorsystems.example.com,none,none
+C0379,398;1312,"same email, compatible name",kept Kengan Vinkin / kengan.vinkin@garsimtongroup.example.com,none,none
+C0382,401,column fix: email found in the notes column; moved,,,
+C0385,404;1370,"same email, compatible name",kept Dorkin Junden / dorkinjunden@halnexfreight.example.net,none,none
+C0393,414;1350,"same email, compatible name",kept Selkin McHalran / selkinmchalran@wexnexprint.example.net,none,none
+C0394,415;999,"same email, compatible name",kept Berden Ashbor / berden.ashbor@lanmonworks.example.net,none,none
+C0400,422;505;778,"same email, compatible name + same phone, same surname, compatible first name",kept Kenliñ Junkin / kenlin.junkin@martisprint.example.net,city,none
+C0401,423;1481,"same email, compatible name",kept Tormer Kennex / tkennex@bershaprint.example.org,"company, joined",none
+C0411,434;821,"same email, compatible name",kept Rosgan Jungan / rosgan.jungan@roslorlabs.example.com,"value, currency",none
+C0412,436;1124,"same email, compatible name",kept Wexran Fentis / wexran_fentis@velborprint.example.org,none,none
+C0414,438;665;715,"same email, compatible name",kept Liofir Fiosim / liofirfiosim@fiosimsystems.example.com,none,none
+C0421,445;836,"same email, compatible name",kept Martas Liosim / martasliosim@taltistonprint.example.org,phone,none
+C0423,447;1305,"same email, compatible name",kept Junsim Berpel / junsimberpel@liodengroup.example.net,city,none
+C0424,448;493,"same email, compatible name",kept Landis Brarol-Lanwen / lbrarollanwen@braborpartners.example.com,"company, city",none
+C0427,451;924,"same email, compatible name",kept Fensha Bravor / fensha.bravor@torbortrading.example.net,first,first: Fenhsa / Fensha (kept Fensha)
+C0429,453;878,"same email, compatible name",kept Torpel Taldal / torpeltaldal@nolverdalstudio.example.net,none,none
+C0430,454;1392,"same email, compatible name",kept Gargan Fendis / garganfendis@selshatisworks.example.com,none,none
+C0435,459;463,"same email, compatible name",kept Roswen Junmér / roswen_junmer@ashtaspeltrading.example.net,none,none
+C0436,460;978,"same email, compatible name",kept Vinley Garsim / vinleygarsim@dentontrading.example.net,none,none
+C0438,462,column fix: country and city columns were swapped; put back,,,
+C0439,464;1149,"same email, compatible name",kept Pirdis Fenvor / pirdis.fenvor@garlintrading.example.com,none,none
+C0445,470;1286,"same email, compatible name",kept Fiokin Fiorol / fiokin.fiorol@dormerpartners.example.org,none,none
+C0448,473;1151,"same email, compatible name",kept Liotås Wexfir / liotas.wexfir@tallortonprint.example.com,none,none
+C0450,475,column fix: name and company columns were swapped; put back,,,
+C0453,478;751;1008,"same email, compatible name",kept Lanlor Liolin / accounts@torrolfreightinc.example.com,none,none
+C0462,487;1132,"same email, compatible name",kept Quisim Rosfir / quisim.rosfir@langanfoods.example.net,none,none
+C0463,488,column fix: country and city columns were swapped; put back,,,
+C0464,489;579;1487,"same email, compatible name",kept Vindål Torbor / vtorbor@wexvorkinlogistics.example.net,none,none
+C0467,492;1306,"same phone, same surname, compatible first name",kept Kenton Belrol / kbelrol@lanlinfoods.example.com,none,none
+C0474,500;935,"same email, compatible name",kept Feñfir Ashfir / fenfir.ashfir@liotasgansystems.example.net,city,none
+C0478,506;593,"same email, compatible name",kept Temkin Garran / temkingarran@ashleylabs.example.com,none,none
+C0480,510;842,"same email, compatible name",kept Caltas Quigan / caltas.quigan@bravortonfreight.example.net,"value, currency",none
+C0484,516;649,"same email, compatible name",kept Sarwen Velkin / sarwen_velkin@quikintrading.example.org,none,none
+C0487,519;566;1336,"same email, compatible name",kept Junver Torlor / junvertorlor@vinranfreight.example.net,"value, currency",none
+C0490,522;1351,"same email, compatible name",kept Braley Braver / braley.braver@kornexverprint.example.net,none,none
+C0492,524;1356,"same email, compatible name",kept Liover Pirvor / lioverpirvor@liosimborstudio.example.org,joined,none
+C0493,525,column fix: name and company columns were swapped; put back,,,
+C0496,528;577,"same email, compatible name",kept Lanvor Pirmon / lanvorpirmon@korganleylogistics.example.net,city,none
+C0499,531;938,"same email, compatible name",kept Liotås Wexfir / liotas_wexfir@kordenstudio.example.org,company,none
+C0503,535;1111,"same email, compatible name",kept Velvor Lioden / velvorlioden@marbortonpartners.example.org,city,none
+C0506,538;872,"same email, compatible name",kept Quibor McDorfir / quibormcdorfir@selbormonsupply.example.com,none,none
+C0509,541;1255,"same email, compatible name",kept Calpel Korbor / calpel.korbor@belborkinlabs.example.com,company,none
+C0513,546,column fix: email and phone columns were swapped; put back,,,
+C0514,547;1313,"same email, compatible name",kept Temkin Garran / temkin.garran@juntislabs.example.com,none,none
+C0515,548;725,"same phone, same surname, compatible first name",kept Rostis O'Halrol / rostisohalrol@vinborgroup.example.com,none,none
+C0519,552;662,"same email, compatible name",kept Rosmer Liomon / rosmer.liomon@nolkinmerfreight.example.net,none,none
+C0522,557;1158,"same email, compatible name",kept Junlor Dentis / jdentis@rossimvorlogistics.example.com,none,none
+C0522,1158,column fix: name and company columns were swapped; put back,,,
+C0527,562;1208,"same email, compatible name",kept Junlin Halrol / junlin.halrol@halkindalprint.example.com,none,none
+C0528,563;716,"same email, compatible name",kept Wextis Marran / wextis_marran@garleysupply.example.com,none,none
+C0529,564,column fix: email found in the notes column; moved,,,
+C0535,572;1074,"same email, compatible name",kept Kortis Fiovor / kortis.fiovor@lioleygroup.example.com,none,none
+C0537,574;1103,"same email, compatible name",kept Wexmon Wexfir / wexmon_wexfir@kenlinlabs.example.net,none,none
+C0538,575;1266,"same email, compatible name",kept Ashver Quirol / aquirol@velfirdalsupply.example.org,none,none
+C0542,582,column fix: email and phone columns were swapped; put back,,,
+C0544,584;1414,"same phone, same surname, compatible first name",kept Ashpel Brarol-Veldis / abrarolveldis@kenmerworks.example.net,none,none
+C0545,585,column fix: name and company columns were swapped; put back,,,
+C0551,592,column fix: name and company columns were swapped; put back,,,
+C0555,597;1190,"same email, compatible name",kept Quivor Temley / quivor_temley@junleypartners.example.org,none,none
+C0560,602;668,"same email, compatible name",kept Temran Ashkin / temran.ashkin@seltasdenpartners.example.org,none,none
+C0561,603;1227,"same email, compatible name",kept Nolrañ Vinpel / nolranvinpel@denpelstudio.example.net,none,none
+C0561,1227,column fix: email found in the notes column; moved,,,
+C0566,608;1271,"same email, compatible name",kept Selfir Talran / stalran@dordenfoods.example.org,none,none
+C0568,610;1361,"same email, compatible name",kept Kordal Dormer / kordal.dormer@selleysupply.example.com,none,none
+C0569,611;803,"same email, compatible name",kept Temrol Pirvor / temrol_pirvor@garfirlabs.example.com,city,none
+C0572,614;731,"same email, compatible name",kept Vinpel Kenmon / vkenmon@vinkinprint.example.com,none,none
+C0577,619,column fix: email found in the notes column; moved,,,
+C0580,622;1037,"same email, compatible name",kept Hålkin Dortis / halkin.dortis@vingansystems.example.net,"value, currency",none
+C0583,625;1408,"same email, compatible name",kept Lioran Lanfir / lioran.lanfir@belborstudio.example.com,city,none
+C0588,631;1083;1231,"same email, compatible name + same phone, same surname, compatible first name",kept Korley Brafir / korley.brafir@rospelwenlabs.example.org,email,none
+C0589,632;1385,"same email, compatible name",kept Talwen Denlor / talwendenlor@lioleytassupply.example.net,none,none
+C0589,1385,column fix: name and company columns were swapped; put back,,,
+C0594,637;1394,"same email, compatible name",kept Ashpel Fiobor / ashpel.fiobor@kengangroup.example.com,joined,none
+C0596,639;1160,"same email, compatible name",kept Dorrol Sarlor / dorrol.sarlor@selfirfirsystems.example.com,none,none
+C0597,640;825,"same email, compatible name",kept Kenbor Lantas / kenbor.lantas@velnextrading.example.com,none,none
+C0605,650;898;1069,"same email, compatible name",kept Gargan Belver / gbelver@ashwenransystems.example.net,phone,none
+C0612,657;864,"same phone, same surname, compatible first name",kept Pirbor Fenran / pirbor.fenran@velvorfoods.example.com,"email, joined",none
+C0619,666;718;891,"same email, compatible name + same phone, same surname, compatible first name",kept Fennex Vinran / fennex.vinran@ashfirpartners.example.com,"company, joined",none
+C0623,671,column fix: name and company columns were swapped; put back,,,
+C0624,672,column fix: email and phone columns were swapped; put back,,,
+C0625,673;1038,"same email, compatible name",kept Liorol Wexsim / lwexsim@selmernexworks.example.com,phone,none
+C0627,675;841,"same email, compatible name",kept Kenley Cållor / kenley_callor@noldisganprint.example.com,none,none
+C0629,678;814,"same email, compatible name",kept Marvor Ashsha / marvorashsha@bramonsystems.example.org,first,first: Marovr / Marvor (kept Marvor)
+C0632,681;686,"same phone, same surname, compatible first name",kept Fenlor Mordis / fmordis@selleylogistics.example.org,"email, city",none
+C0635,685;1113,"same email, compatible name",kept Kenton Selden / kentonselden@marshaprint.example.org,none,none
+C0637,688;727,"same first name, surname and company",kept Berran Deñpel / bdenpel@temtonsupply.example.net,phone,none
+C0641,692;975,"same email, compatible name",kept Morfir Ashmér / morfir.ashmer@junpellogistics.example.com,none,none
+C0645,696;1241,"same email, compatible name",kept Ashdis Vinran / ashdis.vinran@nollorworks.example.net,none,none
+C0649,700,column fix: email found in the notes column; moved,,,
+C0652,703;766,"same email, compatible name",kept Sardeñ Rössim / sardenrossim@halpelstudio.example.net,city,none
+C0661,713;909,"same email, compatible name",kept Fenbor Dorley / fenbor.dorley@pirwenden.example.com,joined,none
+C0663,717;1088,"same email, compatible name",kept Fiorol Korley / fkorley@veltonfoods.example.com,none,none
+C0668,723;800,"same email, compatible name",kept Sèlbor Denton / sdenton@juntasfirsupply.example.org,none,none
+C0675,733,column fix: country and city columns were swapped; put back,,,
+C0682,742;1081,"same email, compatible name",kept Pirlin Martis / pirlinmartis@landissupply.example.net,none,none
+C0687,747;982,"same email, compatible name",kept Korrol Langan / korrol_langan@rosmonfreight.example.com,"company, phone",none
+C0688,748;896,"same email, compatible name",kept Wexkin Kenran / wexkinkenran@rosmonpelsupply.example.net,none,none
+C0693,754,column fix: country and city columns were swapped; put back,,,
+C0701,762;1489,"same email, compatible name",kept Fenton Rosvor / fenton.rosvor@fenroldalfoods.example.net,none,none
+C0703,765;1453,"same email, compatible name",kept Velley McVintis / vmcvintis@kenwenpartners.example.com,none,none
+C0718,783;863,"same first name, surname and company",kept Fenkin Korfir / fenkinkorfir@berrollogistics.example.net,none,none
+C0718,783,column fix: name and company columns were swapped; put back,,,
+C0720,785;816,"same email, compatible name",kept Vindis Roskin / vindis.roskin@temmondal.example.com,none,none
+C0721,786;1236,"same email, compatible name",kept Kensha Dørsim / kensha_dorsim@wexvorpartners.example.com,none,none
+C0722,788,column fix: email found in the notes column; moved,,,
+C0723,789;1496,"same email, compatible name",kept Noltis Halvor / noltis.halvor@garkinver.example.com,none,none
+C0732,804;1482,"same phone, same surname, compatible first name",kept Kenton O'Junsim / kojunsim@rosrolrolsupply.example.com,none,none
+C0736,808;949,"same email, compatible name",kept Pirwen Korver / pirwen_korver@quitasdensystems.example.com,none,none
+C0737,809;1435,"same email, compatible name",kept Vinver Liodis / vinver_liodis@temdispartners.example.com,"phone, joined, value, currency",none
+C0740,812;1443,"same email, compatible name",kept Halley Korlor / hkorlor@noltonpartners.example.com,"company, value, currency",none
+C0742,817;1045,"same phone, same surname, compatible first name",kept Calver Korgan / calver_korgan@haltasdalsupply.example.com,company,none
+C0745,820;1475,"same email, compatible name",kept Halgan Dorrol / halgan.dorrol@nollorverlogistics.example.org,none,none
+C0750,827;1294,"same first name, surname and company",kept Körsha Nolbor / korsha.nolbor@garsimsupply.example.com,"email, phone",none
+C0755,835;1001,"same email, compatible name",kept Selton Rosmon / srosmon@junkingroup.example.com,none,none
+C0762,847;1119,"same email, compatible name",kept Rosdal Dortas / rosdal.dortas@rosmerlogistics.example.org,phone,none
+C0765,851,column fix: email found in the notes column; moved,,,
+C0771,860;1290,"same email, compatible name",kept Dorran Liofir / dorran.liofir@talfirsupply.example.net,none,none
+C0772,861;1114,"same email, compatible name",kept Mårley Haldal / marley_haldal@rosmerprint.example.net,joined,none
+C0780,873,column fix: name and company columns were swapped; put back,,,
+C0783,877;1300,"same email, compatible name",kept Quibor Vinpel / quiborvinpel@dorlorpartners.example.net,none,none
+C0784,880;947,"same email, compatible name",kept Marsha Bravor / marsha_bravor@kenrantrading.example.com,none,none
+C0788,885;1196,"same email, compatible name",kept Torrol Marmer / torrol.marmer@kensimworks.example.org,"value, currency",none
+C0790,887;1139,"same email, compatible name",kept Selley Marley-Garvor / selley_marleygarvor@talshafirgroup.example.com,phone,first: Selley / Sleley (kept Selley)
+C0801,902;995,"same email, compatible name",kept Fenlin Torlor / ftorlor@liotissupply.example.com,none,none
+C0817,920;1406,"same email, compatible name",kept Martis Vinpel / martis_vinpel@denpelstudio.example.com,"phone, joined",none
+C0819,922;1043,"same email, compatible name",kept Wexfir Callin / wcallin@nolrolprint.example.org,none,none
+C0828,932;1430,"same email, compatible name",kept Talvor Sarmer / tsarmer@torleylabs.example.org,none,none
+C0835,941,column fix: email found in the notes column; moved,,,
+C0843,953;1087,"same email, compatible name",kept Halley Wexsha / halley.wexsha@denpelfirstudio.example.net,"phone, city",none
+C0853,965;1359,"same email, compatible name",kept Velwen Denran / velwen_denran@selvortonsystems.example.org,phone,none
+C0856,970;1378,"same email, compatible name",kept Calden Morlin / cmorlin@vintonpartners.example.org,none,none
+C0859,976;1187;1283,"same email, compatible name",kept Berpel Garnex / berpel.garnex@braranleyprint.example.com,phone,none
+C0860,977;1373;1390,"same email, compatible name + same phone, same surname, compatible first name",kept Liolor Rösgan / liolor.rosgan@belmonlogistics.example.com,city,none
+C0871,992;1355,"same email, compatible name",kept Marlor Wexden / mwexden@lanranprint.example.com,none,none
+C0875,997;1416,"same phone, same surname, compatible first name",kept Lioton Landal / lioton.landal@marlorgroup.example.com,email,none
+C0877,1000;1099,"same phone, same surname, compatible first name",kept Vindal Pirver / vindalpirver@seldal.example.com,email,none
+C0880,1005;1230,"same email, compatible name",kept Korgan Fensha / korgan.fensha@calshaprint.example.net,none,none
+C0883,1009;1251,"same email, compatible name",kept Torgan Vinley / torgan.vinley@junlorstudio.example.com,none,none
+C0884,1010;1497,"same email, compatible name",kept Liömon Ashtis / liomon.ashtis@temlorprint.example.com,company,none
+C0885,1011;1104,"same email, compatible name",kept Wexnex Wexnex / wexnex.wexnex@belganprint.example.com,"value, currency",none
+C0885,1011,column fix: email found in the notes column; moved,,,
+C0900,1028;1200,"same email, compatible name",kept Belran Ashwen-Torton / belran_ashwentorton@dorrollabs.example.net,none,none
+C0904,1032;1450,"same email, compatible name",kept Dentas Rosley / dentas.rosley@belmongroup.example.com,none,none
+C0905,1033;1339,"same email, compatible name",kept Velton Gardal / vgardal@liodenpartners.example.com,company,first: Velton / Velotn (kept Velton)
+C0909,1039;1293,"same email, compatible name",kept Calton Pirlin / caltonpirlin@ashkingroup.example.org,none,none
+C0911,1041;1395,"same email, compatible name",kept Selmer Kormer / selmerkormer@torpelprint.example.com,none,none
+C0911,1395,column fix: country and city columns were swapped; put back,,,
+C0922,1054;1223,"same first name, surname and company",kept Calden Nollor / cnollor@selmerfoods.example.org,phone,none
+C0925,1058;1091,"same email, compatible name",kept Wexsha Fiotas / wexsha.fiotas@sarnextonpartners.example.net,joined,none
+C0955,1098,column fix: email found in the notes column; moved,,,
+C0960,1107;1183,"same email, compatible name",kept Roslor Tortis / roslor.tortis@quimerlabs.example.net,city,none
+C0961,1108,column fix: country and city columns were swapped; put back,,,
+C0972,1128;1220,"same email, compatible name",kept Ashweñ Bradis / ashwen.bradis@denroltrading.example.com,none,none
+C0974,1130;1464,"same email, compatible name",kept Rosrol Nolpel-Nolvor / rosrolnolpelnolvor@seltasgroup.example.org,none,none
+C0978,1136,column fix: country and city columns were swapped; put back,,,
+C0996,1163;1176,"same email, compatible name",kept Sarwen Liomon / sliomon@garranprint.example.org,none,none
+C1002,1170,column fix: name and company columns were swapped; put back,,,
+C1004,1172;1397,"same email, compatible name",kept Braley Tempel / braley.tempel@wexlorgroup.example.net,"first, last",none
+C1005,1173;1495,"same email, compatible name",kept Selvér Tèmtis / selver.temtis@mornexrolworks.example.com,city,none
+C1016,1188,column fix: country and city columns were swapped; put back,,,
+C1017,1189;1274,"same phone, same surname, compatible first name",kept Sarsim Morton-Wexrol / sarsim_mortonwexrol@torfirlogistics.example.org,email,none
+C1020,1193;1307,"same email, compatible name",kept Berton Temtis / berton.temtis@haldalstudio.example.com,none,none
+C1026,1202;1420,"same phone, same surname, compatible first name",kept Dorver Fiorol-Tortas / dorver.fioroltortas@caltiskinfreight.example.org,email,none
+C1028,1204,column fix: email found in the notes column; moved,,,
+C1040,1218;1308,"same email, compatible name",kept Lionex Landal / lionex.landal@berkinlabs.example.org,joined,none
+C1044,1224,column fix: email and phone columns were swapped; put back,,,
+C1050,1240;1411,"same email, compatible name",kept Talgan Fiolin / talgan_fiolin@dornexpartners.example.org,none,none
+C1051,1242;1389;1455,"same email, compatible name",kept Halver Dentas / halver.dentas@ashsimfreight.example.com,none,none
+C1051,1242,column fix: city was typed in the country column; moved,,,
+C1071,1265,column fix: country and city columns were swapped; put back,,,
+C1077,1273;1331,"same email, compatible name",kept Rosshå O'Ashran / roashran@rosranfreight.example.com,"phone, city",none
+C1094,1296,column fix: email found in the notes column; moved,,,
+C1113,1324,column fix: country and city columns were swapped; put back,,,
+C1128,1346,column fix: name and company columns were swapped; put back,,,
+C1132,1352;1448,"same email, compatible name",kept Junlin Ashrol / junlinashrol@ashwenworks.example.com,none,none
+C1168,1409;1421,"same email, compatible name",kept Lavner Talsha / ltalsha@selshastudio.example.net,company,first: Lavner / Lanver (kept Lavner)
+C1220,1488,column fix: email and phone columns were swapped; put back,,,

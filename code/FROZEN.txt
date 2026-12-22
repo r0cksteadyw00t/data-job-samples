@@ -1,0 +1,6 @@
+9636238b6e06534c827228f033dc020d29a470cfc808b18b1fba51e86b9c8042 *clean.py
+48a60b65e67de32178597db5e4fa9df93846db5fef42df77d7e4333324b109cf *gen.py
+aba110861a599ec6c695f6b602945ff6a45c4bd07326b839b58fa1f4d18ab170 *score.py
+911df865d14bfbe48ae005871c0f04b5242b138e147163230263201f94a31aad *tests/test_clean.py
+Tue Dec 22 17:22:46 AUSEST 2026
+note: after scoring, one word in the docstring of tests/test_clean.py was changed (an old folder name was replaced by "the code folder"), so its hash above no longer matches; clean.py, gen.py and score.py are unchanged.
